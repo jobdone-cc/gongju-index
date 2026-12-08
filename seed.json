@@ -940,5 +940,598 @@
         "https://pcces.preview.tenonry.net/"
       ]
     ]
+  },
+  {
+    "id": "jobbook",
+    "name": "JobBook",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "Animesh Sharma",
+    "summary": "給單人接案的水電、冷氣與裝修師傅管理預約、工作進度及收款。",
+    "description": "",
+    "features": [
+      "行程按時間排列，逐筆更新出發、到場及完成狀態。",
+      "客戶資料保留地址與進出注意事項。現場可離線記錄。",
+      "可依客戶偏好設定訊息語言，裝有 LINE 時可使用 LINE 聯絡。"
+    ],
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-08-16）。開發者為海外產品的作者，商店版本紀錄明列台灣地址和手機號碼格式。",
+    "sources": [
+      [
+        "台灣 App Store",
+        "https://apps.apple.com/tw/app/jobbook-%E6%B0%B4%E9%9B%BB%E5%86%B7%E6%B0%A3%E5%B8%AB%E5%82%85%E6%8E%A5%E6%A1%88%E6%B4%BE%E5%B7%A5-%E8%A1%8C%E7%A8%8B%E8%88%87%E5%B7%A5%E4%BD%9C%E7%AE%A1%E7%90%86/id6798126220"
+      ],
+      [
+        "開發者產品頁",
+        "https://www.iamanimesh.com/jobbook.html"
+      ]
+    ]
+  },
+  {
+    "id": "newdate",
+    "name": "NewDate 預約管理",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "JICHUANG DIGITAL LLC",
+    "summary": "整理預約、指派案件並通知技師，適合安排到府服務。",
+    "description": "",
+    "features": [
+      "指派與改期可透過 LINE 發送通知。",
+      "技師可透過 App 或網頁接單並查行程。",
+      "管理端可按案件彙整與計算技師薪酬。"
+    ],
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-07-30）。廠商資料描述抽成及薪酬計算。實際付款流程待查。",
+    "sources": [
+      [
+        "台灣 App Store",
+        "https://apps.apple.com/tw/app/newdate-%E9%A0%90%E7%B4%84%E7%AE%A1%E7%90%86/id6794631002"
+      ],
+      [
+        "產品官網",
+        "https://newdate.app/"
+      ]
+    ]
+  },
+  {
+    "id": "labor-ledger",
+    "name": "點工本",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "Su YI-HUNG",
+    "summary": "記錄工班出工、點工計價與扣款，再依月整理工資。",
+    "description": "",
+    "features": [
+      "計價可用日薪、按量或固定金額。",
+      "依工人與期間整理工資及相關扣款。"
+    ],
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-07-04）。商店以台灣工班點工場景介紹工作方式。",
+    "sources": [
+      [
+        "台灣 App Store",
+        "https://apps.apple.com/tw/app/%E9%BB%9E%E5%B7%A5%E6%9C%AC/id6776777202"
+      ]
+    ]
+  },
+  {
+    "id": "dispatch-esign",
+    "name": "點工e指簽",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "CHEN KUO WANG",
+    "summary": "用手機記錄人力與機具點工，現場簽署並留存紀錄。",
+    "description": "",
+    "features": [
+      "人力及機具點工作業各有紀錄。",
+      "簽認後可整理報表。"
+    ],
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-06-25）。電子簽認依產品頁描述。簽署紀錄的稽核功能待實測。",
+    "sources": [
+      [
+        "台灣 App Store",
+        "https://apps.apple.com/tw/app/%E9%BB%9E%E5%B7%A5e%E6%8C%87%E7%B0%BD/id6780508478"
+      ],
+      [
+        "產品官網",
+        "https://epken-cpu.github.io/dispatch-app-site/"
+      ]
+    ]
+  },
+  {
+    "id": "worklog-ecalc",
+    "name": "記工e指算",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "CHEN KUO WANG",
+    "summary": "記錄工班出勤與工資，讓管理者依權限查看用工報表。",
+    "description": "",
+    "features": [
+      "登錄每日工人與工數。",
+      "依角色管理存取，彙整工資報表。"
+    ],
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-09-28）。與點工e指簽為同一開發者，由商店以不同 App 上架。",
+    "sources": [
+      [
+        "台灣 App Store",
+        "https://apps.apple.com/tw/app/%E8%A8%98%E5%B7%A5e%E6%8C%87%E7%AE%97/id6808403215"
+      ],
+      [
+        "產品官網",
+        "https://epken-cpu.github.io/worklog-app-site/"
+      ]
+    ]
+  },
+  {
+    "id": "workorder-go",
+    "name": "工單GO",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "古達工作室／HUAI PO Wu",
+    "summary": "給獨立接案的水電、冷氣師傅整理工單、報價與收款。",
+    "description": "",
+    "features": [
+      "保存各次到場工單與客戶歷史。",
+      "可依現場工作補記報價及回訪。"
+    ],
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-11-28）。2026 年 11 月底上架。以台灣接案用語與在地聯絡方式介紹。",
+    "sources": [
+      [
+        "台灣 App Store",
+        "https://apps.apple.com/tw/app/%E5%B7%A5%E5%96%AEgo-%E6%B0%B4%E9%9B%BB%E5%86%B7%E6%B0%A3%E6%8E%A5%E6%A1%88-%E5%A0%B1%E5%83%B9%E6%94%B6%E6%AC%BE/id6836925767"
+      ]
+    ]
+  },
+  {
+    "id": "renovation-unit-calculator",
+    "name": "裝修材料單位換算機",
+    "category": "工程計算",
+    "stage": "正式產品",
+    "developer": "Su YI-HUNG",
+    "summary": "用台灣裝修常用單位換算面積與材料用量。",
+    "description": "",
+    "features": [
+      "支援坪與台尺等現場單位。",
+      "可加計材料損耗及概算。"
+    ],
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-06-07）。以台灣裝修常用單位為主要使用場景。",
+    "sources": [
+      [
+        "台灣 App Store",
+        "https://apps.apple.com/tw/app/%E8%A3%9D%E4%BF%AE%E6%9D%90%E6%96%99%E5%96%AE%E4%BD%8D%E6%8F%9B%E7%AE%97%E6%A9%9F/id6774941574"
+      ]
+    ]
+  },
+  {
+    "id": "home-inspection-helper",
+    "name": "驗屋小幫手",
+    "category": "巡檢驗收",
+    "stage": "正式產品",
+    "developer": "Su YI-HUNG",
+    "summary": "依台灣常見驗屋項目逐項檢查，拍照記錄缺失並整理報告。",
+    "description": "",
+    "features": [
+      "用檢查清單巡查不同空間。",
+      "把缺失照片與文字一併整理匯出。"
+    ],
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-06-03）。商店明列台灣常用驗屋清單。",
+    "sources": [
+      [
+        "台灣 App Store",
+        "https://apps.apple.com/tw/app/%E9%A9%97%E5%B1%8B%E5%B0%8F%E5%B9%AB%E6%89%8B/id6775209689"
+      ]
+    ]
+  },
+  {
+    "id": "site-camera-whiteboard",
+    "name": "工地相機｜電子小白板",
+    "category": "工地影像",
+    "stage": "正式產品",
+    "developer": "Chen-Han Yang",
+    "summary": "拍攝工程照片時加入電子小白板與浮水印，保留施工紀錄。",
+    "description": "",
+    "features": [
+      "小白板可填寫工程相關資訊。",
+      "拍攝後可按工程整理照片。"
+    ],
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-11-19）。開發者官網與台灣商店均有公開介紹。",
+    "sources": [
+      [
+        "台灣 App Store",
+        "https://apps.apple.com/tw/app/%E5%B7%A5%E5%9C%B0%E7%9B%B8%E6%A9%9F-%E5%B7%A5%E7%A8%8B%E7%85%A7%E7%89%87%E6%B5%AE%E6%B0%B4%E5%8D%B0-%E9%9B%BB%E5%AD%90%E5%B0%8F%E7%99%BD%E6%9D%BF/id6832611676"
+      ],
+      [
+        "開發者產品頁",
+        "https://studio.musen.tw/site-camera/"
+      ]
+    ]
+  },
+  {
+    "id": "yineng-timestamp",
+    "name": "益能／益恆時間相機",
+    "category": "工地影像",
+    "stage": "正式產品",
+    "developer": "Kaijie Zhang",
+    "summary": "工程維運相機，按維運、工程或巡檢模式加上站點資訊與浮水印。",
+    "description": "",
+    "features": [
+      "可按站名或代碼選站，巡檢模式會加入座標與地址。",
+      "以月曆查看曾到過的站點，也可替相簿照片補水印。",
+      "商店標示照片儲存在手機。"
+    ],
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-11-15）。過往版本資料提及全台站點。站點覆蓋及名單取得方式待實測。",
+    "sources": [
+      [
+        "台灣 App Store",
+        "https://apps.apple.com/tw/app/%E7%9B%8A%E8%83%BD-%E7%9B%8A%E6%81%86%E6%99%82%E9%96%93%E7%9B%B8%E6%A9%9F/id6835025749"
+      ]
+    ]
+  },
+  {
+    "id": "muse-electrical-diary",
+    "name": "妙新施工日誌",
+    "category": "施工日誌",
+    "stage": "正式產品",
+    "developer": "妙新科技／Muse Technology Co., Ltd.",
+    "summary": "針對路燈、智慧電表安裝或更新配對施工前、中、後照片。",
+    "description": "",
+    "features": [
+      "手機定位可轉換成電力座標。",
+      "照片上傳至妙新圖文雲端，作為設備施工日誌。"
+    ],
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2021-01-19）。iOS 商店列明需經授權。另附 Android 崴騰版，作同系列紀錄。",
+    "sources": [
+      [
+        "台灣 App Store",
+        "https://apps.apple.com/tw/app/%E6%96%BD%E5%B7%A5%E6%97%A5%E8%AA%8C/id1549218931"
+      ],
+      [
+        "Google Play｜崴騰施工日誌",
+        "https://play.google.com/store/apps/details?id=tw.musetech.wtami"
+      ]
+    ]
+  },
+  {
+    "id": "formosa-qa",
+    "name": "福爾摩沙工程品管",
+    "category": "巡檢驗收",
+    "stage": "正式產品",
+    "developer": "渠騰資訊／Wan Hong Yao",
+    "summary": "供工地人員填寫品管紀錄，整理工程查驗與缺失資料。",
+    "description": "",
+    "features": [
+      "在專案內管理檢查或查驗紀錄。",
+      "把現場照片與工程品管資料連結。"
+    ],
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-06-22）。產品官網提供使用說明。商店開發者與網站團隊名稱並列。",
+    "sources": [
+      [
+        "台灣 App Store",
+        "https://apps.apple.com/tw/app/%E7%A6%8F%E7%88%BE%E6%91%A9%E6%B2%99%E5%B7%A5%E7%A8%8B%E5%93%81%E7%AE%A1%E7%B3%BB%E7%B5%B1/id6770777463"
+      ],
+      [
+        "產品使用說明",
+        "https://formosa-building.com.tw/HOW"
+      ]
+    ]
+  },
+  {
+    "id": "sunllo-pjm",
+    "name": "Sunllo PJM",
+    "category": "案場管理",
+    "stage": "正式產品",
+    "developer": "Syno Compute X Co., Ltd.",
+    "summary": "工程團隊工作平台，將現場紀錄、日誌與固定格式的報表集中。",
+    "description": "",
+    "features": [
+      "透過公司帳號管理專案。",
+      "現場紀錄可依平台列出的表單格式彙整。"
+    ],
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-11-14）。商店說明以台灣工地及在地制式格式為使用場景。",
+    "sources": [
+      [
+        "台灣 App Store",
+        "https://apps.apple.com/tw/app/sunllo-pjm/id6833413942"
+      ],
+      [
+        "產品官網",
+        "https://pjm.sunllo.io"
+      ]
+    ]
+  },
+  {
+    "id": "heybangshou",
+    "name": "嘿幫手",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "嘿幫手產品團隊",
+    "summary": "用店家的 LINE 官方帳號接收水電案件，在管理介面整理報價、施工照片、派工和收款。",
+    "description": "",
+    "features": [
+      "依價目表開報價，追加報價可保留版本。",
+      "客戶可由連結查看及同意報價。",
+      "師傅查看指派給自己的案件，填寫到場、完工及收款進度。"
+    ],
+    "verification": "2026-12-08 查核。客戶聯絡用 LINE 官方帳號，派工與進度管理有自己的操作介面。",
+    "sources": [
+      [
+        "官網｜水電業",
+        "https://heybangshou.com/plumbing"
+      ]
+    ]
+  },
+  {
+    "id": "litron-fieldgo",
+    "name": "FieldGo",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "立創光電",
+    "summary": "處理巡檢、維修與外勤派單的工單管理工具。",
+    "description": "",
+    "features": [
+      "可記錄現場定位、照片及客戶簽名。",
+      "依工單填寫使用零件與處理結果。"
+    ],
+    "verification": "2026-12-08 查核。來源為台灣供應商的公開服務頁。部署與費用需洽廠商。",
+    "sources": [
+      [
+        "供應商服務頁",
+        "https://bubbletown.tw/ai/services/litron-fieldgo"
+      ]
+    ]
+  },
+  {
+    "id": "aep-engineering",
+    "name": "AEP 工程管理",
+    "category": "案場管理",
+    "stage": "正式產品",
+    "developer": "陳祁蔚／AEP",
+    "summary": "把估價、合約及施工進度回報放進一個網站工作流程。",
+    "description": "",
+    "features": [
+      "估價可透過語音輸入。",
+      "串接合約與工程工作回報。"
+    ],
+    "verification": "2026-12-08 查核。依產品網站整理。語音辨識及輸出的編輯方式待實測。",
+    "sources": [
+      [
+        "產品官網",
+        "https://app.aep.tw/"
+      ]
+    ]
+  },
+  {
+    "id": "order-secretary",
+    "name": "訂單秘書",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "Structaly",
+    "summary": "協助水電材料行及五金供應商整理從 LINE 收到的叫料訊息。",
+    "description": "",
+    "features": [
+      "將訊息拆成品項與數量。",
+      "可用別名辨識對應品項。"
+    ],
+    "verification": "2026-12-08 查核。官網有試用入口。缺漏欄位如何處理待實測。",
+    "sources": [
+      [
+        "產品官網｜五金與水電材料行",
+        "https://structaly.com/trades/hardware"
+      ]
+    ]
+  },
+  {
+    "id": "nplus-workers",
+    "name": "N+workers",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "恩加斯達國際",
+    "summary": "工程用工媒合平台，提供工班需求刊登、到場打卡及薪資管理流程。",
+    "description": "",
+    "features": [
+      "雇主可登記事件與需求，工作者接取外勤工作。",
+      "可依定位打卡並保留薪資資訊。"
+    ],
+    "verification": "2026-12-08 查核。實際媒合與代收付方式依平台規則。",
+    "sources": [
+      [
+        "產品官網",
+        "https://workers.nplusstar.ai/"
+      ]
+    ]
+  },
+  {
+    "id": "crsc-site-log",
+    "name": "昶睿 Site Log",
+    "category": "施工日誌",
+    "stage": "測試中",
+    "developer": "昶睿系統",
+    "summary": "在瀏覽器輸入或口述施工資訊，整理成欄位化的日誌。",
+    "description": "",
+    "features": [
+      "將口述內容拆進施工日誌欄位。",
+      "對必填缺漏提示補填，並提供簽署流程。"
+    ],
+    "verification": "2026-12-08 查核。官方頁面公開試用申請。實際支援的表單版本待確認。",
+    "sources": [
+      [
+        "官網｜工程場域 AI 代理",
+        "https://crsc.com.tw/services/ai-agent/"
+      ]
+    ]
+  },
+  {
+    "id": "arkiteki-pm",
+    "name": "ArkiTeki PM",
+    "category": "案場管理",
+    "stage": "正式產品",
+    "developer": "ArkiTeki 產品團隊",
+    "summary": "由建築業工作流程出發，整理專案、任務與協作資訊。",
+    "description": "",
+    "features": [
+      "集中檢視專案任務及進度。",
+      "同一品牌另外提供建築法規查詢。"
+    ],
+    "verification": "2026-12-08 查核。官網有公開產品頁。與法規資料庫同品牌、功能入口不同。",
+    "sources": [
+      [
+        "專案管理",
+        "https://arkiteki.com/pm"
+      ],
+      [
+        "建築法規資料庫",
+        "https://arkiteki.com/faq"
+      ]
+    ]
+  },
+  {
+    "id": "arkiteki-regulations",
+    "name": "ArkiTeki 建築法規資料庫",
+    "category": "工程法規",
+    "stage": "正式產品",
+    "developer": "ArkiTeki 產品團隊",
+    "summary": "依台灣建築法規的實務問題查找解答與相關條文。",
+    "description": "",
+    "features": [
+      "以常見建築問題作為入口。",
+      "供查詢規範及建築工作常見疑問。"
+    ],
+    "verification": "2026-12-08 查核。與 ArkiTeki PM 同品牌，這裡記的是獨立的法規查詢入口。",
+    "sources": [
+      [
+        "建築法規資料庫",
+        "https://arkiteki.com/faq"
+      ]
+    ]
+  },
+  {
+    "id": "engineering-academy-log",
+    "name": "營造學院｜施工日誌",
+    "category": "施工日誌",
+    "stage": "正式產品",
+    "developer": "營造學院",
+    "summary": "用 Excel VBA 協助填寫台灣公共工程施工日誌。",
+    "description": "",
+    "features": [
+      "在 Excel 依公共工程日誌格式填寫。",
+      "可讀取工程進度相關資料，供日誌整理使用。"
+    ],
+    "verification": "2026-12-08 查核。公開頁面列出工具和使用方式，操作環境為 Excel。",
+    "sources": [
+      [
+        "工具介紹",
+        "https://school.engineeringlifetw.com/courses/construction-log"
+      ]
+    ]
+  },
+  {
+    "id": "engineering-academy-photo",
+    "name": "營造學院｜照片黏貼工具",
+    "category": "工地影像",
+    "stage": "正式產品",
+    "developer": "營造學院",
+    "summary": "在 Word 內批次貼入工程照片，協助整理施工照片表。",
+    "description": "",
+    "features": [
+      "以 Word 巨集批次處理照片。",
+      "可用於工程照片表格的排版。"
+    ],
+    "verification": "2026-12-08 查核。公開頁面有使用說明，工具在桌面版 Word 執行。",
+    "sources": [
+      [
+        "工具介紹",
+        "https://school.engineeringlifetw.com/courses/photo-paste"
+      ]
+    ]
+  },
+  {
+    "id": "servicejdc",
+    "name": "外勤筋斗雲",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "三商電腦",
+    "summary": "派發維修與外勤服務工單，讓到場人員回填工作紀錄。",
+    "description": "",
+    "features": [
+      "現場人員接單並回填處理結果。",
+      "支援照片等工單紀錄。"
+    ],
+    "verification": "2026-12-08 查核。Google Play 有產品頁，官網列出台灣外勤應用案例。",
+    "sources": [
+      [
+        "Google Play",
+        "https://play.google.com/store/apps/details?hl=zh-TW&id=com.mds.servicejdc.app"
+      ],
+      [
+        "官網應用案例",
+        "https://www.servicejdc.com/successcase-zhi-bang.html"
+      ]
+    ]
+  },
+  {
+    "id": "goingnet-facility",
+    "name": "國霖機電｜維保服務",
+    "category": "巡檢驗收",
+    "stage": "正式產品",
+    "developer": "國霖機電",
+    "summary": "用於社區與建物機電設備維護服務，供客戶查詢維護資訊。",
+    "description": "",
+    "features": [
+      "服務涵蓋建物設備維保。",
+      "客戶可透過服務入口或 App 連結維護作業。"
+    ],
+    "verification": "2026-12-08 查核。有台灣公司官網及商店資料，使用資格依維保服務安排。",
+    "sources": [
+      [
+        "公司官網",
+        "https://www.goingnet.com.tw/home/index?lang=zh"
+      ],
+      [
+        "Google Play",
+        "https://play.google.com/store/apps/details?id=tw.com.goingnet.goingapp"
+      ]
+    ]
+  },
+  {
+    "id": "hank-ai-construction-log",
+    "name": "Hank Lin｜AI 代理人施工日誌彙整",
+    "category": "施工日誌",
+    "stage": "社群線索",
+    "developer": "Hank Lin",
+    "summary": "用 AI 代理人從多張施工日誌工作表取出欄位，先集中到中繼表，供人工核對後帶入標準日誌。",
+    "description": "",
+    "features": [
+      "中繼表保留來源工作表，並可標出需人工確認的資料。",
+      "核對後以試算表公式將資料帶入日誌。"
+    ],
+    "verification": "2026-12-08 查核。作者文章為流程示範。公開下載或上架狀態待查。",
+    "sources": [
+      [
+        "作者原文",
+        "https://www.hanksvba.com/posts/148859960/"
+      ]
+    ]
+  },
+  {
+    "id": "site-one-hand-log",
+    "name": "工地一手記",
+    "category": "巡檢驗收",
+    "stage": "正式產品",
+    "developer": "Hung KAILI",
+    "summary": "在現場填自主檢查表、施工日誌及缺失改善紀錄。",
+    "description": "",
+    "features": [
+      "從 Excel 匯入依合約與核定圖說整理的檢查標準，逐項勾選並附照片。",
+      "不合格可建立缺失單，記協力廠商、改善期限及複查結果。",
+      "日誌可記天氣、出工人數與工項，報表可匯出 Word、PDF 或 Excel。"
+    ],
+    "verification": "2026-12-08 查核。台灣 App Store 12 月初上架，Android 另有台灣 LINE 社群的封閉測試入口。開發者所在地待確認。",
+    "sources": [
+      [
+        "台灣 App Store",
+        "https://apps.apple.com/tw/app/id6838951373"
+      ],
+      [
+        "LINE｜Android 封閉測試",
+        "https://openchat.line.me/tw/cover/dDS27Y0pUCN1JO7RCT7xp8tFMClaMNx8Fv75AtcucoVFDEddXbcMYnGMdxQ"
+      ]
+    ]
   }
 ]
