@@ -46,6 +46,22 @@ function decodeImage(value) {
   return bytes.buffer;
 }
 
+async function confirmHuman(token, secret) {
+  if (!secret) throw new Error("Missing Turnstile secret");
+  const response = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+    method: "POST",
+    body: new URLSearchParams({ secret, response: token }),
+    signal: AbortSignal.timeout(8000),
+  });
+  if (!response.ok) throw new Error("Turnstile service unavailable");
+  const result = await response.json();
+  if (result["error-codes"]?.some((code) => code === "internal-error" || code === "invalid-input-secret")) {
+    throw new Error("Turnstile service or configuration error");
+  }
+  return result.success === true && result.hostname === new URL(allowedOrigin).hostname
+    && result.action === "author_submission";
+}
+
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin");
@@ -109,6 +125,17 @@ export default {
       pictures = images.map(decodeImage);
     } catch {
       return reply({ error: "圖片格式或大小有誤，請重新選擇圖片。" }, 400);
+    }
+    const token = data.turnstile_token;
+    if (typeof token !== "string" || !token.trim() || token.length > 2048) {
+      return reply({ error: "請先完成人機驗證。" }, 403);
+    }
+    try {
+      if (!await confirmHuman(token, env.TURNSTILE_SECRET_KEY)) {
+        return reply({ error: "人機驗證未通過或已過期，請重新驗證後再送出。" }, 403);
+      }
+    } catch {
+      return reply({ error: "人機驗證服務目前無法使用，請稍後重試。" }, 503);
     }
     try {
       const submission = env.DB.prepare(

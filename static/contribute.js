@@ -145,6 +145,12 @@ form.addEventListener("submit", async (event) => {
     return;
   }
 
+  const turnstileToken = fields["cf-turnstile-response"];
+  if (!turnstileToken) {
+    showResult("請先完成人機驗證。若驗證未顯示，請重新整理頁面。");
+    return;
+  }
+
   const content = JSON.stringify(body);
   if (content !== previousContent) {
     previousContent = content;
@@ -158,7 +164,7 @@ form.addEventListener("submit", async (event) => {
       method: "POST",
       credentials: "omit",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ...body, id: requestId }),
+      body: JSON.stringify({ ...body, id: requestId, turnstile_token: turnstileToken }),
     });
     const data = await response.json().catch(() => null);
     if (!response.ok || data?.received !== true) {
@@ -179,6 +185,7 @@ form.addEventListener("submit", async (event) => {
     if (!form.hidden) {
       submit.disabled = false;
       submit.textContent = "送出留言";
+      window.turnstile?.reset();
     }
   }
 });

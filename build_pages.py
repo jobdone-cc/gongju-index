@@ -13,6 +13,7 @@ from app import (
 OUT = ROOT / "docs"
 STYLE_VERSION = sha256((ROOT / "static/style.css").read_bytes()).hexdigest()[:12]
 CONTRIBUTE_VERSION = sha256((ROOT / "static/contribute.js").read_bytes()).hexdigest()[:12]
+TURNSTILE_SITE_KEY = "0x4AAAAAAGlfRBtj2luJvibj"
 SUBMISSION_ENDPOINT = os.environ.get(
     "GONGJU_SUBMISSIONS_URL", "https://gongju-author-inbox.jobdone-cc.workers.dev/submit"
 )
@@ -111,11 +112,14 @@ def contribute():
 <small>可直接在表單貼上截圖，或選擇圖片檔。最多 3 張，留言和圖片至少提供一項。</small></label>
 <ul id="image-previews" class="image-previews" aria-label="附件預覽" hidden></ul>
 <label class="field"><span>產品連結（選填）</span><input name="url" type="url" maxlength="800"></label>
+<div class="cf-turnstile" data-sitekey="{TURNSTILE_SITE_KEY}" data-action="author_submission"
+     data-size="flexible" data-language="zh-tw"></div>
 <button class="button" type="submit">送出留言</button>
 </form>
 <p id="submission-result" role="status" aria-live="polite" tabindex="-1" hidden></p>
 <p><a id="back-to-tool" href="index.html#catalog">返回工具目錄</a></p>
-</section></main><script defer src="contribute.js?v={CONTRIBUTE_VERSION}"></script>""")
+</section></main><script defer src="https://challenges.cloudflare.com/turnstile/v0/api.js"></script>
+<script defer src="contribute.js?v={CONTRIBUTE_VERSION}"></script>""")
 
 
 def main():
