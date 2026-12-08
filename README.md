@@ -27,3 +27,7 @@ python3 app.py
 執行 `python3 build_pages.py` 產生 `docs/`。GitHub Pages 由 `main` 分支的 `/docs` 發佈。工具詳情頁的「我是作者」會將對應工具帶入匿名留言表單。送出後只會顯示收件結果。
 
 公開表單送至 Cloudflare Worker，程式位於 `worker/author-inbox.mjs`，資料表定義位於 `worker/author-inbox.sql`。Worker 的 `DB` 綁定使用 `gongju-author-inbox` D1 資料庫。留言存入私人資料表 `author_submissions`，初始狀態是 `pending`。編輯可在 Cloudflare 的 D1 資料檢視介面審閱，確認可刊登後再更新目錄。公開表單沒有留言讀取及修改功能。若收件網址變更，可用環境變數 `GONGJU_SUBMISSIONS_URL` 指定後重建。`directory.sqlite3` 是本機版資料，請保留在 Git 之外。
+
+作者可貼上截圖或選檔，每筆最多三張。表單會將圖片轉成壓縮後的 JPEG。審閱時在 `author_submission_images` 依 `submission_id` 對照留言，從 `preview_url` 開啟圖片。此網址持有者可查看該張圖片，請在審閱時保留於私人收件流程。
+
+`GET /submission-count` 只回傳上一個完整 UTC 小時的區間與待審件數，可用於每小時的收件通知。

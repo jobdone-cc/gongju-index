@@ -11,6 +11,12 @@ const back = document.querySelector("#back-to-tool");
 const submit = form.querySelector('button[type="submit"]');
 const requested = new URLSearchParams(location.search).get("target");
 const matched = [...choice.options].find((option) => option.value && option.value === requested);
+const imageInput = document.querySelector("#submission-images");
+const previews = document.querySelector("#image-previews");
+const images = [];
+const maxImages = 3;
+const maxImageBytes = 550000;
+let preparingImages = false;
 let previousContent;
 let requestId;
 
@@ -34,6 +40,88 @@ function showResult(text) {
   result.hidden = false;
 }
 
+async function encodeImage(file) {
+  if (file.size > 20 * 1024 * 1024) throw new Error("請選擇 20 MB 以下的圖片。");
+  const bitmap = await createImageBitmap(file);
+  const canvas = document.createElement("canvas");
+  try {
+    const scale = Math.min(1, 1600 / Math.max(bitmap.width, bitmap.height));
+    canvas.width = Math.max(1, Math.round(bitmap.width * scale));
+    canvas.height = Math.max(1, Math.round(bitmap.height * scale));
+    const context = canvas.getContext("2d", { alpha: false });
+    context.fillStyle = "#fff";
+    context.fillRect(0, 0, canvas.width, canvas.height);
+    context.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+    for (const quality of [0.86, 0.72, 0.55, 0.35]) {
+      const image = canvas.toDataURL("image/jpeg", quality);
+      if (image.length <= Math.ceil(maxImageBytes / 3) * 4 + 23) return image;
+    }
+    throw new Error("圖片壓縮後仍太大，請縮小後再試。");
+  } finally {
+    bitmap.close();
+  }
+}
+
+function renderPreviews() {
+  previews.replaceChildren();
+  images.forEach((source, index) => {
+    const item = document.createElement("li");
+    const image = document.createElement("img");
+    image.src = source;
+    image.alt = `附件 ${index + 1}`;
+    const remove = document.createElement("button");
+    remove.type = "button";
+    remove.textContent = "移除";
+    remove.setAttribute("aria-label", `移除附件 ${index + 1}`);
+    remove.addEventListener("click", () => {
+      images.splice(index, 1);
+      renderPreviews();
+      imageInput.focus();
+    });
+    item.append(image, remove);
+    previews.append(item);
+  });
+  previews.hidden = images.length === 0;
+}
+
+async function addImages(files) {
+  if (form.hidden || preparingImages || submit.disabled || !files.length) return;
+  if (files.length + images.length > maxImages) {
+    showResult("每次最多可附 3 張圖片。");
+    return;
+  }
+  preparingImages = true;
+  submit.disabled = true;
+  result.hidden = true;
+  try {
+    for (const file of files) images.push(await encodeImage(file));
+  } catch (error) {
+    showResult(error.name === "Error" ? error.message : "無法讀取圖片，請改用 JPEG、PNG 或 WebP。");
+  } finally {
+    renderPreviews();
+    imageInput.value = "";
+    preparingImages = false;
+    submit.disabled = false;
+  }
+}
+
+imageInput.addEventListener("change", () => addImages([...imageInput.files]));
+document.addEventListener("paste", (event) => {
+  const clipboard = event.clipboardData;
+  const files = [...(clipboard?.files ?? [])].filter((file) => file.type.startsWith("image/"));
+  if (!files.length) {
+    for (const item of clipboard?.items ?? []) {
+      if (item.kind === "file" && item.type.startsWith("image/")) {
+        const file = item.getAsFile();
+        if (file) files.push(file);
+      }
+    }
+  }
+  if (!files.length || form.hidden) return;
+  event.preventDefault();
+  addImages(files);
+});
+
 if (form.dataset.endpoint && window.crypto?.randomUUID) {
   form.hidden = false;
 } else {
@@ -50,9 +138,10 @@ form.addEventListener("submit", async (event) => {
     product_name: choice.value ? choice.selectedOptions[0].text : fields.product_name.trim(),
     message: fields.message.trim(),
     url: fields.url.trim(),
+    images: [...images],
   };
-  if (!body.product_name || !body.message) {
-    showResult("請填寫工具名稱及留言內容。");
+  if (!body.product_name || (!body.message && !body.images.length)) {
+    showResult("請填寫工具名稱，並留下文字或附上圖片。");
     return;
   }
 
@@ -77,6 +166,9 @@ form.addEventListener("submit", async (event) => {
       return;
     }
     form.reset();
+    images.length = 0;
+    previousContent = undefined;
+    renderPreviews();
     form.hidden = true;
     document.querySelector("#submission-intro").hidden = true;
     showResult("已收到留言，等待編輯審閱。");

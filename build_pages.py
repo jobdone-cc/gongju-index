@@ -12,6 +12,7 @@ from app import (
 
 OUT = ROOT / "docs"
 STYLE_VERSION = sha256((ROOT / "static/style.css").read_bytes()).hexdigest()[:12]
+CONTRIBUTE_VERSION = sha256((ROOT / "static/contribute.js").read_bytes()).hexdigest()[:12]
 SUBMISSION_ENDPOINT = os.environ.get(
     "GONGJU_SUBMISSIONS_URL", "https://gongju-author-inbox.jobdone-cc.workers.dev/submit"
 )
@@ -98,13 +99,16 @@ def contribute():
 <option value="">我要補充尚未收錄的工具</option>{tools}</select></label>
 <p id="selected-tool" hidden></p>
 <label id="new-tool" class="field"><span>工具名稱</span><input name="product_name" maxlength="100" required></label>
-<label class="field"><span>留言</span><textarea name="message" maxlength="3000" required></textarea></label>
+<label class="field"><span>留言</span><textarea name="message" maxlength="3000"></textarea></label>
+<label class="field"><span>附上圖片</span><input id="submission-images" type="file" accept="image/*" multiple>
+<small>可直接在表單貼上截圖，或選擇圖片檔。最多 3 張，留言和圖片至少提供一項。</small></label>
+<ul id="image-previews" class="image-previews" aria-label="附件預覽" hidden></ul>
 <label class="field"><span>產品連結（選填）</span><input name="url" type="url" maxlength="800"></label>
 <button class="button" type="submit">送出留言</button>
 </form>
 <p id="submission-result" role="status" aria-live="polite" tabindex="-1" hidden></p>
 <p><a id="back-to-tool" href="index.html#catalog">返回工具目錄</a></p>
-</section></main><script defer src="contribute.js"></script>""")
+</section></main><script defer src="contribute.js?v={CONTRIBUTE_VERSION}"></script>""")
 
 
 def main():

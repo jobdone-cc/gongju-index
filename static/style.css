@@ -9,3 +9,7 @@
 .detail-byline{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
 .detail-byline p{margin:0;overflow-wrap:anywhere}
 .author-link{flex:none;padding-block:6px;font-size:.875rem;text-align:right}
+.image-previews{display:flex;flex-wrap:wrap;gap:12px;padding:0;margin:0 0 18px;list-style:none}
+.image-previews li{display:grid;gap:4px;width:112px}
+.image-previews img{width:112px;height:80px;object-fit:contain;background:var(--bg);border:1px solid var(--line);border-radius:6px}
+.image-previews button{justify-self:start;border:0;background:none;color:var(--blue);font-size:.875rem;padding:4px 0}

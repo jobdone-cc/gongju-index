@@ -1,5 +1,8 @@
 const allowedOrigin = "https://jobdone-cc.github.io";
-const maxBodyBytes = 20000;
+const workerOrigin = "https://gongju-author-inbox.jobdone-cc.workers.dev";
+const maxImageBytes = 550000;
+const maxBodyBytes = 2250000;
+const uuid = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/;
 
 async function readBody(stream) {
   const reader = stream.getReader();
@@ -28,6 +31,21 @@ function validUrl(value) {
   }
 }
 
+function decodeImage(value) {
+  const prefix = "data:image/jpeg;base64,";
+  if (typeof value !== "string" || !value.startsWith(prefix)
+      || value.length > prefix.length + 4 * Math.ceil(maxImageBytes / 3)) {
+    throw new TypeError("Invalid image");
+  }
+  const bytes = Uint8Array.from(atob(value.slice(prefix.length)), (character) => character.charCodeAt(0));
+  if (bytes.length < 6 || bytes.length > maxImageBytes
+      || bytes[0] !== 255 || bytes[1] !== 216 || bytes[2] !== 255
+      || bytes.at(-2) !== 255 || bytes.at(-1) !== 217) {
+    throw new TypeError("Invalid JPEG");
+  }
+  return bytes.buffer;
+}
+
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin");
@@ -36,7 +54,29 @@ export default {
     if (origin === allowedOrigin) headers["Access-Control-Allow-Origin"] = allowedOrigin;
     const reply = (value, status = 200) => Response.json(value, { status, headers });
 
-    if (new URL(request.url).pathname !== "/submit") return reply({ error: "無此頁面。" }, 404);
+    const path = new URL(request.url).pathname;
+    if (request.method === "GET" && path === "/submission-count") {
+      const hour = 3600000;
+      const end = new Date(Math.floor(Date.now() / hour) * hour);
+      const start = new Date(end.getTime() - hour);
+      const iso = (date) => date.toISOString().replace(".000Z", "Z");
+      const row = await env.DB.prepare(
+        "SELECT COUNT(*) AS count FROM author_submissions WHERE received_at >= ? AND received_at < ? AND status = 'pending'"
+      ).bind(iso(start), iso(end)).first();
+      return reply({ start_utc: start.toISOString(), end_utc: end.toISOString(), pending: row.count });
+    }
+    if (request.method === "GET" && path.startsWith("/attachment/")) {
+      const token = path.slice("/attachment/".length);
+      if (!uuid.test(token)) return reply({ error: "找不到圖片。" }, 404);
+      const row = await env.DB.prepare("SELECT jpeg FROM author_submission_images WHERE token = ?").bind(token).first();
+      if (!row) return reply({ error: "找不到圖片。" }, 404);
+      return new Response(new Uint8Array(row.jpeg), { headers: { ...headers,
+        "Content-Type": "image/jpeg", "Content-Disposition": 'inline; filename="attachment.jpg"',
+        "Content-Security-Policy": "default-src 'none'", "Referrer-Policy": "no-referrer",
+        "X-Robots-Tag": "noindex, nofollow",
+      } });
+    }
+    if (path !== "/submit") return reply({ error: "無此頁面。" }, 404);
     if (origin !== allowedOrigin) return reply({ error: "表單來源不符。" }, 403);
     if (request.method === "OPTIONS") {
       return new Response(null, { status: 204, headers: {
@@ -55,18 +95,32 @@ export default {
     } catch {
       return reply({ error: "表單格式或長度有誤。" }, 400);
     }
-    const { id, target, product_name, message, url } = data ?? {};
-    if (typeof id !== "string" || !/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(id)
+    const { id, target, product_name, message, url, images = [] } = data ?? {};
+    if (typeof id !== "string" || !uuid.test(id)
         || typeof target !== "string" || !/^[a-z0-9-]{0,80}$/.test(target)
         || typeof product_name !== "string" || !product_name.trim() || product_name.length > 100
-        || typeof message !== "string" || !message.trim() || message.length > 3000
+        || typeof message !== "string" || message.length > 3000
+        || !Array.isArray(images) || images.length > 3 || (!message.trim() && !images.length)
         || typeof url !== "string" || url.length > 800 || !validUrl(url.trim())) {
       return reply({ error: "請核對工具名稱、留言長度和連結。" }, 400);
     }
+    let pictures;
     try {
-      await env.DB.prepare(
+      pictures = images.map(decodeImage);
+    } catch {
+      return reply({ error: "圖片格式或大小有誤，請重新選擇圖片。" }, 400);
+    }
+    try {
+      const submission = env.DB.prepare(
         "INSERT INTO author_submissions (id, tool_id, product_name, message, source_url) VALUES (?, ?, ?, ?, ?) ON CONFLICT(id) DO NOTHING"
-      ).bind(id, target, product_name.trim(), message.trim(), url.trim()).run();
+      ).bind(id, target, product_name.trim(), message.trim(), url.trim());
+      const attachments = pictures.map((jpeg) => {
+        const token = crypto.randomUUID();
+        return env.DB.prepare(
+          "INSERT INTO author_submission_images (token, submission_id, product_name, preview_url, jpeg) SELECT ?, ?, ?, ?, ? WHERE changes() = 1"
+        ).bind(token, id, product_name.trim(), workerOrigin + "/attachment/" + token, jpeg);
+      });
+      await env.DB.batch([submission, ...attachments]);
     } catch {
       return reply({ error: "目前無法確認留言已送達，請重試。" }, 503);
     }
