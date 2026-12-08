@@ -18,8 +18,8 @@ ROOT = Path(__file__).resolve().parent
 SEED = json.loads((ROOT / "seed.json").read_text())
 SITE_NAME = "土木建築工程工具大全"
 HERO_TITLE = ("見證大工具開發時代", "營造APP維基百科")
-CATEGORIES = ("工地影像", "施工日誌", "案場管理", "工班派工", "估價算料", "巡檢驗收", "工程計算", "工程法規")
-STAGES = ("正式產品", "測試中", "社群線索")
+CATEGORIES = ("工地影像", "施工日誌", "案場管理", "工班派工", "估價算料", "巡檢驗收", "工程計算", "工程法規", "投標與預算")
+STAGES = ("正式產品", "測試中", "網頁預覽", "社群線索")
 FIELDS = {
     "name": ("產品名稱", 100),
     "summary": ("一句話介紹", 170),

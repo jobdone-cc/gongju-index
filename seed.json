@@ -900,5 +900,45 @@
         "https://news.concrete.tw/2026/11/rc_01219815128.html"
       ]
     ]
+  },
+  {
+    "id": "proposal-showcase",
+    "name": "標案參謀室｜服務建議書案例展示",
+    "category": "投標與預算",
+    "stage": "網頁預覽",
+    "developer": "",
+    "summary": "瀏覽公共工程投標可參考的服務建議書案例，可依領域搜尋，線上閱讀或下載 PDF。",
+    "description": "",
+    "features": [
+      "首頁標示收錄 12 份完整 PDF 範例",
+      "可用範例對照評選項目與建議書章節"
+    ],
+    "verification": "2026-12-08 查核公開網頁。網站提供案例展示，開發者或公司名稱未核實。",
+    "sources": [
+      [
+        "公開網頁",
+        "https://proposal-showcase.preview.tenonry.net/"
+      ]
+    ]
+  },
+  {
+    "id": "pcces-item-review",
+    "name": "PCCES 工項校正",
+    "category": "投標與預算",
+    "stage": "網頁預覽",
+    "developer": "",
+    "summary": "依預覽頁說明，可匯入 PCCES XML 或預算書 Excel，取得工項編碼候選，核對名稱、單位與規格後再套用。",
+    "description": "",
+    "features": [
+      "列候選 PCCES 工項編碼供人工核對",
+      "預覽頁列出可下載供匯回 PCCES 的修正檔"
+    ],
+    "verification": "2026-12-08 查核公開預覽頁。未上傳預算書，也未驗證修正檔匯回 PCCES 的結果。開發者或公司名稱未核實。",
+    "sources": [
+      [
+        "公開網頁",
+        "https://pcces.preview.tenonry.net/"
+      ]
+    ]
   }
 ]
