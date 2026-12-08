@@ -13,3 +13,4 @@
 .image-previews li{display:grid;gap:4px;width:112px}
 .image-previews img{width:112px;height:80px;object-fit:contain;background:var(--bg);border:1px solid var(--line);border-radius:6px}
 .image-previews button{justify-self:start;border:0;background:none;color:var(--blue);font-size:.875rem;padding:4px 0}
+.screenshot-gallery h2{margin-bottom:16px}.screenshot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}.screenshot-grid figure{margin:0;min-width:0}.screenshot-grid img{display:block;width:100%;max-height:420px;object-fit:contain;object-position:top;background:var(--bg);border:1px solid var(--line);border-radius:9px}.screenshot-grid figcaption{margin-top:6px;color:var(--muted);font-size:.9rem;line-height:1.4}

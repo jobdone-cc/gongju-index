@@ -69,6 +69,17 @@
       "合約、設計圖和估價單集中存放；工程行事曆、節點提醒、QR 進專案及 LINE 登入。"
     ],
     "verification": "GPS／QR 是出勤紀錄方法，不自動構成無法造假的證明；薪資、會計與權限的實際深度仍需驗證。",
+    "screenshots": [
+      {"file": "01-store.png", "caption": "Google Play 商店頁"},
+      {"file": "01-entry.png", "caption": "登入入口"},
+      {"file": "01-home.png", "caption": "建立測試工程行後的案件首頁"},
+      {"file": "01-create.png", "caption": "新增案件表單"},
+      {"file": "01-case.png", "caption": "測試案件總覽"},
+      {"file": "01-progress.png", "caption": "案件進度頁"},
+      {"file": "01-progress-result.png", "caption": "送出進度時要求選擇負責員工"},
+      {"file": "01-employee-list.png", "caption": "負責員工選單目前沒有可指派員工"},
+      {"file": "01-employee-management.png", "caption": "員工管理頁顯示尚未新增師傅"}
+    ],
     "sources": [
       [
         "App Store",
@@ -432,6 +443,13 @@
       "AI 用自然語言查工地、派工與材料，準備報價草稿；知識文章、首頁版型和 iOS 小工具。"
     ],
     "verification": "AI 寫入需確認，正式報價不自動發布。Facebook 未具名工班 App 貼文與此品牌功能相似，未確認前不重複計數。",
+    "screenshots": [
+      {"file": "02-store.png", "caption": "Google Play 搜尋結果"},
+      {"file": "02-entry.png", "caption": "工具首頁（未登入）"},
+      {"file": "02-conversion.png", "caption": "1 英吋換算結果"},
+      {"file": "02-briefing.png", "caption": "Crew PRO 頁面與互動示範入口"},
+      {"file": "02-demo.png", "caption": "派工互動示範（畫面標示為範例資料）"}
+    ],
     "sources": [
       [
         "App Store",
@@ -459,6 +477,11 @@
       "施工前中後照片、合約或單據附件、留言與日誌；付費團隊帳號有編輯及檢視權限。"
     ],
     "verification": "版本記錄提單機使用，但資料哪些在本機、哪些需雲端，應逐項核對。未見完整工程排程前置網路或公共工程表單承諾。",
+    "screenshots": [
+      {"file": "03-search.png", "caption": "Google Play 搜尋結果"},
+      {"file": "03-entry.png", "caption": "Google 帳號登入入口"},
+      {"file": "03-google-result.png", "caption": "Google 登入失敗，錯誤碼 10"}
+    ],
     "sources": [
       [
         "App Store",
@@ -486,6 +509,10 @@
       "產品家族另含業主版與快速報價系統；快速報價頁介紹客戶回簽後可查簽名與時間的 PDF。"
     ],
     "verification": "ERP 名稱不等於已包含完整總帳、稅務或採購模組；每個 App 可操作的功能需分別核對。",
+    "screenshots": [
+      {"file": "04-store.png", "caption": "Google Play 商店頁與官方宣傳畫面"},
+      {"file": "04-entry.png", "caption": "登入與註冊入口；畫面註明登入後才能體驗 Demo"}
+    ],
     "sources": [
       [
         "ERP App",
@@ -931,7 +958,10 @@
       "技師可透過 App 或網頁接單並查行程。",
       "管理端可按案件彙整與計算技師薪酬。"
     ],
-    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-07-30）。廠商資料描述抽成及薪酬計算。實際付款流程待查。",
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-07-30）。廠商資料描述抽成及薪酬計算。2026-12-05 模擬器安裝停在 Google Play 的 Pending 狀態，未進入 App；功能未實測。實際付款流程待查。",
+    "screenshots": [
+      {"file": "05-newdate-store.png", "caption": "Google Play 商店頁；本輪安裝未完成"}
+    ],
     "sources": [
       [
         "台灣 App Store",

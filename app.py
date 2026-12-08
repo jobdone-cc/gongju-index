@@ -93,6 +93,21 @@ def card(p):
 {"<span>作者補充</span>" if p.get("author") else ""}</div></a>"""
 
 
+def screenshot_gallery(product, prefix):
+    screenshots = product.get("screenshots", [])
+    if not screenshots:
+        return ""
+    figures = []
+    for screenshot in screenshots:
+        filename = screenshot["file"]
+        if not re.fullmatch(r"[a-z0-9-]+\.png", filename):
+            raise ValueError(f"Invalid screenshot filename: {filename}")
+        caption = e(screenshot["caption"])
+        src = e(prefix + quote(filename))
+        figures.append(f'<figure><a href="{src}"><img src="{src}" alt="{caption}" width="1080" height="2400" loading="lazy" decoding="async"></a><figcaption>{caption}</figcaption></figure>')
+    return f'<section class="panel screenshot-gallery"><h2>實測截圖</h2><div class="screenshot-grid">{"".join(figures)}</div></section>'
+
+
 class Directory(ThreadingHTTPServer):
     daemon_threads = True
 
@@ -147,7 +162,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("X-Content-Type-Options", "nosniff")
         self.send_header("Referrer-Policy", "no-referrer")
         self.send_header("Content-Security-Policy",
-                         "default-src 'none'; style-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'")
+                         "default-src 'none'; style-src 'self'; img-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'")
         self.send_header("Cache-Control", "no-store")
         for key, value in headers:
             self.send_header(key, value)
@@ -193,6 +208,12 @@ class Handler(BaseHTTPRequestHandler):
             self.review()
         elif path.path == "/static/style.css":
             self.send((ROOT / "static/style.css").read_bytes(), mime="text/css; charset=utf-8")
+        elif match := re.fullmatch(r"/static/screenshots/([a-z0-9-]+\.png)", path.path):
+            image = ROOT / "static" / "screenshots" / match[1]
+            if image.is_file():
+                self.send(image.read_bytes(), mime="image/png")
+            else:
+                self.error(404, "找不到這張截圖。")
         elif re.fullmatch(r"/tools/[a-z0-9-]+", path.path):
             product = self.server.products().get(path.path.split("/")[-1])
             if product:
@@ -259,7 +280,7 @@ class Handler(BaseHTTPRequestHandler):
 {flag(p['stage'])}{market_badge(p)}<h1>{e(p['name'])}</h1>
 <div class="detail-byline"><p class="muted">{e(p['developer'])}</p>
 <a class="author-link" href="/submit?target={quote(p['id'])}">我是作者</a></div></div>
-{editorial}{author}</main>""")
+{editorial}{author}{screenshot_gallery(p, "/static/screenshots/")}</main>""")
 
     def form(self, values, message="", status=HTTPStatus.OK):
         products = self.server.products()

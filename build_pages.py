@@ -7,7 +7,7 @@ from urllib.parse import quote
 
 from app import (
     CATEGORIES, ROOT, SEED, SITE_NAME, STAGES, card, e, external, flag,
-    hero_title, market_badge, options, summary_text,
+    hero_title, market_badge, options, screenshot_gallery, summary_text,
 )
 
 OUT = ROOT / "docs"
@@ -93,7 +93,7 @@ def detail(p):
 {"<p>" + e(p["description"]) + "</p>" if p["description"] else ""}
 {"<ul>" + features + "</ul>" if features else ""}
 {"<p class='muted'>查核備註｜" + e(verification) + "</p>" if verification else ""}
-{"<h3>公開來源</h3><ul>" + sources + "</ul>" if sources else ""}</section></main>""", prefix="../", tag_manager=True)
+{"<h3>公開來源</h3><ul>" + sources + "</ul>" if sources else ""}</section>{screenshot_gallery(p, "../static/screenshots/")}</main>""", prefix="../", tag_manager=True)
 
 
 def contribute():
@@ -129,6 +129,7 @@ def main():
     shutil.copyfile(ROOT / "static/style.css", OUT / "static/style.css")
     shutil.copyfile(ROOT / "static/filter.js", OUT / "filter.js")
     shutil.copyfile(ROOT / "static/contribute.js", OUT / "contribute.js")
+    shutil.copytree(ROOT / "static/screenshots", OUT / "static/screenshots", dirs_exist_ok=True)
     (OUT / ".nojekyll").touch()
     (OUT / "index.html").write_text(home(), encoding="utf-8")
     (OUT / "contribute.html").write_text(contribute(), encoding="utf-8")
