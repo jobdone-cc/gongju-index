@@ -755,15 +755,15 @@
     "name": "城光工程 AI 工具",
     "category": "施工日誌",
     "stage": "社群線索",
-    "developer": "Threads @ctiy_glow",
-    "summary": "團隊開發了九款工程 AI 工具，貼文提到施工日誌、品管文件與工程行政。",
+    "developer": "城光顧問公司／Threads @ctiy_glow",
+    "summary": "團隊表示已開發九款工程 AI 工具，並招募 5～10 位營造業或工程從業人員參與試用共創。貼文提到施工日誌、品管文件與行政作業是團隊想處理的場景。",
     "description": "",
     "features": [],
-    "verification": "依公開招募貼文截圖整理，原貼直連待補，下方為發文帳號。",
+    "verification": "2026-12-08 查核。貼文未逐款列出工具名稱或功能，也未附公開下載入口。",
     "sources": [
       [
-        "Threads 帳號",
-        "https://www.threads.com/@ctiy_glow"
+        "Threads 招募原文",
+        "https://www.threads.com/@ctiy_glow/post/DgjDOyMk6rK"
       ]
     ]
   },
@@ -1531,6 +1531,49 @@
       [
         "LINE｜Android 封閉測試",
         "https://openchat.line.me/tw/cover/dDS27Y0pUCN1JO7RCT7xp8tFMClaMNx8Fv75AtcucoVFDEddXbcMYnGMdxQ"
+      ]
+    ]
+  },
+  {
+    "id": "muse-cam",
+    "name": "Muse Cam",
+    "category": "工地影像",
+    "stage": "社群線索",
+    "developer": "林敬謙／繆思雅集",
+    "summary": "作者用 AI 開發工程相機，透過 GPS 對應案場，把施工照片整理成工作日誌。工具目前供公司內部使用。",
+    "description": "",
+    "features": [
+      "照片自動加入時間、拍攝者及公司標誌，有浮水印和無浮水印各留一份。",
+      "依案場分類照片並做兩份雲端備份，業主可查看自己的工程相簿。",
+      "AI 先產生日誌，由人員核對後再以 LINE 發給業主。",
+      "可產出 PDF，結案後彙整成冊。"
+    ],
+    "verification": "2026-12-08 查核。功能與使用範圍依作者原文，貼文稱暫不開放下載。",
+    "sources": [
+      [
+        "Threads 作者原文",
+        "https://www.threads.com/@yichenlin1517/post/Dghd76JEo3F"
+      ],
+      [
+        "公司官網｜作者介紹",
+        "https://www.muse-aristo.com.tw/article.php?cid=135&lang=tw&tb=3"
+      ]
+    ]
+  },
+  {
+    "id": "cityglow-bid-fit",
+    "name": "城光｜政府標案履約能力檢測",
+    "category": "投標與預算",
+    "stage": "社群線索",
+    "developer": "城光顧問公司／Threads @ctiy_glow",
+    "summary": "輸入公司基本履約能力和有意投的標案，工具會提供初步檢測。",
+    "description": "",
+    "features": [],
+    "verification": "2026-12-08 查核。貼文招募首批使用者。評估項目、檢測方法及公開入口待查。",
+    "sources": [
+      [
+        "Threads 作者原文",
+        "https://www.threads.com/@ctiy_glow/post/DaMvr3IEbLf"
       ]
     ]
   }
