@@ -78,7 +78,8 @@
       {"file": "01-progress.png", "caption": "案件進度頁"},
       {"file": "01-progress-result.png", "caption": "送出進度時要求選擇負責員工"},
       {"file": "01-employee-list.png", "caption": "負責員工選單目前沒有可指派員工"},
-      {"file": "01-employee-management.png", "caption": "員工管理頁顯示尚未新增師傅"}
+      {"file": "01-employee-management.png", "caption": "員工管理頁顯示尚未新增師傅"},
+      {"file": "06-myjob-installed.png", "caption": "重新擷取：Google Play 顯示「解除安裝／開啟」，App 已安裝", "width": 1080, "height": 1000}
     ],
     "sources": [
       [
@@ -448,7 +449,8 @@
       {"file": "02-entry.png", "caption": "工具首頁（未登入）"},
       {"file": "02-conversion.png", "caption": "1 英吋換算結果"},
       {"file": "02-briefing.png", "caption": "Crew PRO 頁面與互動示範入口"},
-      {"file": "02-demo.png", "caption": "派工互動示範（畫面標示為範例資料）"}
+      {"file": "02-demo.png", "caption": "派工互動示範（畫面標示為範例資料）"},
+      {"file": "06-zhanshen-install-info.png", "caption": "重新擷取：Android App 資訊頁顯示「解除安裝」，App 已安裝", "width": 1080, "height": 900}
     ],
     "sources": [
       [
@@ -480,7 +482,8 @@
     "screenshots": [
       {"file": "03-search.png", "caption": "Google Play 搜尋結果"},
       {"file": "03-entry.png", "caption": "Google 帳號登入入口"},
-      {"file": "03-google-result.png", "caption": "Google 登入失敗，錯誤碼 10"}
+      {"file": "03-google-result.png", "caption": "Google 登入失敗，錯誤碼 10"},
+      {"file": "06-workcrew-installed.png", "caption": "重新擷取：Google Play 顯示「解除安裝／開啟」，App 已安裝", "width": 1080, "height": 1000}
     ],
     "sources": [
       [
@@ -511,7 +514,8 @@
     "verification": "ERP 名稱不等於已包含完整總帳、稅務或採購模組；每個 App 可操作的功能需分別核對。",
     "screenshots": [
       {"file": "04-store.png", "caption": "Google Play 商店頁與官方宣傳畫面"},
-      {"file": "04-entry.png", "caption": "登入與註冊入口；畫面註明登入後才能體驗 Demo"}
+      {"file": "04-entry.png", "caption": "登入與註冊入口；畫面註明登入後才能體驗 Demo"},
+      {"file": "06-ezid-installed.png", "caption": "重新擷取：Google Play 顯示「解除安裝／更新」，App 已安裝", "width": 1080, "height": 1000}
     ],
     "sources": [
       [
@@ -958,9 +962,10 @@
       "技師可透過 App 或網頁接單並查行程。",
       "管理端可按案件彙整與計算技師薪酬。"
     ],
-    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-07-30）。廠商資料描述抽成及薪酬計算。2026-12-05 模擬器安裝停在 Google Play 的 Pending 狀態，未進入 App；功能未實測。實際付款流程待查。",
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-07-30）。廠商資料描述抽成及薪酬計算。2026-12-05 模擬器安裝曾停在 Google Play 的 Pending 狀態；2026-12-08 重新確認已安裝，Google Play 顯示「開啟」。功能尚未實測，實際付款流程待查。",
     "screenshots": [
-      {"file": "05-newdate-store.png", "caption": "Google Play 商店頁；本輪安裝未完成"}
+      {"file": "05-newdate-store.png", "caption": "Google Play 商店頁；2026-12-05 安裝停在 Pending"},
+      {"file": "06-newdate-installed.png", "caption": "重新擷取：Google Play 顯示「解除安裝／開啟」，目前已安裝", "width": 1080, "height": 1000}
     ],
     "sources": [
       [

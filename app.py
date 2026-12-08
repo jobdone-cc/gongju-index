@@ -102,9 +102,12 @@ def screenshot_gallery(product, prefix):
         filename = screenshot["file"]
         if not re.fullmatch(r"[a-z0-9-]+\.png", filename):
             raise ValueError(f"Invalid screenshot filename: {filename}")
+        width, height = screenshot.get("width", 1080), screenshot.get("height", 2400)
+        if not isinstance(width, int) or not isinstance(height, int) or width <= 0 or height <= 0:
+            raise ValueError("Invalid screenshot dimensions")
         caption = e(screenshot["caption"])
         src = e(prefix + quote(filename))
-        figures.append(f'<figure><a href="{src}"><img src="{src}" alt="{caption}" width="1080" height="2400" loading="lazy" decoding="async"></a><figcaption>{caption}</figcaption></figure>')
+        figures.append(f'<figure><a href="{src}"><img src="{src}" alt="{caption}" width="{width}" height="{height}" loading="lazy" decoding="async"></a><figcaption>{caption}</figcaption></figure>')
     return f'<section class="panel screenshot-gallery"><h2>實測截圖</h2><div class="screenshot-grid">{"".join(figures)}</div></section>'
 
 
