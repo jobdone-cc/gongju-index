@@ -7,7 +7,7 @@ from urllib.parse import quote
 
 from app import (
     CATEGORIES, ROOT, SEED, SITE_NAME, STAGES, card, e, external, flag,
-    hero_title, market_badge, options, screenshot_gallery, summary_text,
+    hero_title, market_badge, options, price_badge, screenshot_gallery, summary_text,
 )
 
 OUT = ROOT / "docs"
@@ -86,7 +86,7 @@ def detail(p):
     verification = p["verification"].replace("使用者提供的", "")
     return layout(p["name"], f"""<main class="wrap content narrow detail">
 <div class="detail-top"><p><a href="../index.html#catalog">工具目錄</a> / {e(p['category'])}</p>
-{flag(p['stage'])}{market_badge(p)}<h1>{e(p['name'])}</h1>
+{flag(p['stage'])}{market_badge(p)}{price_badge(p)}<h1>{e(p['name'])}</h1>
 <div class="detail-byline"><p class="muted">{e(p['developer'])}</p>
 <a class="author-link" href="../contribute.html?target={quote(p['id'])}">我是作者</a></div></div>
 <section class="panel"><h2>{heading}</h2><p>{e(summary_text(p))}</p>

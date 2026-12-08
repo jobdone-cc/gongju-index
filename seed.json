@@ -152,10 +152,15 @@
       "文件多頁掃描、旋轉排序、逐頁簽名；Apple Watch、桌面小工具、控制中心快捷與即時動態降低操作次數。"
     ],
     "verification": "官網美元方案和台灣商店內購金額不是同一計費頁，不能直接當同期間報價比較；完整離線能力與薪資計算邊界需另確認。",
+    "price": "Solo US$10／月起；30 天免費試用",
     "sources": [
       [
         "官網",
         "https://everywhere-design.com/"
+      ],
+      [
+        "官方方案與費用",
+        "https://everywhere-design.com/pricing"
       ],
       [
         "App Store",
@@ -616,6 +621,7 @@
     "description": "",
     "features": [],
     "verification": "已核對產品官網，站方表示試營運期間免費。開發公司、帳號開通與功能實測待確認。",
+    "price": "試營運期間免費",
     "sources": [
       [
         "產品官網",

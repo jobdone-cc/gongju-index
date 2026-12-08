@@ -76,6 +76,11 @@ def market_badge(product):
     return f'<span class="tag{" early" if market != "台灣公司" else ""}">{e(market)}</span>'
 
 
+def price_badge(product):
+    price = product.get("price")
+    return f'<span class="tag">費用：{e(price)}</span>' if price else ""
+
+
 def hero_title():
     return "<br>".join(map(e, HERO_TITLE))
 
@@ -89,7 +94,7 @@ def card(p):
     return f"""<a class="card" href="/tools/{quote(p['id'])}">
 <div class="card-top"><span class="tile" data-cat="{e(p['category'])}" aria-hidden="true">{e(p['name'][0])}</span>
 <h3>{e(p['name'])}</h3></div><p>{e(summary_text(p))}</p>
-<div class="card-footer"><span>{e(p['category'])}</span>{flag(p['stage'])}{market_badge(p)}
+<div class="card-footer"><span>{e(p['category'])}</span>{flag(p['stage'])}{market_badge(p)}{price_badge(p)}
 {"<span>作者補充</span>" if p.get("author") else ""}</div></a>"""
 
 
@@ -280,7 +285,7 @@ class Handler(BaseHTTPRequestHandler):
 <h3>功能與使用情境</h3><p class="pre">{e(a['description'])}</p>{link}</section>"""
         self.render(p["name"], f"""<main class="wrap content narrow detail">
 <div class="detail-top"><p><a href="/#catalog">工具目錄</a> / {e(p['category'])}</p>
-{flag(p['stage'])}{market_badge(p)}<h1>{e(p['name'])}</h1>
+{flag(p['stage'])}{market_badge(p)}{price_badge(p)}<h1>{e(p['name'])}</h1>
 <div class="detail-byline"><p class="muted">{e(p['developer'])}</p>
 <a class="author-link" href="/submit?target={quote(p['id'])}">我是作者</a></div></div>
 {editorial}{author}{screenshot_gallery(p, "/static/screenshots/")}</main>""")
