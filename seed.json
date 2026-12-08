@@ -919,31 +919,6 @@
     ]
   },
   {
-    "id": "jobbook",
-    "name": "JobBook",
-    "category": "工班派工",
-    "stage": "正式產品",
-    "developer": "Animesh Sharma",
-    "summary": "給單人接案的水電、冷氣與裝修師傅管理預約、工作進度及收款。",
-    "description": "",
-    "features": [
-      "行程按時間排列，逐筆更新出發、到場及完成狀態。",
-      "客戶資料保留地址與進出注意事項。現場可離線記錄。",
-      "可依客戶偏好設定訊息語言，裝有 LINE 時可使用 LINE 聯絡。"
-    ],
-    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-08-16）。開發者為海外產品的作者，商店版本紀錄明列台灣地址和手機號碼格式。",
-    "sources": [
-      [
-        "台灣 App Store",
-        "https://apps.apple.com/tw/app/jobbook-%E6%B0%B4%E9%9B%BB%E5%86%B7%E6%B0%A3%E5%B8%AB%E5%82%85%E6%8E%A5%E6%A1%88%E6%B4%BE%E5%B7%A5-%E8%A1%8C%E7%A8%8B%E8%88%87%E5%B7%A5%E4%BD%9C%E7%AE%A1%E7%90%86/id6798126220"
-      ],
-      [
-        "開發者產品頁",
-        "https://www.iamanimesh.com/jobbook.html"
-      ]
-    ]
-  },
-  {
     "id": "newdate",
     "name": "NewDate 預約管理",
     "category": "工班派工",
@@ -1555,106 +1530,6 @@
     ]
   },
   {
-    "id": "engineeringtong",
-    "name": "工程通",
-    "category": "案場管理",
-    "stage": "正式產品",
-    "market": "海外開發",
-    "developer": "QIYU TIMES NETWORK TECHNOLOGY (BEIJING) CO., LTD.",
-    "summary": "工程公司的項目、費用、合約與辦公管理平台。",
-    "description": "",
-    "features": [
-      "依專案追蹤成本、資金、進度、物資、出勤和工程結算。",
-      "可在手機處理業務審核，企業可依內部分工設定工作流程。"
-    ],
-    "verification": "2026-12-08 查核。台灣 App Store 已上架。商店供應商列為北京公司。官網以中國工程企業為服務對象。",
-    "sources": [
-      [
-        "台灣 App Store",
-        "https://apps.apple.com/tw/app/%E5%B7%A5%E7%A8%8B%E9%80%9A-%E4%B8%80%E7%AB%99%E5%BC%8F%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86%E5%B9%B3%E5%8F%B0/id1450908663"
-      ],
-      [
-        "產品官網",
-        "https://www.gongchengtong.net/web-static/main/index.html"
-      ]
-    ]
-  },
-  {
-    "id": "bidcraft",
-    "name": "BidCraft",
-    "category": "估價算料",
-    "stage": "正式產品",
-    "market": "海外開發",
-    "developer": "ODEL DEV LLC",
-    "summary": "為承包商製作估價單、收客戶確認，再轉成發票。",
-    "description": "",
-    "features": [
-      "估價項目可填數量、尺寸、人工、材料、折扣和稅費，並可重用範本。",
-      "客戶接受後可生成發票，在 App 追蹤到期日與未付款項。"
-    ],
-    "verification": "2026-12-08 查核。台灣 App Store 已上架。開發者提供多語產品資訊。台灣統一發票或電子發票介接待查。",
-    "sources": [
-      [
-        "台灣 App Store",
-        "https://apps.apple.com/tw/app/%E5%B7%A5%E7%A8%8B%E5%A0%B1%E5%83%B9%E4%BC%B0%E7%AE%97%E8%88%87%E7%99%BC%E7%A5%A8%E8%A3%BD%E4%BD%9C-bidcraft/id6769814115"
-      ],
-      [
-        "產品官網",
-        "https://www.odel.dev/app/bidcraft"
-      ]
-    ]
-  },
-  {
-    "id": "markpix",
-    "name": "MarkPix",
-    "category": "工地影像",
-    "stage": "正式產品",
-    "market": "海外開發",
-    "developer": "Oguzhan TANRIVERDI",
-    "summary": "在照片與影片加上 GPS、地址、時間等現場資訊的相機。",
-    "description": "",
-    "features": [
-      "可選用經緯度、海拔、微縮地圖與其他欄位。",
-      "依官方說明可保留原圖及已加註版本，並支援照片標註和 PDF 報告。"
-    ],
-    "verification": "2026-12-08 查核。台灣 App Store 已上架。多語系產品，商店列出繁體中文與可調整的日期、座標或單位格式。",
-    "sources": [
-      [
-        "台灣 App Store",
-        "https://apps.apple.com/tw/app/%E6%99%82%E9%96%93%E6%88%B3%E8%A8%98%E7%9B%B8%E6%A9%9F-gps%E5%AE%9A%E4%BD%8D%E6%89%93%E5%8D%A1%E7%9B%B8%E6%A9%9F-markpix/id6770331545"
-      ],
-      [
-        "產品官網",
-        "https://getmarkpix.com/"
-      ]
-    ]
-  },
-  {
-    "id": "obrafacil",
-    "name": "ObraFácil",
-    "category": "施工日誌",
-    "stage": "正式產品",
-    "market": "海外開發",
-    "developer": "Jessica Cristina Gomes de Freitas",
-    "summary": "把日誌、工程進度、成本與業主查閱放在同一個專案。",
-    "description": "",
-    "features": [
-      "日誌填天氣、人員、工項，附照片和簽名。無網路時可先存手機。",
-      "自主檢查可記缺失、負責人和期限。業主可依權限查看進度、日誌及照片。"
-    ],
-    "verification": "2026-12-08 查核。台灣 App Store 已上架。巴西開發的多語產品，有繁中商店文案。台灣公共工程表單適用性待查。",
-    "sources": [
-      [
-        "台灣 App Store",
-        "https://apps.apple.com/tw/app/obraf%C3%A1cil-%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86-%E6%96%BD%E5%B7%A5%E6%97%A5%E8%AA%8C/id6760675010"
-      ],
-      [
-        "產品官網",
-        "https://appobrafacil.expertbr.com/"
-      ]
-    ]
-  },
-  {
     "id": "genbalog",
     "name": "Genbalog",
     "category": "工地影像",
@@ -1672,31 +1547,6 @@
       [
         "台灣 App Store",
         "https://apps.apple.com/tw/app/genbalog-%E5%B7%A5%E5%9C%B0%E7%85%A7%E7%89%87%E8%BD%89pdf%E5%B7%A5%E7%A8%8B%E5%A0%B1%E5%91%8A%E6%9B%B8/id6770864162"
-      ]
-    ]
-  },
-  {
-    "id": "provaro",
-    "name": "Provaro",
-    "category": "工地影像",
-    "stage": "正式產品",
-    "market": "海外開發",
-    "developer": "Robert Jensen",
-    "summary": "拍照、標註施工重點，再以自己的公司樣式交付 PDF。",
-    "description": "",
-    "features": [
-      "標註以圖層保留，可回頭編輯；原始照片保留。",
-      "可離線做報告，可選單張、前後並排或網格版面。"
-    ],
-    "verification": "2026-12-08 查核。台灣 App Store 已上架。產品官網提供多國語言。報告的台灣專用格式待查。",
-    "sources": [
-      [
-        "台灣 App Store",
-        "https://apps.apple.com/tw/app/provaro-%E7%8F%BE%E5%A0%B4%E7%85%A7%E7%89%87%E5%A0%B1%E5%91%8A/id6800068309"
-      ],
-      [
-        "產品官網",
-        "https://provaro.12f.dk/"
       ]
     ]
   },
