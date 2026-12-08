@@ -1,6 +1,8 @@
-"""Build the public, read-only GitHub Pages edition."""
+"""Build the public GitHub Pages edition."""
+import os
 from pathlib import Path
 import shutil
+from urllib.parse import quote
 
 from app import (
     CATEGORIES, ROOT, SEED, SITE_NAME, STAGES, card, e, external, flag,
@@ -8,6 +10,9 @@ from app import (
 )
 
 OUT = ROOT / "docs"
+SUBMISSION_ENDPOINT = os.environ.get(
+    "GONGJU_SUBMISSIONS_URL", "https://gongju-author-inbox.jobdone-cc.workers.dev/submit"
+)
 
 
 def layout(title, content, prefix="", search=False):
@@ -69,7 +74,9 @@ def detail(p):
     verification = p["verification"].replace("使用者提供的", "")
     return layout(p["name"], f"""<main class="wrap content narrow detail">
 <div class="detail-top"><p><a href="../index.html#catalog">工具目錄</a> / {e(p['category'])}</p>
-{flag(p['stage'])}{market_badge(p)}<h1>{e(p['name'])}</h1><p class="muted">{e(p['developer'])}</p></div>
+{flag(p['stage'])}{market_badge(p)}<h1>{e(p['name'])}</h1>
+<div class="detail-byline"><p class="muted">{e(p['developer'])}</p>
+<a class="author-link" href="../contribute.html?target={quote(p['id'])}">我是作者</a></div></div>
 <section class="panel"><h2>{heading}</h2><p>{e(summary_text(p))}</p>
 {"<p>" + e(p["description"]) + "</p>" if p["description"] else ""}
 {"<ul>" + features + "</ul>" if features else ""}
@@ -77,18 +84,36 @@ def detail(p):
 {"<h3>公開來源</h3><ul>" + sources + "</ul>" if sources else ""}</section></main>""", prefix="../")
 
 
+def contribute():
+    tools = "".join(f'<option value="{e(p["id"])}">{e(p["name"])}</option>' for p in SEED)
+    return layout("作者匿名留言", f"""
+<main class="wrap content narrow"><section class="panel">
+<h1>作者匿名留言</h1>
+<p id="submission-intro">分享產品特色、功能或使用情境。送出後由編輯審閱，無法再修改。</p>
+<noscript><p class="notice">請開啟 JavaScript 以送出留言。</p></noscript>
+<form id="author-submission" data-endpoint="{e(SUBMISSION_ENDPOINT)}" aria-describedby="submission-intro" hidden>
+<label id="tool-choice" class="field"><span>工具</span><select name="target">
+<option value="">我要補充尚未收錄的工具</option>{tools}</select></label>
+<p id="selected-tool" hidden></p>
+<label id="new-tool" class="field"><span>工具名稱</span><input name="product_name" maxlength="100" required></label>
+<label class="field"><span>留言</span><textarea name="message" maxlength="3000" required></textarea></label>
+<label class="field"><span>產品連結（選填）</span><input name="url" type="url" maxlength="800"></label>
+<button class="button" type="submit">送出留言</button>
+</form>
+<p id="submission-result" role="status" aria-live="polite" tabindex="-1" hidden></p>
+<p><a id="back-to-tool" href="index.html#catalog">返回工具目錄</a></p>
+</section></main><script defer src="contribute.js"></script>""")
+
+
 def main():
     (OUT / "tools").mkdir(parents=True, exist_ok=True)
     (OUT / "static").mkdir(exist_ok=True)
     shutil.copyfile(ROOT / "static/style.css", OUT / "static/style.css")
     shutil.copyfile(ROOT / "static/filter.js", OUT / "filter.js")
+    shutil.copyfile(ROOT / "static/contribute.js", OUT / "contribute.js")
     (OUT / ".nojekyll").touch()
     (OUT / "index.html").write_text(home(), encoding="utf-8")
-    (OUT / "contribute.html").write_text(layout("作者投稿", """
-<main class="wrap content narrow"><section class="panel"><h1>作者投稿</h1>
-<p>開放後可匿名提供新工具，或補充已收錄產品的特色、優勢與使用情境。投稿會由編輯先審閱。</p>
-<p class="notice">線上投稿尚未開放。</p><a href="index.html#catalog">返回工具目錄</a>
-</section></main>"""), encoding="utf-8")
+    (OUT / "contribute.html").write_text(contribute(), encoding="utf-8")
     for product in SEED:
         (OUT / "tools" / (product["id"] + ".html")).write_text(detail(product), encoding="utf-8")
     print(f"Built {len(SEED)} product pages in {OUT}")

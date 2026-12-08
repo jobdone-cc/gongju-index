@@ -257,8 +257,8 @@ class Handler(BaseHTTPRequestHandler):
         self.render(p["name"], f"""<main class="wrap content narrow detail">
 <div class="detail-top"><p><a href="/#catalog">工具目錄</a> / {e(p['category'])}</p>
 {flag(p['stage'])}{market_badge(p)}<h1>{e(p['name'])}</h1>
-<p class="muted">{e(p['developer'])}</p>
-<a class="button secondary" href="/submit?target={quote(p['id'])}">匿名補充這款工具</a></div>
+<div class="detail-byline"><p class="muted">{e(p['developer'])}</p>
+<a class="author-link" href="/submit?target={quote(p['id'])}">我是作者</a></div></div>
 {editorial}{author}</main>""")
 
     def form(self, values, message="", status=HTTPStatus.OK):

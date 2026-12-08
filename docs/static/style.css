@@ -6,3 +6,6 @@
 [hidden]{display:none!important}
 .catalog-supplement{margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
 .detail-top .tag+.tag{margin-inline-start:8px}
+.detail-byline{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.detail-byline p{margin:0;overflow-wrap:anywhere}
+.author-link{flex:none;padding-block:6px;font-size:.875rem;text-align:right}
