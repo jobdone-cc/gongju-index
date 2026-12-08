@@ -1,0 +1,787 @@
+[
+  {
+    "id": "p12",
+    "name": "Gonday 工地管理與施工日報",
+    "category": "施工日誌",
+    "stage": "正式產品",
+    "developer": "HUAN-PO WANG；法人所在地待核實",
+    "summary": "用同一個工地把進度、事項、廠商回報與每日施工紀錄連起來。",
+    "description": "差異在回報與採納的分工，以及共享事項和私人提醒分離。下包不用安裝 App，直接降低協作導入門檻。",
+    "features": [
+      "日報記出工、天氣、工作與照片，可沿用最近日報明細，輸出正式 PDF。",
+      "大項與細項時間軸呈現原訂和目前計畫，追蹤順延天數。",
+      "安全、品質、進度、業主指示、送審、請款、圖面澄清可建立事項，記下等待對象與追蹤日期。",
+      "工地成員共同填日報與事項；個人提醒與共用追蹤日期分開；業主可用唯讀連結。",
+      "下包透過 QR 或連結免帳號回報，先進待採納區，由工地人員核對後寫入日報。"
+    ],
+    "verification": "官網明列正式 PDF 需網路。照片保存與付費雲端路徑可能隨方案更新，需確認手機本機、備份和 Google Drive 的責任範圍。",
+    "sources": [
+      [
+        "官網",
+        "https://gonday.app/"
+      ],
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/gonday-%E5%B7%A5%E5%9C%B0%E7%AE%A1%E7%90%86-%E6%96%BD%E5%B7%A5%E6%97%A5%E5%A0%B1/id6800538755"
+      ]
+    ]
+  },
+  {
+    "id": "p03",
+    "name": "SiteShot 工地管理相簿",
+    "category": "工地影像",
+    "stage": "正式產品",
+    "developer": "Threads 帳號 siteshot.app；法人所在地待進一步核實",
+    "summary": "以室內設計、統包、監工和裝修團隊為對象，把照片整理成帶有工作脈絡的相簿。",
+    "description": "差異在照片與問題狀態的關聯。它讓同一個缺失的發現與修復能成對回看，比只有資料夾分類更接近現場問題管理。",
+    "features": [
+      "照片分類：拍攝後設定空間、工項與備註，例如客廳、木作或水電；可依分類快速篩選。",
+      "問題追蹤：將問題照片標為待處理，修復後補照片並直接關聯原問題。",
+      "交付與溝通：產出工程紀錄與修復報告，分享照片並保留溝通紀錄。",
+      "團隊功能：版本記錄列出邀請團隊成員共同管理照片與紀錄。",
+      "營運更新：商店列月繳、年繳 Pro 與符合資格者試用；近期版本記錄提到搬遷至 Google Cloud。"
+    ],
+    "verification": "報告格式、離線範圍、權限細度及免費容量仍需實際確認。名稱相近的 Site Shot／Project Site Photos 是不同 App，不能合併。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/siteshot-%E5%B7%A5%E5%9C%B0%E7%AE%A1%E7%90%86%E7%9B%B8%E7%B0%BF/id6784973960"
+      ],
+      [
+        "開發者貼文",
+        "https://www.threads.com/@siteshot.app/post/DYzDP0mGr-Z"
+      ]
+    ]
+  },
+  {
+    "id": "p16",
+    "name": "工多多 MyJob",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "MYJOB CO., LTD.",
+    "summary": "面向小型裝修與專業工班，串接老闆、客戶、師傅三種角色。",
+    "description": "三方共用同一個案子是主要差異：客戶不是只收報告，師傅也有回報入口。聊天、考勤與案別帳務同時存在，範圍比照片工具大。",
+    "features": [
+      "專案設定工項與時程，師傅接派工，回報進度與施工照片；客戶查看工作日誌。",
+      "每案獨立聊天室，圖片、文件與推播集中在專案。",
+      "GPS 與 QR 打卡，記到離場、彙整出勤與異常通知。",
+      "工程帳本分收款、付款，管理預付款和沖銷，提供財務報表。",
+      "合約、設計圖和估價單集中存放；工程行事曆、節點提醒、QR 進專案及 LINE 登入。"
+    ],
+    "verification": "GPS／QR 是出勤紀錄方法，不自動構成無法造假的證明；薪資、會計與權限的實際深度仍需驗證。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/%E5%B7%A5%E5%A4%9A%E5%A4%9A-myjob/id6759590478"
+      ],
+      [
+        "官網",
+        "https://myjob.tw/"
+      ]
+    ]
+  },
+  {
+    "id": "jiang-suan",
+    "name": "匠算",
+    "category": "估價算料",
+    "stage": "正式產品",
+    "developer": "CHIA LIN WU",
+    "summary": "現場量坡度，以坪和台尺算料，再把材料用量帶入 PDF 報價單。",
+    "description": "",
+    "features": [
+      "手機水平儀",
+      "台灣單位算料",
+      "PDF 報價單"
+    ],
+    "verification": "",
+    "sources": [
+      [
+        "官方支援",
+        "https://duocalc.urpig.com/"
+      ]
+    ]
+  },
+  {
+    "id": "p06",
+    "name": "造冊相機 驗收照片與報告",
+    "category": "巡檢驗收",
+    "stage": "正式產品",
+    "developer": "HO-CHIEN SHEN；台灣法人所在地待核實",
+    "summary": "以同一位置的施工前後或前中後照片配對為中心，輸出可編輯驗收文件。",
+    "description": "核心差異是照片配對與後勤 Word 交付，不是以每日時間軸為主。施工、清潔、修繕與改善追蹤可共用同一套欄位流程。",
+    "features": [
+      "案件命名可組合業主、承攬商、地點、樓層或區域；二欄與三欄範本可自訂欄名和編號。",
+      "同一位置可留多張候選，指定正式採用照片；可現拍或匯入相簿照片。",
+      "非破壞性裁切、旋轉、縮放和平移，不直接覆寫 Apple Photos 原圖。",
+      "可選資訊浮水印與單位標誌；按案件批次分享正式照片、候選照片或 Word 報告。",
+      "帳務到期後既有案仍可查看、輸出與刪除；新增案件等操作需要有效授權。"
+    ],
+    "verification": "商店明列沒有開發者雲端同步或多人共編；原圖依賴 Apple Photos，需安排備份。浮水印與定位不代表防偽認證。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/%E9%80%A0%E5%86%8A%E7%9B%B8%E6%A9%9F-%E9%A9%97%E6%94%B6%E7%85%A7%E7%89%87%E8%88%87%E5%A0%B1%E5%91%8A/id6810496612"
+      ]
+    ]
+  },
+  {
+    "id": "p15",
+    "name": "Everywhere Design 工程管理",
+    "category": "案場管理",
+    "stage": "正式產品",
+    "developer": "Everywhere-Design LTD.；法人註冊地待核實",
+    "summary": "把班表、出勤、施工照片、品管、文件和工程記帳整合，強調手機、網頁與手錶的日常使用。",
+    "description": "差異是把多個頻繁動作放到手錶、鎖屏和桌面，並以排班和出勤連到現場工作。對比以文件為中心的 ERP，更著重每天打開的入口。",
+    "features": [
+      "甘特圖依工種排班，工期延後可整段移動；整合待辦與 Google 行事曆。",
+      "GPS 打卡、補登、請假和加班，匯出出勤月報與薪資結算資料。",
+      "施工照片按月份與工種整理；品管照片可畫線、圈選和箭頭，保留原圖。",
+      "材料確認留下人員與日期；施工規範可跨案複製；雜支可記收支並附收據。",
+      "文件多頁掃描、旋轉排序、逐頁簽名；Apple Watch、桌面小工具、控制中心快捷與即時動態降低操作次數。"
+    ],
+    "verification": "官網美元方案和台灣商店內購金額不是同一計費頁，不能直接當同期間報價比較；完整離線能力與薪資計算邊界需另核實。",
+    "sources": [
+      [
+        "官網",
+        "https://everywhere-design.com/"
+      ],
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/everywhere-design-%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86/id6769671189"
+      ]
+    ]
+  },
+  {
+    "id": "p01",
+    "name": "工程萬用相機",
+    "category": "工地影像",
+    "stage": "正式產品",
+    "developer": "智服能股份有限公司",
+    "summary": "以工程照片資訊標示、批次整理和現場交付為入口，讓照片離開 App 後仍能看出案場與工作內容。",
+    "description": "相較只加日期的相機，這款工具把公司、案場、工項與報告串起來。Word 可接續後勤編修，也是與只提供 PDF 的產品不同之處。",
+    "features": [
+      "資訊浮水印：時間、地點、天氣、工作區域、工作內容、拍攝人、備註與公司 Logo；可保存多組公司資料。",
+      "現場拍攝：同一地點連續拍攝，記住拍攝比例；常用案場、棟別與工項可快速帶入。",
+      "既有照片處理：從相簿多選照片，批次補入工程資料、選擇歸屬工程並輸出至工程相簿。",
+      "整理與交付：商店版本記錄列出 Word 與 XLSX 匯出；Threads 開發者另介紹工程照片報告及缺失改善紀錄。",
+      "可靠性細節：儲存空間預檢、同名工程相簿提醒，以及工程名稱與地址修改後同步更新照片資料。"
+    ],
+    "verification": "Threads 最新貼文提及鏡頭切換、重複照片偵測與相簿修復，但商店較早回覆仍稱超廣角待加入；這些能力應按安裝版本確認。欄位可編輯，不能直接當成防偽認證。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/%E5%B7%A5%E7%A8%8B%E8%90%AC%E7%94%A8%E7%9B%B8%E6%A9%9F/id6803324381"
+      ],
+      [
+        "開發者更新",
+        "https://www.threads.com/@jiukonger/post/DgHdPevT9--"
+      ]
+    ]
+  },
+  {
+    "id": "p02",
+    "name": "工程相機 CPMS",
+    "category": "工地影像",
+    "stage": "正式產品",
+    "developer": "TAIWAN SHENG HUO PIN ZHI DEVELOPMENT CO., LTD.；官網說明由傑凱工程團隊設計",
+    "summary": "從防水抓漏實務出發，以案件、工序和檢測時間組織影像。",
+    "description": "最明顯的差異是把檢測程序與經過時間放進照片，而非只記錄快門時間，適合防水試驗與抓漏交付。",
+    "features": [
+      "照片與錄影可帶公司、案號、工序、地點、GPS、地址和時間；依案件、工序與地點歸檔。",
+      "前後對照：可把施工前後照片組成對比圖；重要照片可加星，方便挑選進報告。",
+      "試水計時：牆面、地面與馬桶可各自計時，照片附上試水經過分鐘數；Apple Watch 也可啟動計時。",
+      "報告：PDF 含公司抬頭、分組照片、結論與現場簽名；版本記錄另列可內嵌影片的 HTML 電子報告。",
+      "現場支援：離線拍攝後同步、照片另存手機相簿、手稿或平面圖放進報告、手錶會勘錄音歸案。"
+    ],
+    "verification": "官網將公開版與團隊內部版分開。AI 草稿、進階正式檢測紀錄等內部功能不能全部算進對外 App；廠商所稱證據力仍需保留原圖與完整紀錄支撐。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/%E5%B7%A5%E7%A8%8B%E7%9B%B8%E6%A9%9F-cpms-%E5%B7%A5%E7%A8%8B%E7%B4%80%E9%8C%84/id6790534643"
+      ],
+      [
+        "功能與版本邊界",
+        "https://beyond.tqldc.com.tw/cpms/"
+      ]
+    ]
+  },
+  {
+    "id": "p04",
+    "name": "Zotolu 做頭路",
+    "category": "工地影像",
+    "stage": "正式產品",
+    "developer": "做頭路有限公司",
+    "summary": "把案場照片、任務、協作與照片報表集中管理，面向多案場工程團隊。",
+    "description": "相較個人離線相機，核心在多人協作的照片歸屬與權限。角色與專案層次比單純分享整本相簿更細。",
+    "features": [
+      "照片依專案與任務歸屬，搭配日期、人員及備註，減少照片混在私人相簿與 LINE。",
+      "公司層級負責資料、邀請、審核與專案建立；專案層級負責照片、任務、PDF 與成員權限。",
+      "角色涵蓋主管、工班、師傅、散工與業主；官網將管理成員與協作對象分開描述。",
+      "弱網處理：先連網登入並載入專案，暫時離線時照片進入待上傳佇列，恢復網路後補傳。",
+      "報告：選定工程照片與範本，產生 PDF；社群貼文亦描述以地點、標籤和備註改善日後查找。"
+    ],
+    "verification": "官網明確說明無法完全離線：未登入、未載入專案或背景被系統中止時，部分離線功能不可用。不要把弱網補傳寫成任意情境完整離線。",
+    "sources": [
+      [
+        "功能頁",
+        "https://zotolu.com/features"
+      ],
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/zotolu%E5%81%9A%E9%A0%AD%E8%B7%AF/id6796595627"
+      ],
+      [
+        "社群貼文",
+        "https://www.threads.com/@jfjddd_/post/DdnYY_xGsQJ"
+      ]
+    ]
+  },
+  {
+    "id": "p05",
+    "name": "踏點 FootPoint",
+    "category": "工地影像",
+    "stage": "正式產品",
+    "developer": "Kairong Liou；語果工作室 Logua Studio",
+    "summary": "以專案和地圖點位連接照片、座標、方向與工程交付資料，偏向現勘及空間紀錄。",
+    "description": "差異在位置資料的結構與輸出，能接到 GIS 或工程資料流程；照片方向和坐標精度比一般 GPS 浮水印更具體。",
+    "features": [
+      "每張照片記錄位置、朝向、時間與所屬點位，並可快速帶入工區、工種、施工階段。",
+      "支援 WGS84、台灣 TWD97／TWD67 與 TM2 分帶；地圖可查看點位和照片方向。",
+      "輸出完整版、簡潔版、測量版與現勘版 PDF，可加入公司標誌與封面。",
+      "資料介接：CSV、KML、KMZ、GeoJSON、TXT；CSV 匯入點位可指定坐標系統並預覽。",
+      "保存與移轉：原圖、時間戳及工程資訊浮水印照片包；ZIP 備份還原；自選 iCloud 同步。"
+    ],
+    "verification": "手機 GPS 紀錄不是正式測量成果。需區分坐標轉換精度與定位精度；多人共享案場權限未列為核心能力。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/%E8%B8%8F%E9%BB%9E/id6805722466"
+      ],
+      [
+        "開發者說明",
+        "https://www.threads.com/@mysads0131/post/DetL6MVlAc8"
+      ]
+    ]
+  },
+  {
+    "id": "p07",
+    "name": "工印 工地水印相機",
+    "category": "工地影像",
+    "stage": "正式產品",
+    "developer": "開發者所在地尚需核實",
+    "summary": "主打多樓層巡拍時自動更新浮水印樓層，減少現場重複選欄位。",
+    "description": "在大量重複樓層巡拍情境有明確切入點：用感測器降低手動變更樓層的次數，而非僅增加報表樣式。",
+    "features": [
+      "氣壓計換樓層：依高度變化切換地下層、地上層與 RF，可設定標準樓高和特殊樓高。",
+      "浮水印欄位可自訂工程、樓層、戶別、工項、備註；自動帶入時間、定位和海拔，可移動與縮放。",
+      "每個工程可建模板，透過 LINE 或 AirDrop 分享匯入，使同事使用一致格式。",
+      "錄影同樣加浮水印；文件掃描可找邊、拉正、裁切及套濾鏡，輸出 PDF 或圖片。",
+      "App 內相簿可搜尋；Pro 加入指定相簿、分類排序、Logo、掃描自動快門等。"
+    ],
+    "verification": "樓層判定屬推估，應確認不同樓高、電梯和氣壓變化時的可靠程度。PDF 是掃描文件輸出，不能逕推有完整工程照片報告。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/%E5%B7%A5%E5%8D%B0-%E5%B7%A5%E5%9C%B0%E6%B0%B4%E5%8D%B0%E7%9B%B8%E6%A9%9F/id6830037570"
+      ]
+    ]
+  },
+  {
+    "id": "p08",
+    "name": "BDA Pictures",
+    "category": "工地影像",
+    "stage": "正式產品",
+    "developer": "hsien che lin；法人所在地待核實",
+    "summary": "以團隊前中後施工照片和 Word 報表為主，採雲端專案協作。",
+    "description": "與本機造冊工具相比，重點在團隊共用及資料是否完整上傳。拍攝時間與上傳時間的區別，也直接影響報告日期可信度。",
+    "features": [
+      "拍照後依工程專案上傳歸檔，以邀請碼讓成員加入專案。",
+      "角色分為 Owner、Editor、Viewer，區分管理、編輯與檢視。",
+      "依照片產生 Word 網格、前後對照、編號清單等報表。",
+      "Google 或 Apple 登入；商店說明資料放在 Google 雲端並限制專案成員存取。",
+      "版本細節包括匯出前檢查未上傳照片、同格重複照片偵測，以及讀取 EXIF 原始拍攝時間；EXIF 不在時回退上傳時間。"
+    ],
+    "verification": "完整離線操作、保留年限與總容量未在已讀說明中確認；上傳時間回退應在報告或資料中清楚辨識。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/bda-pictures/id6766387355"
+      ]
+    ]
+  },
+  {
+    "id": "p09",
+    "name": "工地現場管理",
+    "category": "施工日誌",
+    "stage": "正式產品",
+    "developer": "YOU WEI CHANG；waamao",
+    "summary": "以個人現場紀錄為入口，逐步擴充到進度、材料、估驗與工地文件。",
+    "description": "相較要全公司共同導入的平台，個人就能先使用是其切入點。開發者另展示 Google 試算表專案報告，連接既有表格工作方式。",
+    "features": [
+      "月曆集中施工日誌、材料訂單、備忘錄與出勤，可分享至 LINE。",
+      "照片、會議與巡檢紀錄；施工前中後標籤；PDF 圖紙上放照片、文字與引線。",
+      "工程進度以樓層和系統／工項統計，提供進度條、出工數與甘特圖。",
+      "材料訂單記錄已訂數量，可分享訂貨群並連結 Google 試算表；日誌與材料可匯出 Excel。",
+      "案場資料包含廠商、施工人員職安文件、估驗計價與追加報價；支援搜尋及 ZIP 備份。"
+    ],
+    "verification": "本機、iCloud、Google 試算表是不同資料路徑，應逐項確認同步與備份。社群早期強調個人使用，不能直接假定具有公司級多人權限。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/%E5%B7%A5%E5%9C%B0%E7%8F%BE%E5%A0%B4%E7%AE%A1%E7%90%86/id6783778346"
+      ],
+      [
+        "功能彙整貼文",
+        "https://www.threads.com/@waamao/post/DbKs3F9klOy"
+      ],
+      [
+        "AI 與試算表",
+        "https://www.threads.com/@waamao/post/Df7PMQPkqp6"
+      ]
+    ]
+  },
+  {
+    "id": "p10",
+    "name": "營建工程管理日報表",
+    "category": "施工日誌",
+    "stage": "正式產品",
+    "developer": "SHENG-CHIH YU；法人所在地待核實",
+    "summary": "著重現場把每日工程資料填完，轉成可保存的 PDF 日報。",
+    "description": "功能範圍集中，適合只想完成日報的人。與 Gonday 或工地管家相比，公開描述未顯示同等深度的多人流程、排程及缺失覆核。",
+    "features": [
+      "建立工程專案，逐日記錄日期、天氣、施工進度。",
+      "管理人員、材料與機具設備進場紀錄，可依工地需求新增紀錄項目。",
+      "附現場照片，預覽並輸出 PDF 日報供檢查與分享。",
+      "提供資料備份與匯入，支援長期保存與回查。"
+    ],
+    "verification": "使用者曾要求依日期、工種、內容搜尋，開發者回覆列入評估；不能把搜尋當成已交付功能。castieo 的日報工具貼文可能與本產品重疊，尚未證實，不能加算一個產品。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/%E7%87%9F%E5%BB%BA%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86%E6%97%A5%E5%A0%B1%E8%A1%A8/id6785353699"
+      ],
+      [
+        "可能重疊的社群線索",
+        "https://www.threads.com/@castieo/post/DcGfapfk0io"
+      ]
+    ]
+  },
+  {
+    "id": "p11",
+    "name": "SiteLog Pro",
+    "category": "施工日誌",
+    "stage": "正式產品",
+    "developer": "Yu Shiung Jiang；法人所在地待核實",
+    "summary": "把日誌、照片、簽章、估價和儀表板放在同一個行動工作台。",
+    "description": "與只出日報的工具相比，加入估價、簽章和 AI；一次解鎖的付費方式亦降低持續訂閱門檻。功能廣度仍應與實際完成度分開評估。",
+    "features": [
+      "日誌記錄天氣、工項、人員、機具、安全與問題；首頁總覽工程、日誌及待處理事項。",
+      "口述轉為可審閱草稿；照片備註、標籤及 AI 輔助辨識。",
+      "PDF 與 Excel 匯出日誌及統計；現場電子簽章。",
+      "估價項目、稅率及報價 PDF；Dashboard 顯示出工、安全、進度與待處理事項。",
+      "商店將天氣與電子圍籬列入 Pro 解鎖功能。"
+    ],
+    "verification": "商店早期評論反映拍照入口與文字可讀性問題；屬特定日期使用者經驗，不能當成現版必有缺陷。AI 服務條件、用量及協作範圍需另核實。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/sitelog-pro/id6780858474"
+      ]
+    ]
+  },
+  {
+    "id": "p13",
+    "name": "喵總工 AI 工地語音日誌與智慧派工",
+    "category": "施工日誌",
+    "stage": "正式產品",
+    "developer": "Pyramius Solution Co., Ltd.",
+    "summary": "以語音建立結構化現場資料，公開說明與 Jobdone 雲端協作串接。",
+    "description": "差異在輸入方式與產出的結構：不只把聲音變文字，而是把內容拆成工務欄位、責任和期限。本項列為 Jobdone 相關基準，不直接當獨立外部競爭者加總。",
+    "features": [
+      "語音辨識工種、出工人數、材料進場和施作位置，整理成工程日誌。",
+      "工程術語字典校正專業用語；照片與案場、分項、備註建立關聯。",
+      "照片加語音建立派工及釋疑單，指定責任人、期限，追蹤待處理、等待、結案狀態。",
+      "GPS 推薦附近案場；照片可放大及多圖比對。",
+      "離線先進本機佇列，連線後同步；個人 QR 名片與 Jobdone 協同入口。"
+    ],
+    "verification": "語音辨識準確度、噪音環境表現、離線語音處理與僅離線暫存的差別，均需實測。商店宣傳中的資料永不遺失不是已驗證保證。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/%E5%96%B5%E7%B8%BD%E5%B7%A5-ai-%E5%B7%A5%E5%9C%B0%E8%AA%9E%E9%9F%B3%E6%97%A5%E8%AA%8C%E8%88%87%E6%99%BA%E6%85%A7%E6%B4%BE%E5%B7%A5/id6806988183"
+      ]
+    ]
+  },
+  {
+    "id": "p14",
+    "name": "工地管家",
+    "category": "案場管理",
+    "stage": "正式產品",
+    "developer": "HUANG YU LUN",
+    "summary": "從公司到多工地，整合日報、缺失稽核、進度、合約請款與施工圖面。",
+    "description": "相較個人相機，已進入公司協作與工程程序管理。前置關係、正式改善覆核和顧問受限權限，是不能只用「有進度、有缺失」概括的細節。",
+    "features": [
+      "公司和工地分層權限；協力廠商可只回報缺失改善，顧問可只使用圖面空間。",
+      "日報累計人力、臨時工、材料與機具，附照片、氣象署測站天氣及線上簽核。",
+      "缺失、安全與品質稽核可在樓層圖定位；改善提交後可覆核通過或退回，保留歷程與 PDF。",
+      "甘特圖對照基準、預期及實際，支援四種前置關係、緩衝天數、三週進度及 Excel 匯入。",
+      "合約付款條件與請款；圖面雲端資料夾、批次上傳下載、管理者核准刪除、回收桶與多裝置同步。"
+    ],
+    "verification": "需評估實際權限、稽核歷程匯出、照片保留與網路中斷處理；不因有合約請款就推定具完整會計總帳。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/%E5%B7%A5%E5%9C%B0%E7%AE%A1%E5%AE%B6/id6801358227"
+      ],
+      [
+        "網頁版",
+        "https://gongdi.startk.com.tw/"
+      ]
+    ]
+  },
+  {
+    "id": "p17",
+    "name": "戰神工具箱",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "Ponien Chen；QSP 工具社群推廣",
+    "summary": "以木作現場工具為入口，擴充到工班派工、材料、報價與 AI 助理。",
+    "description": "工具計算和木作設計能先吸引個人使用，再帶進工班管理。它也把商品、耗材服務接入工具情境，與純軟體訂閱的獲客方式不同。",
+    "features": [
+      "老闆按人員與工地派工，師傅看今日行程、工項和工地資料，現場回傳照片；支援副管理者與代管師傅。",
+      "多工班切換，依權限匯出行程、人員、工地與材料紀錄。",
+      "家具尺寸與配置預覽、AI 拍照作設計參考，建立專業報價、常用品項和追加減；支援 CSV／XLSX 匯入與 PDF 交付。",
+      "長度、材料、油漆、天花、樓梯、裁切、角度、磁磚與空壓用氣等現場計算。",
+      "AI 用自然語言查工地、派工與材料，準備報價草稿；知識文章、首頁版型和 iOS 小工具。"
+    ],
+    "verification": "AI 寫入需確認，正式報價不自動發布。Facebook 未具名工班 App 貼文與此品牌功能相似，未核實前不重複計數。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/%E6%88%B0%E7%A5%9E%E5%B7%A5%E5%85%B7%E7%AE%B1/id6760529901"
+      ],
+      [
+        "開發者產品貼文",
+        "https://www.threads.com/@qspprotoolsmall/post/DeiSvkXH5Kl"
+      ]
+    ]
+  },
+  {
+    "id": "p18",
+    "name": "派工管家 WorkCrew",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "CenHo Co., Ltd.；公司所在地另核實",
+    "summary": "以小工程行從客戶來電到收款與保固的案件生命週期為主。",
+    "description": "把勘查、收款和保固也當成要追的步驟，適合短週期修繕與防水案件；與大型建案的工程進度網圖是不同管理粒度。",
+    "features": [
+      "八階段案件狀態：來電、勘查、準備、約期、施工、驗收、收款與完成。",
+      "月曆把勘查和施工用不同色標記，搭配施工前、未報價、逾期款項和保固提醒。",
+      "報價內容與金額，追蹤未請款、已請款、已收款。",
+      "客戶和師傅通訊簿，施工地址、電話與 LINE；可直接聯絡。",
+      "施工前中後照片、合約或單據附件、留言與日誌；付費團隊帳號有編輯及檢視權限。"
+    ],
+    "verification": "版本記錄提單機使用，但資料哪些在本機、哪些需雲端，應逐項核對。未見完整工程排程前置網路或公共工程表單承諾。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/%E6%B4%BE%E5%B7%A5%E7%AE%A1%E5%AE%B6-workcrew-%E6%96%BD%E5%B7%A5%E6%8E%92%E6%9C%9F%E8%88%87%E9%80%B2%E5%BA%A6/id6791567423"
+      ],
+      [
+        "Google Play",
+        "https://play.google.com/store/apps/details?id=com.cenho.workcrew"
+      ]
+    ]
+  },
+  {
+    "id": "p19",
+    "name": "易裝修 室內設計與工程 ERP",
+    "category": "案場管理",
+    "stage": "正式產品",
+    "developer": "ZHENGHAO YANG；Ezibits Digital Technology Ltd.",
+    "summary": "以室內設計與裝修公司的案件流程為核心，另有業主版和快速報價產品。",
+    "description": "差異在設計公司營運流程、案件授權與業主對接，功能跨越現場紀錄。三個 App 應視為相關產品家族，不能直接算三家競爭者。",
+    "features": [
+      "案件從設計、施工、驗收到結案更新狀態；施工進度附圖片與備註。",
+      "會議記錄、圖面、合約及各式檔案整合；公開／非公開分類與標籤。",
+      "追加減明細控管，降低變更資訊與付款爭議；工務日誌、進度和排程持續更新。",
+      "團隊與案件授權可邀請或移除成員，個人及團隊資料與網頁版同步。",
+      "產品家族另含業主版與快速報價系統；快速報價頁介紹客戶回簽後可查簽名與時間的 PDF。"
+    ],
+    "verification": "ERP 名稱不等於已包含完整總帳、稅務或採購模組；每個 App 可操作的功能需分別核對。",
+    "sources": [
+      [
+        "ERP App",
+        "https://apps.apple.com/tw/app/%E6%98%93%E8%A3%9D%E4%BF%AE-%E5%AE%A4%E5%85%A7%E8%A8%AD%E8%A8%88-%E5%B7%A5%E7%A8%8B-erp/id6739514982"
+      ],
+      [
+        "業主版",
+        "https://apps.apple.com/tw/app/%E6%98%93%E8%A3%9D%E4%BF%AE-%E6%A5%AD%E4%B8%BB%E7%89%88/id6743514078"
+      ],
+      [
+        "快速報價",
+        "https://apps.apple.com/tw/app/%E6%98%93%E8%A3%9D%E4%BF%AE-%E5%BF%AB%E9%80%9F%E5%A0%B1%E5%83%B9%E7%B3%BB%E7%B5%B1/id6739277694"
+      ]
+    ]
+  },
+  {
+    "id": "p20",
+    "name": "UTT 工程管理",
+    "category": "案場管理",
+    "stage": "正式產品",
+    "developer": "xing zhang chen；育創科技有限公司",
+    "summary": "既有 UTT 企業系統的行動端，把簽核、採購、人事和工地紀錄搬到手機。",
+    "description": "差異在企業交易與簽核流程，並非下載即用的個人日誌。拍照辨識是單據輸入自動化，與現場照片存證是不同用途。",
+    "features": [
+      "待簽單據推播，手機審核、退回及提出申請，申請可保留草稿。",
+      "GPS 出勤，可選臉部辨識；忘刷卡走補單簽核；請假、加班、年假與薪資明細查詢。",
+      "出勤日報與照片可離線留存，連線後自動同步；施工圖和工地照片歸戶到工程。",
+      "請購、詢價、採購、發包、估驗；拍廠商單據可辨識品項、數量與單價帶入表單。",
+      "公司公告與日曆；Face ID／Touch ID 登入、Keychain 憑證與企業獨立資料庫。"
+    ],
+    "verification": "實際權限、各單據模組授權、主系統導入與維運成本需另評估；不把 App 免費下載當成整套系統免費。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/utt-%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86/id6800521463"
+      ],
+      [
+        "可讀同一產品頁",
+        "https://apps.apple.com/us/app/utt-%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86/id6800521463"
+      ]
+    ]
+  },
+  {
+    "id": "p21",
+    "name": "偉域工程作業系統",
+    "category": "案場管理",
+    "stage": "正式產品",
+    "developer": "偉域資訊；與原始 App 連結關聯仍需核實",
+    "summary": "官網以公共工程的標單、計畫書、施工紀錄與查核文件串接為主。",
+    "description": "與輕量照片 App 相比，差異在公共工程文件體系與資料重用，導入深度及作業責任不同。官網工時節省數字屬廠商宣稱，未據此評分。",
+    "features": [
+      "匯入工程標單、建立工程基本資料，接續產出可編輯 Word 監造計畫書。",
+      "官網列施工計畫、品質計畫、查核與送審文件，強調沿用同一工程資料。",
+      "施工日誌、半月報、會議紀錄、督工、工程進度與網狀圖整合。",
+      "智慧公文介紹從上傳與分類到回文草稿，供人員確認編修。"
+    ],
+    "verification": "你提供的偉域工程管理 App ID 6800225340 本次未取得可核對內容，不能把官網所有能力推定為該 App 既有功能。",
+    "sources": [
+      [
+        "官網",
+        "https://wei-yu.com/"
+      ],
+      [
+        "原始 App 連結待核",
+        "https://apps.apple.com/tw/app/%E5%81%89%E5%9F%9F%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86/id6800225340"
+      ]
+    ]
+  },
+  {
+    "id": "s01",
+    "name": "工誌 Markflow",
+    "category": "施工日誌",
+    "stage": "社群線索",
+    "developer": "",
+    "summary": "手機現場填報、會議記錄當場簽、PDF 自動產生；將日誌、照片與會議決議留下共同紀錄。",
+    "description": "",
+    "features": [],
+    "verification": "已找到品牌帳號和介紹網址；服務現況、價格、公司所在地及完整權限未核實。特色是把會議決議與紀錄交付放在同一入口。",
+    "sources": [
+      [
+        "公開貼文",
+        "https://www.threads.com/@im.markflow/post/DbxGaKpkbZv"
+      ],
+      [
+        "補充來源",
+        "https://im-markflow.app/intro"
+      ]
+    ]
+  },
+  {
+    "id": "s02",
+    "name": "工程小精靈",
+    "category": "工班派工",
+    "stage": "社群線索",
+    "developer": "",
+    "summary": "開發者招募工班老闆，手機管理案場進度和人員派工；貼文連結標題另列水電、裝修、室內設計、統包的報價、派工與記帳。",
+    "description": "",
+    "features": [],
+    "verification": "有命名產品和網站，但不能從連結標題推定每個細部流程均已上線。需確認帳號、權限、資料保存與收費。",
+    "sources": [
+      [
+        "公開貼文",
+        "https://www.threads.com/@viking728922/post/Df7FPchk4VN"
+      ],
+      [
+        "補充來源",
+        "https://elf.gongxin.tw/"
+      ]
+    ]
+  },
+  {
+    "id": "s03",
+    "name": "LINE 工地日報 Bot",
+    "category": "施工日誌",
+    "stage": "社群線索",
+    "developer": "",
+    "summary": "LINE 群組傳照片後按日期歸檔至雲端硬碟，收工確認填施工內容，接續生成日誌。",
+    "description": "",
+    "features": [],
+    "verification": "開發者多篇貼文持續介紹。特色是沿用群組習慣；需確認照片遺漏、群組與案場對應、多人誤貼及報表範本。",
+    "sources": [
+      [
+        "公開貼文",
+        "https://www.threads.com/@ken_wang54/post/DeBr_nKmsUQ"
+      ],
+      [
+        "補充來源",
+        "https://www.threads.com/@ken_wang54/post/Df_29UzoaPr"
+      ]
+    ]
+  },
+  {
+    "id": "s04",
+    "name": "案場特工",
+    "category": "工班派工",
+    "stage": "社群線索",
+    "developer": "",
+    "summary": "早期測試貼文描述 LINE 工班簽到、照片回報及讓業主看案場狀況的頁面。",
+    "description": "",
+    "features": [],
+    "verification": "屬早期工具線索。使用者不用另裝原生 App 是可能優勢；正式服務、資料保存、使用者權限與公司所在地仍需核實。",
+    "sources": [
+      [
+        "公開貼文",
+        "https://www.threads.com/@v7756488/post/DZZx3m6GDo6"
+      ]
+    ]
+  },
+  {
+    "id": "s05",
+    "name": "AI 公共工程日誌工具",
+    "category": "施工日誌",
+    "stage": "社群線索",
+    "developer": "",
+    "summary": "依公共工程日誌範本處理資料，貼文描述上傳預算或範本，AI 擷取項目和材料，現場回報後輸出 PDF／Word，照片依日期保存。",
+    "description": "",
+    "features": [],
+    "verification": "尚在優化的試用工具，未見確定品牌。差異在工程原始文件與日誌欄位的關聯；擷取正確率和格式適配需驗證。",
+    "sources": [
+      [
+        "公開貼文",
+        "https://www.threads.com/@yutsung_tseng/post/DfeCLZ5mtYW"
+      ]
+    ]
+  },
+  {
+    "id": "s06",
+    "name": "LINE Agent 語音工作日誌",
+    "category": "施工日誌",
+    "stage": "社群線索",
+    "developer": "",
+    "summary": "開發者描述以 LINE 語音輸入，保存到 Notion 與本機 Markdown，記勞務、廠商應付與業主應收。",
+    "description": "",
+    "features": [],
+    "verification": "更接近個人自建工作流，尚無證據是可購買 SaaS。特色是沿用已有筆記與本機檔案，商業供應狀態待確認。",
+    "sources": [
+      [
+        "公開貼文",
+        "https://www.threads.com/@raytio.ray/post/DaaPXLpCc1T"
+      ]
+    ]
+  },
+  {
+    "id": "s07",
+    "name": "castieo 施工日報工具",
+    "category": "施工日誌",
+    "stage": "社群線索",
+    "developer": "",
+    "summary": "貼文描述人員、機具、材料、工項、數量與照片產成 PDF，離線及非訂閱；iOS 與 Android 測試訊息。",
+    "description": "",
+    "features": [],
+    "verification": "可能與營建工程管理日報表重疊，但未確認同一開發者與 App ID，不能另算一家競品。",
+    "sources": [
+      [
+        "公開貼文",
+        "https://www.threads.com/@castieo/post/DcGfapfk0io"
+      ]
+    ]
+  },
+  {
+    "id": "s08",
+    "name": "Facebook 未具名工班管理 App",
+    "category": "工班派工",
+    "stage": "社群線索",
+    "developer": "",
+    "summary": "地方裝修／木工社團貼文提派工、工時、現場照片、材料、進度和 AI；工具商城亦推廣戰神工具箱。",
+    "description": "",
+    "features": [],
+    "verification": "目前功能與戰神工具箱高度相似，列為待去重線索。搜尋結果不是產品定名或開發者關係的證明。",
+    "sources": [
+      [
+        "公開貼文",
+        "https://www.facebook.com/search/top/?q=%E5%B7%A5%E7%8F%AD%E7%AE%A1%E7%90%86%20App"
+      ]
+    ]
+  },
+  {
+    "id": "timemark",
+    "name": "時刻印記 TimeMark",
+    "category": "工地影像",
+    "stage": "正式產品",
+    "developer": "Ray（RUEI HUNG SHIU）",
+    "summary": "施工前後照片配對、時間與定位浮水印、A4 PDF 工作報告。",
+    "description": "",
+    "features": [
+      "施工前後照片配對",
+      "批次浮水印",
+      "匯出 A4 PDF"
+    ],
+    "verification": "",
+    "sources": [
+      [
+        " App Store",
+        "https://apps.apple.com/tw/app/id6795553236"
+      ]
+    ]
+  },
+  {
+    "id": "phototoreport",
+    "name": "圖成報告 PhotoToReport",
+    "category": "工地影像",
+    "stage": "正式產品",
+    "developer": "小凡時代 Fan Style",
+    "summary": "從瀏覽器整理施工前後照片，輸出可編輯的 Word 報告。",
+    "description": "",
+    "features": [
+      "照片前後對照",
+      "瀏覽器拍照或上傳",
+      "可編輯 Word"
+    ],
+    "verification": "",
+    "sources": [
+      [
+        "產品網站",
+        "https://phototoreport.com/"
+      ]
+    ]
+  },
+  {
+    "id": "cityglow",
+    "name": "城光工程 AI 工具",
+    "category": "施工日誌",
+    "stage": "社群線索",
+    "developer": "Threads @ctiy_glow",
+    "summary": "團隊招募營造同業共創，涵蓋施工日誌、品管文件及工程行政。",
+    "description": "",
+    "features": [],
+    "verification": "依使用者提供的招募截圖。團隊自述九款，個別產品名稱及試用入口待查。",
+    "sources": [
+      [
+        "Threads 帳號",
+        "https://www.threads.com/@ctiy_glow"
+      ]
+    ]
+  }
+]
