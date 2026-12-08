@@ -16,13 +16,20 @@ CONTRIBUTE_VERSION = sha256((ROOT / "static/contribute.js").read_bytes()).hexdig
 SUBMISSION_ENDPOINT = os.environ.get(
     "GONGJU_SUBMISSIONS_URL", "https://gongju-author-inbox.jobdone-cc.workers.dev/submit"
 )
+GTM_SNIPPET = """<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TDWWS9XM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>"""
 
 
-def layout(title, content, prefix="", search=False):
+def layout(title, content, prefix="", search=False, tag_manager=False):
     script = '<script defer src="filter.js"></script>' if search else ''
+    gtm = GTM_SNIPPET + "\n" if tag_manager else ""
     return f"""<!doctype html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title)}｜{e(SITE_NAME)}</title><link rel="stylesheet" href="{prefix}static/style.css?v={STYLE_VERSION}">{script}</head>
+{gtm}<title>{e(title)}｜{e(SITE_NAME)}</title><link rel="stylesheet" href="{prefix}static/style.css?v={STYLE_VERSION}">{script}</head>
 <body><header class="nav"><div class="wrap">
 <a class="brand" href="{prefix}index.html"><span class="mark" aria-hidden="true">工</span>{e(SITE_NAME)}</a>
 <nav class="navlinks" aria-label="主選單"><a href="{prefix}index.html#catalog">探索工具</a>
@@ -66,7 +73,7 @@ def home():
 <button class="button" type="submit">搜尋</button></form></section>
 <div class="list-header"><h2>工程軟體目錄</h2><span class="muted" id="count" role="status">{len(SEED)} 項工具</span></div>
 <p class="notice" id="empty" hidden>沒有符合的工具。<button class="button secondary" id="reset-filters">清除篩選</button></p>
-<div class="cards" data-catalog-group>{''.join(items)}</div>{supplemental}</div></main>""", search=True)
+<div class="cards" data-catalog-group>{''.join(items)}</div>{supplemental}</div></main>""", search=True, tag_manager=True)
 
 
 def detail(p):
@@ -84,7 +91,7 @@ def detail(p):
 {"<p>" + e(p["description"]) + "</p>" if p["description"] else ""}
 {"<ul>" + features + "</ul>" if features else ""}
 {"<p class='muted'>查核備註｜" + e(verification) + "</p>" if verification else ""}
-{"<h3>公開來源</h3><ul>" + sources + "</ul>" if sources else ""}</section></main>""", prefix="../")
+{"<h3>公開來源</h3><ul>" + sources + "</ul>" if sources else ""}</section></main>""", prefix="../", tag_manager=True)
 
 
 def contribute():
