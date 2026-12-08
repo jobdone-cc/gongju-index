@@ -77,7 +77,7 @@ export default {
       const start = new Date(end.getTime() - hour);
       const iso = (date) => date.toISOString().replace(".000Z", "Z");
       const row = await env.DB.prepare(
-        "SELECT COUNT(*) AS count FROM author_submissions WHERE received_at >= ? AND received_at < ? AND status = 'pending'"
+        "SELECT COUNT(*) AS count FROM author_submissions WHERE received_at >= ? AND received_at < ? AND status = 'pending' AND record_kind = 'public_unverified'"
       ).bind(iso(start), iso(end)).first();
       return reply({ start_utc: start.toISOString(), end_utc: end.toISOString(), pending: row.count });
     }

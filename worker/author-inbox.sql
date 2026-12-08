@@ -5,6 +5,7 @@ CREATE TABLE IF NOT EXISTS author_submissions (
     message TEXT NOT NULL,
     source_url TEXT NOT NULL DEFAULT '',
     status TEXT NOT NULL DEFAULT 'pending' CHECK (status IN ('pending', 'published', 'rejected')),
+    record_kind TEXT NOT NULL DEFAULT 'public_unverified' CHECK (record_kind IN ('public_unverified', 'acceptance_test')),
     received_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now'))
 );
 
