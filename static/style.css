@@ -4,3 +4,5 @@
 @media(max-width:520px){.wrap{width:calc(100% - 28px)}.nav .wrap{min-height:62px}.navlinks{gap:10px}.navlinks>a:not(.button){display:none}.hero .wrap{grid-template-columns:1fr;padding-block:35px}.hero-side{display:none}.cards{grid-template-columns:1fr}.filter form{gap:7px}.filter .button{grid-column:1/-1}.filter .field{min-width:0}.content{padding-top:24px}}
 
 [hidden]{display:none!important}
+.catalog-supplement{margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.detail-top .tag+.tag{margin-inline-start:8px}

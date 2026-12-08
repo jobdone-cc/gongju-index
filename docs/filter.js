@@ -2,6 +2,7 @@
 
 const form = document.querySelector("#filters");
 const cards = [...document.querySelectorAll(".card")];
+const groups = document.querySelectorAll("[data-catalog-group]");
 const count = document.querySelector("#count");
 const empty = document.querySelector("#empty");
 const query = new URLSearchParams(window.location.search);
@@ -24,6 +25,10 @@ function filter() {
       (!category || card.dataset.category === category) &&
       (!stage || card.dataset.stage === stage));
     if (!card.hidden) shown += 1;
+  }
+
+  for (const group of groups) {
+    group.hidden = !group.querySelector(".card:not([hidden])");
   }
 
   count.textContent = `${shown} 項工具`;

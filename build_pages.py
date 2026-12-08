@@ -4,7 +4,7 @@ import shutil
 
 from app import (
     CATEGORIES, ROOT, SEED, SITE_NAME, STAGES, card, e, external, flag,
-    hero_title, options, summary_text,
+    hero_title, market_badge, options, summary_text,
 )
 
 OUT = ROOT / "docs"
@@ -29,14 +29,21 @@ def home():
         f"<div><span>{e(c)}</span><strong>{sum(p['category'] == c for p in SEED):02d}</strong></div>"
         for c in ("工地影像", "施工日誌", "工程計算", "工程法規")
     )
-    items = []
+    items, supplemental_items = [], []
     for p in SEED:
         item = card(p).replace(f'href="/tools/{p["id"]}"', f'href="tools/{p["id"]}.html"')
         description = " ".join([p["developer"], *p["features"]])
         attrs = " ".join(f'data-{k}="{e(v)}"' for k, v in {
             "category": p["category"], "stage": p["stage"], "keywords": description,
         }.items())
-        items.append(item.replace('<a class="card"', f'<a class="card" {attrs}', 1))
+        group = supplemental_items if p.get("market") else items
+        group.append(item.replace('<a class="card"', f'<a class="card" {attrs}', 1))
+
+    supplemental = f"""
+<section id="supplemental" class="catalog-supplement" aria-labelledby="supplemental-title" data-catalog-group>
+<div class="list-header"><h2 id="supplemental-title">補充收錄</h2></div>
+<p class="muted">補齊已找到的工具。各卡片標示台灣公司、海外開發或台灣關聯待確認。</p>
+<div class="cards">{''.join(supplemental_items)}</div></section>""" if supplemental_items else ""
 
     return layout("探索台灣工程軟體", f"""
 <main><section class="hero"><div class="wrap"><div><h1>{hero_title()}</h1>
@@ -51,7 +58,7 @@ def home():
 <button class="button" type="submit">搜尋</button></form></section>
 <div class="list-header"><h2>工程軟體目錄</h2><span class="muted" id="count" role="status">{len(SEED)} 項工具</span></div>
 <p class="notice" id="empty" hidden>沒有符合的工具。<button class="button secondary" id="reset-filters">清除篩選</button></p>
-<div class="cards">{''.join(items)}</div></div></main>""", search=True)
+<div class="cards" data-catalog-group>{''.join(items)}</div>{supplemental}</div></main>""", search=True)
 
 
 def detail(p):
@@ -62,7 +69,7 @@ def detail(p):
     verification = p["verification"].replace("使用者提供的", "")
     return layout(p["name"], f"""<main class="wrap content narrow detail">
 <div class="detail-top"><p><a href="../index.html#catalog">工具目錄</a> / {e(p['category'])}</p>
-{flag(p['stage'])}<h1>{e(p['name'])}</h1><p class="muted">{e(p['developer'])}</p></div>
+{flag(p['stage'])}{market_badge(p)}<h1>{e(p['name'])}</h1><p class="muted">{e(p['developer'])}</p></div>
 <section class="panel"><h2>{heading}</h2><p>{e(summary_text(p))}</p>
 {"<p>" + e(p["description"]) + "</p>" if p["description"] else ""}
 {"<ul>" + features + "</ul>" if features else ""}
