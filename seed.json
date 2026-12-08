@@ -783,5 +783,139 @@
         "https://www.threads.com/@ctiy_glow"
       ]
     ]
+  },
+  {
+    "id": "archpeople",
+    "name": "建築人 ArchPeople",
+    "category": "工程法規",
+    "stage": "正式產品",
+    "developer": "Hsu Chia-cheng",
+    "summary": "查閱中央及六都建築法規，支援離線閱讀和修法通知。",
+    "description": "",
+    "features": [
+      "中央與地方建築法規",
+      "法規離線閱讀",
+      "修法通知"
+    ],
+    "verification": "公開功能查核於 2026-12-08。 可用來找條文；適用版本請回查主管機關公布的原文。",
+    "sources": [
+      [
+        "官方網站",
+        "https://arch-people.com/"
+      ],
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/id6469451503"
+      ],
+      [
+        "Google Play",
+        "https://play.google.com/store/apps/details?id=com.saxo.archpeople"
+      ]
+    ]
+  },
+  {
+    "id": "building-law-guide",
+    "name": "建築法規全圖解",
+    "category": "工程法規",
+    "stage": "正式產品",
+    "developer": "Yu Shiung Jiang",
+    "summary": "以圖卡瀏覽建築、無障礙與防火避難規範，查摘要及條文出處。",
+    "description": "",
+    "features": [
+      "圖解與分類瀏覽",
+      "官方法規連結",
+      "前期檢核輔助"
+    ],
+    "verification": "公開功能查核於 2026-12-08。 可用來找條文；適用版本請回查主管機關公布的原文。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/id6776642417"
+      ]
+    ]
+  },
+  {
+    "id": "renovation-rules",
+    "name": "裝修法規速查",
+    "category": "工程法規",
+    "stage": "正式產品",
+    "developer": "Su YI-HUNG",
+    "summary": "用流程卡查室內裝修審查、變更使用及應備文件。",
+    "description": "",
+    "features": [
+      "申請流程與文件清單",
+      "條文來源與縣市差異",
+      "本機保存勾選進度"
+    ],
+    "verification": "公開功能查核於 2026-12-08。 可用來找條文；適用版本請回查主管機關公布的原文。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/id6775202512"
+      ]
+    ]
+  },
+  {
+    "id": "building-toolbox",
+    "name": "建築工具箱 100",
+    "category": "工程計算",
+    "stage": "正式產品",
+    "developer": "Yu Shiung Jiang",
+    "summary": "容積與面積速算、混凝土與鋼筋估算、單位換算。",
+    "description": "",
+    "features": [
+      "樓地板與基地面積",
+      "建蔽及容積相關計算",
+      "混凝土、鋼筋與單位換算"
+    ],
+    "verification": "公開功能查核於 2026-12-08。",
+    "sources": [
+      [
+        "App Store",
+        "https://apps.apple.com/tw/app/id6766032710"
+      ]
+    ]
+  },
+  {
+    "id": "hygeoworks",
+    "name": "HyGeoWorks 線上試算",
+    "category": "工程計算",
+    "stage": "正式產品",
+    "developer": "HyGeoWorks",
+    "summary": "供台灣水利、水保及大地工程使用的線上計算工具。",
+    "description": "",
+    "features": [
+      "控制方程式與符號表",
+      "台灣標準算例",
+      "試算參數匯出"
+    ],
+    "verification": "公開功能查核於 2026-12-08。",
+    "sources": [
+      [
+        "台灣工具目錄",
+        "https://hygeoworks.com/tw/tools/"
+      ]
+    ]
+  },
+  {
+    "id": "ntust-rc-calculator",
+    "name": "台科大 RC 設計試算",
+    "category": "工程計算",
+    "stage": "測試中",
+    "developer": "國立臺灣科技大學 AEML",
+    "summary": "瀏覽器試算純混凝土構材，附計算原理及相關條文索引。",
+    "description": "",
+    "features": [
+      "純混凝土構材牆試算",
+      "柱墩與基腳試算",
+      "公式與使用說明"
+    ],
+    "verification": "公開功能查核於 2026-12-08。 作者列為教學與測試工具，計算結果未經專業技師檢核。",
+    "sources": [
+      [
+        "實驗室公告及試算入口",
+        "https://news.concrete.tw/2026/11/rc_01219815128.html"
+      ]
+    ]
   }
 ]

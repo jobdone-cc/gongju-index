@@ -16,7 +16,9 @@ from urllib.parse import parse_qs, quote, urlsplit
 
 ROOT = Path(__file__).resolve().parent
 SEED = json.loads((ROOT / "seed.json").read_text())
-CATEGORIES = ("工地影像", "施工日誌", "案場管理", "工班派工", "估價算料", "巡檢驗收")
+SITE_NAME = "土木建築工程工具大全"
+HERO_TITLE = "見證大工具時代的營造APP百科"
+CATEGORIES = ("工地影像", "施工日誌", "案場管理", "工班派工", "估價算料", "巡檢驗收", "工程計算", "工程法規")
 STAGES = ("正式產品", "測試中", "社群線索")
 FIELDS = {
     "name": ("產品名稱", 100),
@@ -54,12 +56,12 @@ def options(values, selected="", prompt=""):
 def page(title, content):
     return f"""<!doctype html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title)}｜工程工具誌</title><link rel="stylesheet" href="/static/style.css"></head>
+<title>{e(title)}｜{e(SITE_NAME)}</title><link rel="stylesheet" href="/static/style.css"></head>
 <body><header class="nav"><div class="wrap">
-<a class="brand" href="/"><span class="mark" aria-hidden="true">工</span>工程工具誌</a>
+<a class="brand" href="/"><span class="mark" aria-hidden="true">工</span>{e(SITE_NAME)}</a>
 <nav class="navlinks" aria-label="主選單"><a href="/#catalog">探索工具</a><a class="button" href="/submit">匿名投稿</a></nav>
 </div></header>{content}
-<footer class="footer"><div class="wrap"><span class="muted">工程工具誌 · 台灣工程軟體目錄</span><a href="/review">審稿入口</a></div></footer>
+<footer class="footer"><div class="wrap"><span class="muted">{e(SITE_NAME)} · 台灣工程軟體目錄</span><a href="/review">審稿入口</a></div></footer>
 </body></html>"""
 
 
@@ -194,14 +196,14 @@ class Handler(BaseHTTPRequestHandler):
         ]
         sections = "".join(
             f"<div><span>{e(c)}</span><strong>{sum(p['category'] == c for p in catalog):02d}</strong></div>"
-            for c in ("工地影像", "施工日誌", "案場管理", "工班派工")
+            for c in ("工地影像", "施工日誌", "工程計算", "工程法規")
         )
         cards = "".join(map(card, results))
         if not cards:
             cards = '<p class="notice">沒有符合的工具。<a href="/#catalog">清除篩選</a></p>'
         self.render("探索台灣工程軟體", f"""
-<main><section class="hero"><div class="wrap"><div><h1>找到工地<br>用得上的軟體</h1>
-<p>從拍照、施工日誌到派工與估價，查找台灣工程團隊和獨立開發者做的工具。</p>
+<main><section class="hero"><div class="wrap"><div><h1>{e(HERO_TITLE)}</h1>
+<p>查找台灣工程團隊與獨立開發者做的工具，從工地拍照、施工日誌到工程計算、法規速查。</p>
 <a class="button" href="#catalog">瀏覽工具</a></div>
 <aside class="hero-side" aria-label="分類數量"><small>工具分類</small>{sections}</aside></div></section>
 <div class="wrap content" id="catalog"><section class="panel filter" aria-label="搜尋與篩選">

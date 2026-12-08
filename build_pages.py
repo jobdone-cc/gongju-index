@@ -2,7 +2,7 @@
 from pathlib import Path
 import shutil
 
-from app import CATEGORIES, ROOT, SEED, STAGES, card, e, external, flag, options
+from app import CATEGORIES, HERO_TITLE, ROOT, SEED, SITE_NAME, STAGES, card, e, external, flag, options
 
 OUT = ROOT / "docs"
 
@@ -11,20 +11,20 @@ def layout(title, content, prefix="", search=False):
     script = '<script defer src="filter.js"></script>' if search else ''
     return f"""<!doctype html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title)}｜工程工具誌</title><link rel="stylesheet" href="{prefix}static/style.css">{script}</head>
+<title>{e(title)}｜{e(SITE_NAME)}</title><link rel="stylesheet" href="{prefix}static/style.css">{script}</head>
 <body><header class="nav"><div class="wrap">
-<a class="brand" href="{prefix}index.html"><span class="mark" aria-hidden="true">工</span>工程工具誌</a>
+<a class="brand" href="{prefix}index.html"><span class="mark" aria-hidden="true">工</span>{e(SITE_NAME)}</a>
 <nav class="navlinks" aria-label="主選單"><a href="{prefix}index.html#catalog">探索工具</a>
 <a class="button secondary" href="{prefix}contribute.html">作者投稿</a></nav>
 </div></header>{content}
-<footer class="footer"><div class="wrap"><span class="muted">工程工具誌 · 台灣工程軟體目錄</span></div></footer>
+<footer class="footer"><div class="wrap"><span class="muted">{e(SITE_NAME)} · 台灣工程軟體目錄</span></div></footer>
 </body></html>"""
 
 
 def home():
     sections = "".join(
         f"<div><span>{e(c)}</span><strong>{sum(p['category'] == c for p in SEED):02d}</strong></div>"
-        for c in CATEGORIES[:4]
+        for c in ("工地影像", "施工日誌", "工程計算", "工程法規")
     )
     items = []
     for p in SEED:
@@ -36,8 +36,8 @@ def home():
         items.append(item.replace('<a class="card"', f'<a class="card" {attrs}', 1))
 
     return layout("探索台灣工程軟體", f"""
-<main><section class="hero"><div class="wrap"><div><h1>找到工地<br>用得上的軟體</h1>
-<p>從拍照、施工日誌到派工與估價，查找台灣工程團隊和獨立開發者做的工具。</p>
+<main><section class="hero"><div class="wrap"><div><h1>{e(HERO_TITLE)}</h1>
+<p>查找台灣工程團隊與獨立開發者做的工具，從工地拍照、施工日誌到工程計算、法規速查。</p>
 <a class="button" href="#catalog">瀏覽工具</a></div>
 <aside class="hero-side" aria-label="分類數量"><small>工具分類</small>{sections}</aside></div></section>
 <div class="wrap content" id="catalog"><section class="panel filter" aria-label="搜尋與篩選">
