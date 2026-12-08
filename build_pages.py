@@ -1,4 +1,5 @@
 """Build the public GitHub Pages edition."""
+from hashlib import sha256
 import os
 from pathlib import Path
 import shutil
@@ -10,6 +11,7 @@ from app import (
 )
 
 OUT = ROOT / "docs"
+STYLE_VERSION = sha256((ROOT / "static/style.css").read_bytes()).hexdigest()[:12]
 SUBMISSION_ENDPOINT = os.environ.get(
     "GONGJU_SUBMISSIONS_URL", "https://gongju-author-inbox.jobdone-cc.workers.dev/submit"
 )
@@ -19,7 +21,7 @@ def layout(title, content, prefix="", search=False):
     script = '<script defer src="filter.js"></script>' if search else ''
     return f"""<!doctype html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title)}｜{e(SITE_NAME)}</title><link rel="stylesheet" href="{prefix}static/style.css">{script}</head>
+<title>{e(title)}｜{e(SITE_NAME)}</title><link rel="stylesheet" href="{prefix}static/style.css?v={STYLE_VERSION}">{script}</head>
 <body><header class="nav"><div class="wrap">
 <a class="brand" href="{prefix}index.html"><span class="mark" aria-hidden="true">工</span>{e(SITE_NAME)}</a>
 <nav class="navlinks" aria-label="主選單"><a href="{prefix}index.html#catalog">探索工具</a>
