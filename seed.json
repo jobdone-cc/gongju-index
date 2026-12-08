@@ -602,20 +602,20 @@
     "id": "s02",
     "name": "工程小精靈",
     "category": "工班派工",
-    "stage": "社群線索",
+    "stage": "測試中",
     "developer": "",
-    "summary": "可用手機管理案場進度與人員派工。",
+    "summary": "給水電、裝修和統包使用的工程管理工具，官網列有報價、派工、出勤與工地記帳。",
     "description": "",
     "features": [],
-    "verification": "另有產品網站網址。貼文連結標題提到報價及記帳，實際供應待查。",
+    "verification": "已核對產品官網，站方表示試營運期間免費。開發公司、帳號開通與功能實測待確認。",
     "sources": [
+      [
+        "產品官網",
+        "https://elf.gongxin.tw/"
+      ],
       [
         "公開貼文",
         "https://www.threads.com/@viking728922/post/Df7FPchk4VN"
-      ],
-      [
-        "貼文所附產品網址",
-        "https://elf.gongxin.tw/"
       ]
     ]
   },
