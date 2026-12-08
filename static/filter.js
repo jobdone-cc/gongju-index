@@ -1,6 +1,15 @@
 "use strict";
 
 const form = document.querySelector("#filters");
+// Shuffle each group once, then keep that order while filtering.
+for (const grid of document.querySelectorAll(".cards")) {
+  const items = [...grid.children];
+  for (let index = items.length - 1; index > 0; index--) {
+    const other = Math.floor(Math.random() * (index + 1));
+    [items[index], items[other]] = [items[other], items[index]];
+  }
+  grid.append(...items);
+}
 const cards = [...document.querySelectorAll(".card")];
 const groups = document.querySelectorAll("[data-catalog-group]");
 const count = document.querySelector("#count");

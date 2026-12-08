@@ -26,7 +26,8 @@ GTM_SNIPPET = """<script async src="https://www.googletagmanager.com/gtm.js?id=G
 
 
 def layout(title, content, prefix="", search=False, tag_manager=False):
-    script = '<script defer src="filter.js"></script>' if search else ''
+    filter_version = sha256((ROOT / "static/filter.js").read_bytes()).hexdigest()[:12]
+    script = f'<script defer src="filter.js?v={filter_version}"></script>' if search else ""
     gtm = GTM_SNIPPET + "\n" if tag_manager else ""
     return f"""<!doctype html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
