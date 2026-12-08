@@ -1014,9 +1014,11 @@
     "description": "",
     "features": [
       "人力及機具點工作業各有紀錄。",
-      "簽認後可整理報表。"
+      "簽認後可整理報表。",
+      "離線開單與簽收，恢復連線後同步。"
     ],
-    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-06-25）。電子簽認依產品頁描述。簽署紀錄的稽核功能待實測。",
+    "price": "30 天免費試用；App 內購買：月訂閱 NT$390、半年 NT$1,790、年 NT$2,990",
+    "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-06-25）。離線同步、電子簽認與價格依產品公開資料，尚未實測；App 免費下載不代表訂閱免費。實際優惠及收費以 App Store 結帳畫面為準。",
     "sources": [
       [
         "台灣 App Store",
@@ -1025,6 +1027,10 @@
       [
         "產品官網",
         "https://epken-cpu.github.io/dispatch-app-site/"
+      ],
+      [
+        "Threads 使用情境貼文",
+        "https://www.threads.com/@ken_wang54/post/DgqxiUvof3u"
       ]
     ]
   },
