@@ -30,6 +30,8 @@ python3 app.py
 
 公開表單送至 Cloudflare Worker，程式位於 `worker/author-inbox.mjs`，資料表定義位於 `worker/author-inbox.sql`。Worker 的 `DB` 綁定使用 `gongju-author-inbox` D1 資料庫。留言存入私人資料表 `author_submissions`，初始狀態是 `pending`，`record_kind` 預設為 `public_unverified`。正式環境的功能驗收投稿須記下 ID，完成測試後明確標為 `acceptance_test`；每日收件檢查須按此欄位分開回報，不得從留言猜測投稿者身分。編輯可在 Cloudflare 的 D1 資料檢視介面審閱，確認可刊登後再更新目錄。公開表單沒有留言讀取及修改功能。若收件網址變更，可用環境變數 `GONGJU_SUBMISSIONS_URL` 指定後重建。`directory.sqlite3` 是本機版資料，請保留在 Git 之外。
 
+匿名投稿若是補正產品功能或描述，先檢查具體內容、連結與附件是否有冒用、灌水、惡意導流或明顯不實的情形；沒有這些問題時，可整理進產品頁，標為「投稿者自述：」，讓讀者知道這是投稿者的說法，不宣稱已確認其原作者身分。官方或已確認作者的原文才標「產品自述：」。匿名投稿要求刪除既有公開產品資料時，不能僅憑該留言移除條目。
+
 作者可貼上截圖或選檔，每筆最多三張。表單會將圖片轉成壓縮後的 JPEG。審閱時在 `author_submission_images` 依 `submission_id` 對照留言，從 `preview_url` 開啟圖片。此網址持有者可查看該張圖片，請在審閱時保留於私人收件流程。
 
 `GET /submission-count` 只回傳上一個完整 UTC 小時的區間與非測試待審件數，可用於每小時的收件通知。既有 D1 的測試分類遷移記錄在 `worker/mark-acceptance-tests.sql`；新資料庫直接使用 `worker/author-inbox.sql`。
