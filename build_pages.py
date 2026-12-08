@@ -2,7 +2,10 @@
 from pathlib import Path
 import shutil
 
-from app import CATEGORIES, HERO_TITLE, ROOT, SEED, SITE_NAME, STAGES, card, e, external, flag, options
+from app import (
+    CATEGORIES, ROOT, SEED, SITE_NAME, STAGES, card, e, external, flag,
+    hero_title, options, summary_text,
+)
 
 OUT = ROOT / "docs"
 
@@ -36,8 +39,8 @@ def home():
         items.append(item.replace('<a class="card"', f'<a class="card" {attrs}', 1))
 
     return layout("探索台灣工程軟體", f"""
-<main><section class="hero"><div class="wrap"><div><h1>{e(HERO_TITLE)}</h1>
-<p>查找台灣工程團隊與獨立開發者做的工具，從工地拍照、施工日誌到工程計算、法規速查。</p>
+<main><section class="hero"><div class="wrap"><div><h1>{hero_title()}</h1>
+<p>收齊台灣工程團隊與獨立開發者做的工具，從工地拍照、施工日誌到工程計算、法規速查。</p>
 <a class="button" href="#catalog">瀏覽工具</a></div>
 <aside class="hero-side" aria-label="分類數量"><small>工具分類</small>{sections}</aside></div></section>
 <div class="wrap content" id="catalog"><section class="panel filter" aria-label="搜尋與篩選">
@@ -55,11 +58,12 @@ def detail(p):
     features = "".join(f"<li>{e(f)}</li>" for f in p["features"])
     sources = "".join(f'<li><a href="{e(url)}" rel="noopener noreferrer">{e(label)}</a></li>'
                       for label, url in p["sources"] if external(url))
+    heading = "貼文自述" if p["stage"] == "社群線索" else "編輯整理"
     verification = p["verification"].replace("使用者提供的", "")
     return layout(p["name"], f"""<main class="wrap content narrow detail">
 <div class="detail-top"><p><a href="../index.html#catalog">工具目錄</a> / {e(p['category'])}</p>
 {flag(p['stage'])}<h1>{e(p['name'])}</h1><p class="muted">{e(p['developer'])}</p></div>
-<section class="panel"><h2>編輯整理</h2><p>{e(p['summary'])}</p>
+<section class="panel"><h2>{heading}</h2><p>{e(summary_text(p))}</p>
 {"<p>" + e(p["description"]) + "</p>" if p["description"] else ""}
 {"<ul>" + features + "</ul>" if features else ""}
 {"<p class='muted'>查核備註｜" + e(verification) + "</p>" if verification else ""}

@@ -583,17 +583,17 @@
     "category": "施工日誌",
     "stage": "社群線索",
     "developer": "",
-    "summary": "手機現場填報、會議記錄當場簽、PDF 自動產生；將日誌、照片與會議決議留下共同紀錄。",
+    "summary": "支援手機現場填報、會議紀錄簽名及產出 PDF。",
     "description": "",
     "features": [],
-    "verification": "已找到品牌帳號和介紹網址；服務現況、價格、公司所在地及完整權限未核實。特色是把會議決議與紀錄交付放在同一入口。",
+    "verification": "另有產品介紹網址，服務現況及開發公司待確認。",
     "sources": [
       [
         "公開貼文",
         "https://www.threads.com/@im.markflow/post/DbxGaKpkbZv"
       ],
       [
-        "補充來源",
+        "貼文所附產品網址",
         "https://im-markflow.app/intro"
       ]
     ]
@@ -604,17 +604,17 @@
     "category": "工班派工",
     "stage": "社群線索",
     "developer": "",
-    "summary": "開發者招募工班老闆，手機管理案場進度和人員派工；貼文連結標題另列水電、裝修、室內設計、統包的報價、派工與記帳。",
+    "summary": "可用手機管理案場進度與人員派工。",
     "description": "",
     "features": [],
-    "verification": "有命名產品和網站，但不能從連結標題推定每個細部流程均已上線。需確認帳號、權限、資料保存與收費。",
+    "verification": "另有產品網站網址。貼文連結標題提到報價及記帳，實際供應待查。",
     "sources": [
       [
         "公開貼文",
         "https://www.threads.com/@viking728922/post/Df7FPchk4VN"
       ],
       [
-        "補充來源",
+        "貼文所附產品網址",
         "https://elf.gongxin.tw/"
       ]
     ]
@@ -625,17 +625,17 @@
     "category": "施工日誌",
     "stage": "社群線索",
     "developer": "",
-    "summary": "LINE 群組傳照片後按日期歸檔至雲端硬碟，收工確認填施工內容，接續生成日誌。",
+    "summary": "LINE 群組照片可依日期歸檔到雲端硬碟，填寫施工內容後生成日誌。",
     "description": "",
     "features": [],
-    "verification": "開發者多篇貼文持續介紹。特色是沿用群組習慣；需確認照片遺漏、群組與案場對應、多人誤貼及報表範本。",
+    "verification": "",
     "sources": [
       [
         "公開貼文",
         "https://www.threads.com/@ken_wang54/post/DeBr_nKmsUQ"
       ],
       [
-        "補充來源",
+        "同作者公開貼文",
         "https://www.threads.com/@ken_wang54/post/Df_29UzoaPr"
       ]
     ]
@@ -646,10 +646,10 @@
     "category": "工班派工",
     "stage": "社群線索",
     "developer": "",
-    "summary": "早期測試貼文描述 LINE 工班簽到、照片回報及讓業主看案場狀況的頁面。",
+    "summary": "可透過 LINE 讓工班簽到、回報照片，並提供業主查看案場的頁面。",
     "description": "",
     "features": [],
-    "verification": "屬早期工具線索。使用者不用另裝原生 App 是可能優勢；正式服務、資料保存、使用者權限與公司所在地仍需核實。",
+    "verification": "",
     "sources": [
       [
         "公開貼文",
@@ -663,10 +663,10 @@
     "category": "施工日誌",
     "stage": "社群線索",
     "developer": "",
-    "summary": "依公共工程日誌範本處理資料，貼文描述上傳預算或範本，AI 擷取項目和材料，現場回報後輸出 PDF／Word，照片依日期保存。",
+    "summary": "可上傳預算或日誌範本，由 AI 擷取工項和材料，回報後匯出 PDF 或 Word，照片依日期保存。",
     "description": "",
     "features": [],
-    "verification": "尚在優化的試用工具，未見確定品牌。差異在工程原始文件與日誌欄位的關聯；擷取正確率和格式適配需驗證。",
+    "verification": "",
     "sources": [
       [
         "公開貼文",
@@ -680,10 +680,10 @@
     "category": "施工日誌",
     "stage": "社群線索",
     "developer": "",
-    "summary": "開發者描述以 LINE 語音輸入，保存到 Notion 與本機 Markdown，記勞務、廠商應付與業主應收。",
+    "summary": "可用 LINE 語音輸入，將工作日誌存到 Notion 和本機 Markdown，並記錄勞務及應收應付。",
     "description": "",
     "features": [],
-    "verification": "更接近個人自建工作流，尚無證據是可購買 SaaS。特色是沿用已有筆記與本機檔案，商業供應狀態待確認。",
+    "verification": "",
     "sources": [
       [
         "公開貼文",
@@ -697,31 +697,14 @@
     "category": "施工日誌",
     "stage": "社群線索",
     "developer": "",
-    "summary": "貼文描述人員、機具、材料、工項、數量與照片產成 PDF，離線及非訂閱；iOS 與 Android 測試訊息。",
+    "summary": "可輸入人員、機具、材料、工項、數量與照片，再產出 PDF，支援離線。",
     "description": "",
     "features": [],
-    "verification": "可能與營建工程管理日報表重疊，但未確認同一開發者與 App ID，不能另算一家競品。",
+    "verification": "貼文提到 iOS 與 Android 測試。",
     "sources": [
       [
         "公開貼文",
         "https://www.threads.com/@castieo/post/DcGfapfk0io"
-      ]
-    ]
-  },
-  {
-    "id": "s08",
-    "name": "Facebook 未具名工班管理 App",
-    "category": "工班派工",
-    "stage": "社群線索",
-    "developer": "",
-    "summary": "地方裝修／木工社團貼文提派工、工時、現場照片、材料、進度和 AI；工具商城亦推廣戰神工具箱。",
-    "description": "",
-    "features": [],
-    "verification": "目前功能與戰神工具箱高度相似，列為待去重線索。搜尋結果不是產品定名或開發者關係的證明。",
-    "sources": [
-      [
-        "公開貼文",
-        "https://www.facebook.com/search/top/?q=%E5%B7%A5%E7%8F%AD%E7%AE%A1%E7%90%86%20App"
       ]
     ]
   },
@@ -773,10 +756,10 @@
     "category": "施工日誌",
     "stage": "社群線索",
     "developer": "Threads @ctiy_glow",
-    "summary": "團隊招募營造同業共創，涵蓋施工日誌、品管文件及工程行政。",
+    "summary": "團隊開發了九款工程 AI 工具，貼文提到施工日誌、品管文件與工程行政。",
     "description": "",
     "features": [],
-    "verification": "依使用者提供的招募截圖。團隊自述九款，個別產品名稱及試用入口待查。",
+    "verification": "依公開招募貼文截圖整理，原貼直連待補，下方為發文帳號。",
     "sources": [
       [
         "Threads 帳號",

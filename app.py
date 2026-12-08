@@ -17,7 +17,7 @@ from urllib.parse import parse_qs, quote, urlsplit
 ROOT = Path(__file__).resolve().parent
 SEED = json.loads((ROOT / "seed.json").read_text())
 SITE_NAME = "土木建築工程工具大全"
-HERO_TITLE = "見證大工具時代的營造APP百科"
+HERO_TITLE = ("見證大工具開發時代", "營造APP維基百科")
 CATEGORIES = ("工地影像", "施工日誌", "案場管理", "工班派工", "估價算料", "巡檢驗收", "工程計算", "工程法規")
 STAGES = ("正式產品", "測試中", "社群線索")
 FIELDS = {
@@ -69,10 +69,19 @@ def flag(stage):
     return f'<span class="tag{" early" if stage != "正式產品" else ""}">{e(stage)}</span>'
 
 
+def hero_title():
+    return "<br>".join(map(e, HERO_TITLE))
+
+
+def summary_text(product):
+    prefix = "文章稱：" if product["stage"] == "社群線索" else ""
+    return prefix + product["summary"]
+
+
 def card(p):
     return f"""<a class="card" href="/tools/{quote(p['id'])}">
 <div class="card-top"><span class="tile" data-cat="{e(p['category'])}" aria-hidden="true">{e(p['name'][0])}</span>
-<h3>{e(p['name'])}</h3></div><p>{e(p['summary'])}</p>
+<h3>{e(p['name'])}</h3></div><p>{e(summary_text(p))}</p>
 <div class="card-footer"><span>{e(p['category'])}</span>{flag(p['stage'])}
 {"<span>作者補充</span>" if p.get("author") else ""}</div></a>"""
 
@@ -202,8 +211,8 @@ class Handler(BaseHTTPRequestHandler):
         if not cards:
             cards = '<p class="notice">沒有符合的工具。<a href="/#catalog">清除篩選</a></p>'
         self.render("探索台灣工程軟體", f"""
-<main><section class="hero"><div class="wrap"><div><h1>{e(HERO_TITLE)}</h1>
-<p>查找台灣工程團隊與獨立開發者做的工具，從工地拍照、施工日誌到工程計算、法規速查。</p>
+<main><section class="hero"><div class="wrap"><div><h1>{hero_title()}</h1>
+<p>收齊台灣工程團隊與獨立開發者做的工具，從工地拍照、施工日誌到工程計算、法規速查。</p>
 <a class="button" href="#catalog">瀏覽工具</a></div>
 <aside class="hero-side" aria-label="分類數量"><small>工具分類</small>{sections}</aside></div></section>
 <div class="wrap content" id="catalog"><section class="panel filter" aria-label="搜尋與篩選">
@@ -221,7 +230,8 @@ class Handler(BaseHTTPRequestHandler):
                         for label, url in p["sources"] if external(url))
         editorial = ""
         if p["sources"]:
-            editorial = f'<section class="panel"><h2>編輯整理</h2><p>{e(p["summary"])}</p>'
+            heading = "貼文自述" if p["stage"] == "社群線索" else "編輯整理"
+            editorial = f'<section class="panel"><h2>{heading}</h2><p>{e(summary_text(p))}</p>'
             if p["description"]:
                 editorial += f'<p>{e(p["description"])}</p>'
             if entries:
