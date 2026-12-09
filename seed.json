@@ -1694,5 +1694,24 @@
         "https://apps.apple.com/tw/app/daily-report-%E6%96%BD%E5%B7%A5%E6%97%A5%E5%A0%B1%E8%A1%A8/id6793359158"
       ]
     ]
+  },
+  {
+    "id": "tycg-site-inspection",
+    "name": "工地巡檢雲",
+    "category": "巡檢驗收",
+    "stage": "正式產品",
+    "developer": "桃園市政府新建工程處",
+    "summary": "在工地拍照、填寫施工安全狀況，將巡檢結果回報辦公室。",
+    "description": "Android App；使用權限與實際操作流程尚未實測。",
+    "features": [
+      "現場拍照與施工安全狀況回報。"
+    ],
+    "verification": "2026-12-09 查核 Google Play 上架頁；商店顯示 2026-07-21 更新。下載是否需特定帳號、服務費用與適用工地範圍待確認。",
+    "sources": [
+      [
+        "Google Play",
+        "https://play.google.com/store/apps/details?id=com.tycg.insapp&hl=zh_TW"
+      ]
+    ]
   }
 ]
