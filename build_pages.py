@@ -108,7 +108,8 @@ def contribute():
 <option value="">我要補充尚未收錄的工具</option>{tools}</select></label>
 <p id="selected-tool" hidden></p>
 <label id="new-tool" class="field"><span>工具名稱</span><input name="product_name" maxlength="100" required></label>
-<label class="field"><span>留言</span><textarea name="message" maxlength="3000"></textarea></label>
+<label class="field"><span>留言</span><textarea name="message" maxlength="3000"></textarea>
+<small>若要申請移除已收錄的產品，請在留言中留下聯絡方式，方便核對與回覆。</small></label>
 <label class="field"><span>附上圖片</span><input id="submission-images" type="file" accept="image/*" multiple>
 <small>可直接在表單貼上截圖，或選擇圖片檔。最多 3 張，留言和圖片至少提供一項。</small></label>
 <ul id="image-previews" class="image-previews" aria-label="附件預覽" hidden></ul>
