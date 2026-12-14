@@ -1,5 +1,23 @@
 [
   {
+    "id": "miao-construction",
+    "name": "喵總工 - 工程相機・施工日誌與監工",
+    "category": "施工日誌",
+    "stage": "正式產品",
+    "developer": "Pyramius Solution Co., Ltd.",
+    "summary": "用手機記錄工地照片、施工日誌、巡場事項及工班出勤。",
+    "description": "",
+    "features": [
+      "拍攝工程浮水印照片，加入標註，並整理巡場紀錄。",
+      "以語音輸入施工日誌，記錄天氣、工種出勤、材料及施作項目。",
+      "記錄工班出勤與月結對帳，以及合約分期請款和追加減項目。"
+    ],
+    "verification": "2026-12-14 查核台灣 App Store，版本 1.0.6，支援 iPhone、iPad。商店標示免費下載；完整服務費用未見公開標示。功能依開發者商店說明，尚未實測。",
+    "sources": [
+      ["台灣 App Store", "https://apps.apple.com/tw/app/id6806988183"]
+    ]
+  },
+  {
     "id": "p12",
     "name": "Gonday 工地管理與施工日報",
     "category": "施工日誌",
