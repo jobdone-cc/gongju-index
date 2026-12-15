@@ -1717,6 +1717,23 @@
     ]
   },
   {
+    "id": "qw-site-safety",
+    "name": "工地安全管理",
+    "category": "巡檢驗收",
+    "stage": "正式產品",
+    "developer": "品智(Q&W-wcj)；Google Play 開發者地址在台北",
+    "summary": "查看工地人員進出與現場人數，回報待改善及違規照片。",
+    "description": "Android App；商店頁可查看，帳號申請與實際服務範圍待確認。",
+    "features": [
+      "查看人員清單、進出刷卡紀錄，以及現場各工種人數。",
+      "拍攝待改善、已改善或違規佐證照片，回傳後端伺服器。"
+    ],
+    "verification": "2026-12-16 查核 Google Play 上架頁；功能依商店開發者說明，尚未實測。商店未公開標示整套服務費用。",
+    "sources": [
+      ["Google Play", "https://play.google.com/store/apps/details?id=air.cssm&hl=zh_TW"]
+    ]
+  },
+  {
     "id": "tycg-site-inspection",
     "name": "工地巡檢雲",
     "category": "巡檢驗收",
