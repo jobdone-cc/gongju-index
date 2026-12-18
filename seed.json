@@ -1,5 +1,24 @@
 [
   {
+    "id": "time-gps-camera",
+    "name": "時間GPS相機：精準定位與雲端歸檔",
+    "category": "工地影像",
+    "stage": "正式產品",
+    "developer": "ming tung chen；台灣 App Store 上架，開發者所在地待確認",
+    "summary": "拍攝帶有時間、位置與案場資訊的工程照片，整理巡檢紀錄。",
+    "description": "iPhone、iPad App；工程照片可加入工地白板浮水印，開發者另提供 Google Drive 案場歸檔。",
+    "features": [
+      "照片浮水印可顯示時間、GPS 座標、地址、案場與工項備註。",
+      "工地白板模式可記錄設備、拍攝人員及現場狀態。",
+      "版本記錄列出依案場與施工階段分類上傳至個人 Google Drive。"
+    ],
+    "price": "App 免費下載；App 內購買：月訂閱 NT$150、年訂閱 NT$590、終身版 NT$590、5 機包 NT$1,990",
+    "verification": "2026-12-18 查核台灣 App Store 版本 1.1.0。功能依開發者商店說明，尚未實測。商店敘述的年費與 App 內購買清單金額不同，此處採清單所列 NT$590；實際結帳金額以商店為準。免費下載不代表所有功能免費。",
+    "sources": [
+      ["台灣 App Store（功能、版本與費用）", "https://apps.apple.com/tw/app/id6836617853"]
+    ]
+  },
+  {
     "id": "miao-construction",
     "name": "喵總工 - 工程相機・施工日誌與監工",
     "category": "施工日誌",
