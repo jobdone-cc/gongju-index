@@ -1795,5 +1795,371 @@
         "https://apps.apple.com/tw/app/%E5%B7%A5%E5%9C%B0%E5%B7%A1%E6%AA%A2%E9%9B%B2/id6749057092"
       ]
     ]
+  },
+{
+    "id": "hosega",
+    "name": "HoSeGa 好勢加",
+    "category": "巡檢驗收",
+    "stage": "正式產品",
+    "developer": "hao-en weng",
+    "summary": "離線優先的圖面標記查驗工具，在格局圖上點位標記缺失並產生 Word 報表。",
+    "description": "產品自述：專為營造工程、室內設計、修繕查驗打造的「離線優先、雲端同步」圖面標記管理平台。",
+    "features": [
+      "離線載入底圖、拍照與點位標記，連線後同步。",
+      "點擊圖面建立圖釘並自動分配流水號，多人協作不重號。",
+      "內建工程查驗常用句型，快速帶入缺失分類。",
+      "Web 端以公司 Word 範本一鍵填充缺失說明與照片產生報表。"
+    ],
+    "price": "免費版限 1 個專案、15 個查驗點位；專業版訂閱解鎖更多專案、協作與自定義範本，金額待確認",
+    "verification": "2026-12-19 查核公開來源，功能依開發者／產品公開說明，尚未實測。版本 1.0.1，開發者所在地待確認。",
+    "sources": [
+      [
+        "App Store 產品資訊彙整",
+        "https://mwm.ai/apps/hosega/6772384463"
+      ]
+    ]
+  },
+{
+    "id": "chuan-works",
+    "name": "Chuan Works",
+    "category": "巡檢驗收",
+    "stage": "測試中",
+    "developer": "台灣工安從業者個人開發（未設立公司）",
+    "summary": "以 Claude Code 開發的工安 AI 工具：照片危害辨識對應法規、會議紀錄與安全通知產生。",
+    "description": "產品自述：把工地安全文書——照片查驗、法規查詢、會議紀錄、安全通知——從數小時打字縮短為數分鐘審閱。作者自述每個工具起初是為自己的安全文書需求以 Claude Code 開發，屬有證據的 Vibe Coding 案例。",
+    "features": [
+      "Claude 視覺讀取工地照片並對應具體安全法規，不確定引用標記待查證。",
+      "由逐字稿與筆記草擬安全計畫、會議紀錄與通知。",
+      "每日自動分析公開事故新聞、核對法規原文，產生工具箱會議海報。"
+    ],
+    "verification": "2026-12-19 查核公開來源，功能依開發者／產品公開說明，尚未實測。官網自述為運作中原型與每日自動化摘要，2026 年 10 月狀態；是否開放一般使用與費用待確認。",
+    "sources": [
+      [
+        "官網",
+        "https://www.chuanworks.com/"
+      ],
+      [
+        "每日事故摘要",
+        "https://www.chuanworks.com/digest/"
+      ]
+    ]
+  },
+{
+    "id": "justsmart-rcm",
+    "name": "智剛 RCM 雲端工程管理系統",
+    "category": "案場管理",
+    "stage": "正式產品",
+    "developer": "智剛科技有限公司（台灣）",
+    "summary": "雲端工程管理系統，串接估驗計價、物價調整與施工照片紀錄。",
+    "description": "",
+    "features": [
+      "估驗計價自動串接政府物價指數並匯出 Excel。",
+      "行動施工照片工具，可拖曳電子資訊白板。",
+      "工程行事曆可與 Google 服務同步（依隱私權政策說明）。"
+    ],
+    "verification": "2026-12-19 查核公開來源，功能依開發者／產品公開說明，尚未實測。功能依廠商 2026-12 公開貼文與系統隱私權政策；導入方式與費用待確認。",
+    "sources": [
+      [
+        "廠商公開貼文",
+        "https://www.facebook.com/justsmartpublic/posts/pfbid02tsdqydQVHNPEzSb5juWqTM68c2guG5zrhk3sHAtbzMqbESh7mnt9RAAiLuNTTmt5l"
+      ],
+      [
+        "RCM 系統隱私權政策",
+        "https://rcm.justsmart.com.tw/privacy/"
+      ]
+    ]
+  },
+{
+    "id": "menghua-epm",
+    "name": "孟華 ePM／PMIS 專案管理系統",
+    "category": "案場管理",
+    "stage": "正式產品",
+    "developer": "孟華科技（台灣）",
+    "summary": "專案管理資訊系統，整合工程進度、品質圖文、估驗請款與現金流管理。",
+    "description": "",
+    "features": [
+      "即時進度管理整合估驗請款規劃與執行，提供財務資訊。",
+      "大量工程圖文與品質紀錄的檔案、版本管理與檢索。",
+      "任務、文件、時程、表單、簽核與多層次權限管控。",
+      "結合 AI 掌握專案動態與風險、縮短報告製作（依官網說明）。"
+    ],
+    "verification": "2026-12-19 查核公開來源，功能依開發者／產品公開說明，尚未實測。功能依孟華科技官網 PMIS 與 ePM 產品頁；導入方式與費用待確認。",
+    "sources": [
+      [
+        "孟華科技 PMIS 說明",
+        "https://web.mt.com.tw/pmis/"
+      ],
+      [
+        "ePM 產品頁",
+        "https://web.mt.com.tw/products/epm/"
+      ]
+    ]
+  },
+{
+    "id": "archi-link",
+    "name": "Archi Link",
+    "category": "案場管理",
+    "stage": "正式產品",
+    "developer": "Archi Village Co., Ltd.（日本）",
+    "summary": "日本建設業一站式業務管理 SaaS，整合案件、估價、成本與現場照片紀錄，正切入台灣市場。",
+    "description": "海外產品（日本）：2026 年公開招募台灣事業負責人並稱已取得台灣企業導入申請，台灣在地服務與代理身分待核實。",
+    "features": [
+      "案件管理、估價與文件製作、成本管理與經營分析。",
+      "現場以手機記錄每日作業與照片。",
+      "訂單、合約、請款與檔案共享集中管理。"
+    ],
+    "verification": "2026-12-19 查核公開來源，功能依開發者／產品公開說明，尚未實測。功能依公開報導與公司產品頁；台灣上市時間、繁中介面與費用待確認。",
+    "sources": [
+      [
+        "公司產品頁",
+        "https://archi-village.com/en/service"
+      ],
+      [
+        "台灣市場招募資訊",
+        "https://alion.io/job/rchi-illage-taiwan-ountry-anager-ouxuanren"
+      ]
+    ]
+  },
+{
+    "id": "spiderplus",
+    "name": "SPIDERPLUS（SPIDER+）",
+    "category": "案場管理",
+    "stage": "正式產品",
+    "developer": "SpiderPlus & Co.（日本）",
+    "summary": "日本施工現場圖面與照片管理 SaaS，平板離線看圖、標記查驗並輸出報表。",
+    "description": "海外產品（日本）：曾出現在台灣營建工程管理系統廣告頁面；官方全球站列出的擴展國家未含台灣，台灣代理與在地服務待核實。",
+    "features": [
+      "大量圖面與照片存於雲端、平板離線瀏覽。",
+      "圖面上附加照片、文字、手寫備註與圖形，並可量測距離。",
+      "PC 端編輯後輸出 Excel／PDF 帳票與照片報表。"
+    ],
+    "verification": "2026-12-19 查核公開來源，功能依開發者／產品公開說明，尚未實測。功能依官方全球站與 App Store 說明；介面語言含日文、英文、越南文，繁中支援與台灣費用待確認。",
+    "sources": [
+      [
+        "官方全球站",
+        "https://global.spider-plus.com/"
+      ],
+      [
+        "App Store",
+        "https://apps.apple.com/us/app/spiderplus-for-iphone/id479875792?l=zh-Hans-CN"
+      ]
+    ]
+  },
+{
+    "id": "photokip",
+    "name": "PhotoKip 工作現場相機",
+    "category": "工地影像",
+    "stage": "正式產品",
+    "developer": "CONNECTIONVALUE Inc.（韓國）",
+    "summary": "工作照片與個人圖庫分開管理，資訊板、時間戳、浮水印與照片黏貼表 PDF。",
+    "description": "海外產品（韓國）：已在 Threads 投放繁體中文廣告切入台灣工地照片管理市場，支援繁體中文介面。",
+    "features": [
+      "工程資訊板（工程名稱、位置、日期、內容）直接印在照片上，含一般施工、查驗、材料檢查、缺失改善範本。",
+      "時間戳與 Logo 浮水印，批次套用且保留原圖。",
+      "集合整理照片並製作照片黏貼表 PDF／Excel（進階版）。",
+      "資料存於裝置本機，iOS 可選 iCloud 同步。"
+    ],
+    "price": "免費版上限 100 張照片／影片；進階版訂閱或買斷，台灣售價待確認",
+    "verification": "2026-12-19 查核公開來源，功能依開發者／產品公開說明，尚未實測。功能依官方繁中站與商店說明；台灣廣告素材見 Lee 追蹤紀錄。",
+    "sources": [
+      [
+        "官方繁中站",
+        "https://www.photokip.app/zh-tw"
+      ],
+      [
+        "Google Play",
+        "https://play.google.com/store/apps/details?id=com.memvault"
+      ]
+    ]
+  },
+{
+    "id": "vino-twu",
+    "name": "VINO TWU 施工日誌暨監造報表系統",
+    "category": "施工日誌",
+    "stage": "正式產品",
+    "developer": "VINO（開發者資訊待確認）",
+    "summary": "施工日誌與監造報表共用契約工項，串接進度、估驗與報表輸出。",
+    "description": "產品自述：從現場填報到進度追蹤、估驗計價與報表輸出，共用一份契約工項。",
+    "features": [
+      "每日登錄天氣、人力、機具、材料與施工數量，日誌與監造報表共用。",
+      "查驗照片拖拉整理，分類抽查、自主檢查、取樣與缺失改善，輸出 Word／PDF。",
+      "匯入 Excel 或 PCCES 預算建立契約工項，追蹤進度與估驗、物價調整。",
+      "天氣雨量資料串接、不同機關報表範本。"
+    ],
+    "verification": "2026-12-19 查核公開來源，功能依開發者／產品公開說明，尚未實測。功能依產品站與作者 Threads 影片說明；售價與授權方式待確認。",
+    "sources": [
+      [
+        "產品站",
+        "https://vino-twu-software.apt-root-9998.chatgpt.site/"
+      ],
+      [
+        "Threads 作者貼文",
+        "https://www.threads.com/@vinoisme/post/DhA_J5fo4ez"
+      ]
+    ]
+  },
+{
+    "id": "liwen-call-work",
+    "name": "客製化叫工工具（Liwen）",
+    "category": "工班派工",
+    "stage": "社群線索",
+    "developer": "Liwen（Threads 作者）",
+    "summary": "承包商自製叫工工具，減少客戶反覆詢問工種、人數、地點與開工時間。",
+    "description": "",
+    "features": [],
+    "verification": "2026-12-19 查核公開來源，功能依開發者／產品公開說明，尚未實測。僅有作者 Threads 貼文，產品名稱、是否開放使用與功能細節待確認。",
+    "sources": [
+      [
+        "Threads 作者貼文",
+        "https://www.threads.com/@wangjie9676/post/Dg-FoOEjIeY"
+      ]
+    ]
+  },
+{
+    "id": "civilcost",
+    "name": "築帳通 CivilCost",
+    "category": "案場管理",
+    "stage": "正式產品",
+    "developer": "個人開發者（Threads @annalove0208）",
+    "summary": "土木營造成本與進度控管網頁工具：進料記帳、S-Curve 進度與請款產值計算。",
+    "description": "產品自述：專為土木營造老闆與工地主任打造，告別紙本與 Excel，工地進料、工期進度、請款產值一鍵掌控。作者自述為在工地工作的伴侶開發。",
+    "features": [
+      "主／次要工項拖曳排序，自動繪製預計與實際 S-Curve。",
+      "現場進料登記自動累計，送貨單拍照存證並批次打包 ZIP。",
+      "匯出原生 Excel 進度報表與施工工作狀況日誌。",
+      "依完工比例換算產值、扣除訂金與保留款計算請款。"
+    ],
+    "price": "免費版限 1 案場、進料記帳 20 筆；PRO NT$490／月",
+    "verification": "2026-12-19 查核公開來源，功能依開發者／產品公開說明，尚未實測。功能與價格依產品站與作者 Threads 貼文。",
+    "sources": [
+      [
+        "產品站",
+        "https://anna850208.github.io/construction-cost-tracker/"
+      ],
+      [
+        "Threads 作者貼文",
+        "https://www.threads.com/@annalove0208/post/DgmJnOTETG3"
+      ]
+    ]
+  },
+{
+    "id": "taskgo",
+    "name": "TaskGo 匠管",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "匠管股份有限公司 Inforcraft（台灣）",
+    "summary": "工班派工與施工回報平台，整合 LINE Bot、照片紀錄與進度管理。",
+    "description": "",
+    "features": [
+      "手機拍照上傳、語音紀錄，自動生成施工紀錄並同步主管與業主。",
+      "工時紀錄與簽名驗收，保留稽核軌跡。",
+      "整合 LINE，降低工班下載新 App 的門檻；模組可依需求組合。"
+    ],
+    "price": "提供 30 天免費試用，正式價格依官網待確認",
+    "verification": "2026-12-19 查核公開來源，功能依開發者／產品公開說明，尚未實測。功能依公開報導與廠商 Threads 貼文。",
+    "sources": [
+      [
+        "公開報導",
+        "https://wantrich.chinatimes.com/news/20251021900576-420501"
+      ],
+      [
+        "Threads 廠商貼文",
+        "https://www.threads.com/@inforcraft_/post/DhHh4zBnFFk"
+      ]
+    ]
+  },
+{
+    "id": "guagua-crew",
+    "name": "呱呱工班系統",
+    "category": "工班派工",
+    "stage": "正式產品",
+    "developer": "呱呱工具箱（開發者資訊待確認）",
+    "summary": "水電、裝修工班派工排班與報價工具，撞班自動提醒、成本利潤僅老闆可見。",
+    "description": "",
+    "features": [
+      "今日派工總覽：誰去哪、待處理案場與未收款。",
+      "排班撞班自動警示。",
+      "案場資料集中並一鍵 Google 導航。",
+      "點選工項自動加總報價，成本與利潤分開顯示。"
+    ],
+    "price": "NT$199／月（全工具會員早鳥價），新工班免費試用 3 天",
+    "verification": "2026-12-19 查核公開來源，功能依開發者／產品公開說明，尚未實測。功能與價格依產品站與作者 Threads 影片說明，畫面為示範資料。",
+    "sources": [
+      [
+        "產品站",
+        "https://guagua.happiness888.com.tw/"
+      ],
+      [
+        "Threads 作者貼文",
+        "https://www.threads.com/@guaguatoolbox/post/DgzxryqD_fd"
+      ]
+    ]
+  },
+{
+    "id": "avocado-toolbox",
+    "name": "酪梨營造工具箱",
+    "category": "案場管理",
+    "stage": "社群線索",
+    "developer": "周柏駪（個人開發）",
+    "summary": "可離線使用的工地行動工具，個人開發者以 AI 協助開發、免費提供。",
+    "description": "作者自述：上營造學院課程後開始開發，希望讓孩子了解中年也能用 AI 學習與創造；一人開發、無贊助，目前免費。",
+    "features": [
+      "無網路也可使用（依作者貼文）。",
+      "照片分段上傳備份、儲存空間警告與備份保留機制（2026-12-12 更新）。"
+    ],
+    "price": "目前免費（依作者貼文）",
+    "verification": "2026-12-19 查核公開來源，功能依開發者／產品公開說明，尚未實測。僅有作者 Threads 貼文，完整功能清單與下載方式待確認。",
+    "sources": [
+      [
+        "Threads 作者貼文",
+        "https://www.threads.com/@chrislove866/post/Dg4Djj3gX8h"
+      ]
+    ]
+  },
+{
+    "id": "roomdreaming-paipai",
+    "name": "案場拍拍",
+    "category": "工地影像",
+    "stage": "正式產品",
+    "developer": "RoomDreaming（台灣）",
+    "summary": "LINE 工程管理工具：師傅照常傳群組，AI 自動備份工程照片並照案子分類。",
+    "description": "產品自述：給台灣建材與工程團隊用的 LINE 工程管理 App，不用下載 App，老闆、同事、師傅打開 LINE 就能用。",
+    "features": [
+      "LINE 群組照片、影片、檔案自動備份雲端並照案子分類，不會過期。",
+      "拍照自動依案件整理，記錄時間、拍攝者與地點，可壓上資訊。",
+      "待辦指派與到期提醒推播到 LINE；協力成員免費且只看自己的案子。",
+      "相簿一鍵分享給業主；團隊方案可同步 Google 雲端硬碟。"
+    ],
+    "price": "免費版 1 位公司成員、5 案件、200 張照片；個人 NT$833／月起（年繳）",
+    "verification": "2026-12-19 查核公開來源，功能依開發者／產品公開說明，尚未實測。功能與價格依官方產品頁。",
+    "sources": [
+      [
+        "官方產品頁",
+        "https://www.roomdreaming.com/paipai"
+      ],
+      [
+        "Threads 廠商貼文",
+        "https://www.threads.com/@roomdreaming.ai/post/Dg2JXLSidwv"
+      ]
+    ]
+  },
+{
+    "id": "site-measure-app",
+    "name": "現場丈量 App（世杰）",
+    "category": "工程計算",
+    "stage": "社群線索",
+    "developer": "世杰（Threads 作者）",
+    "summary": "以 Muse 自製的現場丈量 App，在照片上標示牆面寬度與深度尺寸。",
+    "description": "作者自述以 Muse 開發，屬有證據的 Vibe Coding 案例。",
+    "features": [
+      "丈量尺寸線直接標示在現場照片上。"
+    ],
+    "verification": "2026-12-19 查核公開來源，功能依開發者／產品公開說明，尚未實測。僅有作者 Threads 貼文，是否開放使用與完整功能待確認。",
+    "sources": [
+      [
+        "Threads 作者貼文",
+        "https://www.threads.com/@happysj0416/post/DhAUP41mPPk"
+      ]
+    ]
   }
 ]
