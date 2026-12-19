@@ -91,7 +91,8 @@ def summary_text(product):
 
 
 def card(p):
-    return f"""<a class="card" href="/tools/{quote(p['id'])}">
+    href = p["card_url"] if external(p.get("card_url", "")) else f"/tools/{quote(p['id'])}"
+    return f"""<a class="card" href="{e(href)}">
 <div class="card-top"><span class="tile" data-cat="{e(p['category'])}" aria-hidden="true">{e(p['name'][0])}</span>
 <h3>{e(p['name'])}</h3></div><p>{e(summary_text(p))}</p>
 <div class="card-footer"><span>{e(p['category'])}</span>{flag(p['stage'])}{market_badge(p)}{price_badge(p)}

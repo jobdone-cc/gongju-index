@@ -46,14 +46,14 @@ def home():
         f"<div><span>{e(c)}</span><strong>{sum(p['category'] == c for p in SEED):02d}</strong></div>"
         for c in ("工地影像", "施工日誌", "工程計算", "工程法規")
     )
-    items, supplemental_items = [], []
+    items, supplemental_items, pinned_items = [], [], []
     for p in SEED:
         item = card(p).replace(f'href="/tools/{p["id"]}"', f'href="tools/{p["id"]}.html"')
         description = " ".join([p["developer"], *p["features"]])
         attrs = " ".join(f'data-{k}="{e(v)}"' for k, v in {
             "category": p["category"], "stage": p["stage"], "keywords": description,
         }.items())
-        group = supplemental_items if p.get("market") else items
+        group = pinned_items if p.get("pin_last") else supplemental_items if p.get("market") else items
         group.append(item.replace('<a class="card"', f'<a class="card" {attrs}', 1))
 
     supplemental = f"""
@@ -61,6 +61,7 @@ def home():
 <div class="list-header"><h2 id="supplemental-title">補充收錄</h2></div>
 <p class="muted">補齊已找到的工具。各卡片標示台灣公司、海外開發或台灣關聯待確認。</p>
 <div class="cards">{''.join(supplemental_items)}</div></section>""" if supplemental_items else ""
+    pinned = f'<div class="cards" data-catalog-group>{"".join(pinned_items)}</div>' if pinned_items else ""
 
     return layout("探索台灣工程軟體", f"""
 <main><section class="hero"><div class="wrap"><div><h1>{hero_title()}</h1>
@@ -75,7 +76,7 @@ def home():
 <button class="button" type="submit">搜尋</button></form></section>
 <div class="list-header"><h2>工程軟體目錄</h2><span class="muted" id="count" role="status">{len(SEED)} 項工具</span></div>
 <p class="notice" id="empty" hidden>沒有符合的工具。<button class="button secondary" id="reset-filters">清除篩選</button></p>
-<div class="cards" data-catalog-group>{''.join(items)}</div>{supplemental}</div></main>""", search=True, tag_manager=True)
+<div class="cards" data-catalog-group>{''.join(items)}</div>{supplemental}{pinned}</div></main>""", search=True, tag_manager=True)
 
 
 def detail(p):
