@@ -40,7 +40,7 @@ function filter() {
     group.hidden = !group.querySelector(".card:not([hidden])");
   }
 
-  count.textContent = `${shown} 項工具`;
+  count.textContent = shown === cards.length ? `共 ${cards.length} 項工具` : `符合 ${shown}／共 ${cards.length} 項工具`;
   empty.hidden = shown !== 0;
 }
 

@@ -46,9 +46,13 @@ def home():
         f"<div><span>{e(c)}</span><strong>{sum(p['category'] == c for p in SEED):02d}</strong></div>"
         for c in ("工地影像", "施工日誌", "工程計算", "工程法規")
     )
+    ordered = ([p for p in SEED if not p.get("market") and not p.get("pin_last")]
+               + [p for p in SEED if p.get("market") and not p.get("pin_last")]
+               + [p for p in SEED if p.get("pin_last")])
+    numbers = {p["id"]: i + 1 for i, p in enumerate(ordered)}
     items, supplemental_items, pinned_items = [], [], []
     for p in SEED:
-        item = card(p).replace(f'href="/tools/{p["id"]}"', f'href="tools/{p["id"]}.html"')
+        item = card(p, numbers[p["id"]], len(SEED)).replace(f'href="/tools/{p["id"]}"', f'href="tools/{p["id"]}.html"')
         description = " ".join([p["developer"], *p["features"]])
         attrs = " ".join(f'data-{k}="{e(v)}"' for k, v in {
             "category": p["category"], "stage": p["stage"], "keywords": description,
@@ -74,7 +78,8 @@ def home():
 <label class="field"><span>用途</span><select name="category">{options(CATEGORIES, prompt="全部用途")}</select></label>
 <label class="field"><span>產品狀態</span><select name="stage">{options(STAGES, prompt="全部狀態")}</select></label>
 <button class="button" type="submit">搜尋</button></form></section>
-<div class="list-header"><h2>工程軟體目錄</h2><span class="muted" id="count" role="status">{len(SEED)} 項工具</span></div>
+<div class="list-header"><h2>工程軟體目錄</h2><span class="muted" id="count" role="status">共 {len(SEED)} 項工具</span></div>
+<p class="muted">卡片每次開啟隨機排序，編號僅方便計數與查找，不代表排名、評分或推薦順序。</p>
 <p class="notice" id="empty" hidden>沒有符合的工具。<button class="button secondary" id="reset-filters">清除篩選</button></p>
 <div class="cards" data-catalog-group>{''.join(items)}</div>{supplemental}{pinned}</div></main>""", search=True, tag_manager=True)
 
