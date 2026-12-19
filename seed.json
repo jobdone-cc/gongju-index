@@ -1,5 +1,24 @@
 [
   {
+    "id": "site-project-ledger",
+    "name": "工地專案記帳本－裝修記工丈量",
+    "category": "案場管理",
+    "stage": "正式產品",
+    "developer": "Chen Shihhsin；台灣 App Store 提供繁體中文與新台幣方案，開發者所在地待確認",
+    "summary": "記錄工地收支、工人出勤與丈量資料，整理案場帳務。",
+    "description": "iPhone、iPad App；免費版可管理 1 個工地，丈量可試量 1 間。",
+    "features": [
+      "記錄工地收支、預算、工人上工及廠商報價。",
+      "標註工地照片尺寸，記錄丈量並匯出 DXF 平面圖。",
+      "製作追加減簽名單及完工結案報表。"
+    ],
+    "price": "免費版可管理 1 個工地；記帳 NT$150／月或 NT$1,490／年；記帳＋拍照 NT$180／月或 NT$1,990／年；完整版 NT$290／月或 NT$2,990／年",
+    "verification": "2026-12-19 查核台灣 App Store 版本 1.4。功能依開發者商店說明，尚未實測。商店內購清單的年費與介紹文字不同，此處採內購清單金額；首次訂閱的 7 天免費試用限符合資格者。",
+    "sources": [
+      ["台灣 App Store（功能、版本與費用）", "https://apps.apple.com/tw/app/id6845900223"]
+    ]
+  },
+  {
     "id": "time-gps-camera",
     "name": "時間GPS相機：精準定位與雲端歸檔",
     "category": "工地影像",
