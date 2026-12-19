@@ -139,6 +139,12 @@ def main():
     shutil.copytree(ROOT / "static/screenshots", OUT / "static/screenshots", dirs_exist_ok=True)
     (OUT / ".nojekyll").touch()
     (OUT / "index.html").write_text(home(), encoding="utf-8")
+    base = "https://jobdone-cc.github.io/gongju-index/"
+    urls = [base] + [f"{base}tools/{p['id']}.html" for p in SEED]
+    sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
+        f"<url><loc>{e(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
+    (OUT / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n", encoding="utf-8")
     (OUT / "contribute.html").write_text(contribute(), encoding="utf-8")
     for product in SEED:
         (OUT / "tools" / (product["id"] + ".html")).write_text(detail(product), encoding="utf-8")
