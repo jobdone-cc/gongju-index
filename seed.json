@@ -1,5 +1,23 @@
 [
   {
+    "id": "pocket-osh-law",
+    "name": "口袋職安｜重點由我",
+    "category": "工程法規",
+    "stage": "正式產品",
+    "developer": "CHUN-YEN TSENG；台灣 App Store 上架，開發者所在地待確認",
+    "summary": "離線查閱職業安全衛生法規與勞動部指引，整理個人重點。",
+    "description": "iPhone、iPad App；適合現場查詢職安條文與附件，也提供背誦複習。",
+    "features": [
+      "離線閱讀法規、指引及附件，依目錄或關鍵字查詢。",
+      "標記條文重點，建立個人背誦內容並備份資料。",
+      "條文朗讀與上次閱讀位置記錄。"
+    ],
+    "verification": "2026-12-20 查核台灣 App Store 版本 1.1.1。功能依開發者商店說明，尚未實測；商店標示免費下載，未確認整套服務是否免費，因此不列費用。此為獨立開發工具，並非政府官方 App；法規現況應以主管機關公告為準。",
+    "sources": [
+      ["台灣 App Store（功能、版本與下載狀態）", "https://apps.apple.com/tw/app/id6808437108"]
+    ]
+  },
+  {
     "id": "site-project-ledger",
     "name": "工地專案記帳本－裝修記工丈量",
     "category": "案場管理",
