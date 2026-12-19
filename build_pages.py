@@ -1,5 +1,6 @@
 """Build the public GitHub Pages edition."""
 from hashlib import sha256
+import json
 import os
 from pathlib import Path
 import shutil
@@ -25,13 +26,21 @@ GTM_SNIPPET = """<script async src="https://www.googletagmanager.com/gtm.js?id=G
 </script>"""
 
 
-def layout(title, content, prefix="", search=False, tag_manager=False):
+BASE = "https://jobdone-cc.github.io/gongju-index/"
+
+
+def layout(title, content, prefix="", search=False, tag_manager=False,
+           description="", canonical="", structured=None):
     filter_version = sha256((ROOT / "static/filter.js").read_bytes()).hexdigest()[:12]
     script = f'<script defer src="filter.js?v={filter_version}"></script>' if search else ""
     gtm = GTM_SNIPPET + "\n" if tag_manager else ""
+    meta = f'<meta name="description" content="{e(description)}">' if description else ""
+    canon = f'<link rel="canonical" href="{e(canonical)}">' if canonical else ""
+    ld = (f'<script type="application/ld+json">{json.dumps(structured, ensure_ascii=False)}</script>'
+          if structured else "")
     return f"""<!doctype html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-{gtm}<title>{e(title)}｜{e(SITE_NAME)}</title><link rel="stylesheet" href="{prefix}static/style.css?v={STYLE_VERSION}">{script}</head>
+{gtm}<title>{e(title)}｜{e(SITE_NAME)}</title>{meta}{canon}{ld}<link rel="stylesheet" href="{prefix}static/style.css?v={STYLE_VERSION}">{script}</head>
 <body><header class="nav"><div class="wrap">
 <a class="brand" href="{prefix}index.html"><span class="mark" aria-hidden="true">工</span>{e(SITE_NAME)}</a>
 <nav class="navlinks" aria-label="主選單"><a href="{prefix}index.html#catalog">探索工具</a>
@@ -81,7 +90,17 @@ def home():
 <div class="list-header"><h2>工程軟體目錄</h2><span class="muted" id="count" role="status">共 {len(SEED)} 項工具</span></div>
 <p class="muted">卡片每次開啟隨機排序，編號僅方便計數與查找，不代表排名、評分或推薦順序。</p>
 <p class="notice" id="empty" hidden>沒有符合的工具。<button class="button secondary" id="reset-filters">清除篩選</button></p>
-<div class="cards" data-catalog-group>{''.join(items)}</div>{supplemental}{pinned}</div></main>""", search=True, tag_manager=True)
+<div class="cards" data-catalog-group>{''.join(items)}</div>{supplemental}{pinned}</div></main>""",
+        search=True, tag_manager=True,
+        description=f"台灣工程軟體目錄，共收錄 {len(SEED)} 項工具，依公開來源查核整理功能、開發者、價格與來源連結。卡片隨機排序，編號不代表排名。",
+        canonical=BASE,
+        structured={"@context": "https://schema.org", "@type": "ItemList",
+                    "name": "台灣工程軟體目錄", "numberOfItems": len(SEED),
+                    "itemListOrder": "https://schema.org/ItemListUnordered",
+                    "itemListElement": [
+                        {"@type": "ListItem", "position": numbers[p["id"]],
+                         "name": p["name"], "url": f"{BASE}tools/{p['id']}.html"}
+                        for p in ordered]})
 
 
 def detail(p):
@@ -99,7 +118,16 @@ def detail(p):
 {"<p>" + e(p["description"]) + "</p>" if p["description"] else ""}
 {"<ul>" + features + "</ul>" if features else ""}
 {"<p class='muted'>查核備註｜" + e(verification) + "</p>" if verification else ""}
-{"<h3>公開來源</h3><ul>" + sources + "</ul>" if sources else ""}</section>{screenshot_gallery(p, "../static/screenshots/")}</main>""", prefix="../", tag_manager=True)
+{"<h3>公開來源</h3><ul>" + sources + "</ul>" if sources else ""}</section>{screenshot_gallery(p, "../static/screenshots/")}</main>""",
+        prefix="../", tag_manager=True,
+        description=summary_text(p),
+        canonical=f"{BASE}tools/{p['id']}.html",
+        structured={"@context": "https://schema.org", "@type": "SoftwareApplication",
+                    "name": p["name"], "description": summary_text(p),
+                    "applicationCategory": p["category"],
+                    "author": {"@type": "Organization", "name": p["developer"]},
+                    "url": f"{BASE}tools/{p['id']}.html",
+                    "sameAs": [url for _label, url in p["sources"] if external(url)]})
 
 
 def contribute():
