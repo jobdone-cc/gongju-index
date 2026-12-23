@@ -69,7 +69,7 @@ def banner(p, number, total, attrs):
 <a class="miao-banner-store" href="https://apps.apple.com/tw/app/id6806988183" rel="noopener noreferrer">App Store 免費下載</a>
 <a class="miao-banner-store" href="https://play.google.com/store/apps/details?id=com.pyramius.jobdoing" rel="noopener noreferrer">Google Play 免費下載</a>
 </div></div>
-<img class="miao-banner-mascot" src="https://jobdoit.cc/images/miao-avatar.jpg" alt="微笑戴著安全帽的喵總工" loading="lazy">
+<img class="miao-banner-mascot" src="static/miao-avatar.webp" alt="微笑戴著安全帽的喵總工" width="420" height="420" loading="lazy" decoding="async">
 </div>
 <h3 class="miao-banner-features-title">全部功能（依官方網站 jobdoit.cc）</h3>
 <ul class="miao-banner-features">{features}</ul>
@@ -201,7 +201,10 @@ def main():
     shutil.copyfile(ROOT / "static/style.css", OUT / "static/style.css")
     shutil.copyfile(ROOT / "static/filter.js", OUT / "filter.js")
     shutil.copyfile(ROOT / "static/contribute.js", OUT / "contribute.js")
-    shutil.copytree(ROOT / "static/screenshots", OUT / "static/screenshots", dirs_exist_ok=True)
+    shutil.copyfile(ROOT / "static/miao-avatar.webp", OUT / "static/miao-avatar.webp")
+    if (OUT / "static/screenshots").exists():
+        shutil.rmtree(OUT / "static/screenshots")
+    shutil.copytree(ROOT / "static/screenshots", OUT / "static/screenshots")
     (OUT / ".nojekyll").touch()
     (OUT / "index.html").write_text(home(), encoding="utf-8")
     base = "https://jobdone-cc.github.io/gongju-index/"

@@ -138,46 +138,46 @@
     "verification": "GPS／QR 是出勤紀錄方法，不自動構成無法造假的證明；薪資、會計與權限的實際深度仍需驗證。",
     "screenshots": [
       {
-        "file": "01-store.png",
+        "file": "01-store.webp",
         "caption": "Google Play 商店頁"
       },
       {
-        "file": "01-entry.png",
+        "file": "01-entry.webp",
         "caption": "登入入口"
       },
       {
-        "file": "01-home.png",
+        "file": "01-home.webp",
         "caption": "建立測試工程行後的案件首頁"
       },
       {
-        "file": "01-create.png",
+        "file": "01-create.webp",
         "caption": "新增案件表單"
       },
       {
-        "file": "01-case.png",
+        "file": "01-case.webp",
         "caption": "測試案件總覽"
       },
       {
-        "file": "01-progress.png",
+        "file": "01-progress.webp",
         "caption": "案件進度頁"
       },
       {
-        "file": "01-progress-result.png",
+        "file": "01-progress-result.webp",
         "caption": "送出進度時要求選擇負責員工"
       },
       {
-        "file": "01-employee-list.png",
+        "file": "01-employee-list.webp",
         "caption": "負責員工選單目前沒有可指派員工"
       },
       {
-        "file": "01-employee-management.png",
+        "file": "01-employee-management.webp",
         "caption": "員工管理頁顯示尚未新增師傅"
       },
       {
-        "file": "06-myjob-installed.png",
+        "file": "06-myjob-installed.webp",
         "caption": "重新擷取：Google Play 顯示「解除安裝／開啟」，App 已安裝",
-        "width": 1080,
-        "height": 1000
+        "width": 720,
+        "height": 667
       }
     ],
     "sources": [
@@ -552,30 +552,30 @@
     "verification": "AI 寫入需確認，正式報價不自動發布。Facebook 未具名工班 App 貼文與此品牌功能相似，未確認前不重複計數。",
     "screenshots": [
       {
-        "file": "02-store.png",
+        "file": "02-store.webp",
         "caption": "Google Play 搜尋結果"
       },
       {
-        "file": "02-entry.png",
+        "file": "02-entry.webp",
         "caption": "工具首頁（未登入）"
       },
       {
-        "file": "02-conversion.png",
+        "file": "02-conversion.webp",
         "caption": "1 英吋換算結果"
       },
       {
-        "file": "02-briefing.png",
+        "file": "02-briefing.webp",
         "caption": "Crew PRO 頁面與互動示範入口"
       },
       {
-        "file": "02-demo.png",
+        "file": "02-demo.webp",
         "caption": "派工互動示範（畫面標示為範例資料）"
       },
       {
-        "file": "06-zhanshen-install-info.png",
+        "file": "06-zhanshen-install-info.webp",
         "caption": "重新擷取：Android App 資訊頁顯示「解除安裝」，App 已安裝",
-        "width": 1080,
-        "height": 900
+        "width": 720,
+        "height": 600
       }
     ],
     "sources": [
@@ -607,22 +607,22 @@
     "verification": "版本記錄提單機使用，但資料哪些在本機、哪些需雲端，應逐項核對。未見完整工程排程前置網路或公共工程表單承諾。",
     "screenshots": [
       {
-        "file": "03-search.png",
+        "file": "03-search.webp",
         "caption": "Google Play 搜尋結果"
       },
       {
-        "file": "03-entry.png",
+        "file": "03-entry.webp",
         "caption": "Google 帳號登入入口"
       },
       {
-        "file": "03-google-result.png",
+        "file": "03-google-result.webp",
         "caption": "Google 登入失敗，錯誤碼 10"
       },
       {
-        "file": "06-workcrew-installed.png",
+        "file": "06-workcrew-installed.webp",
         "caption": "重新擷取：Google Play 顯示「解除安裝／開啟」，App 已安裝",
-        "width": 1080,
-        "height": 1000
+        "width": 720,
+        "height": 667
       }
     ],
     "sources": [
@@ -654,18 +654,18 @@
     "verification": "ERP 名稱不等於已包含完整總帳、稅務或採購模組；每個 App 可操作的功能需分別核對。",
     "screenshots": [
       {
-        "file": "04-store.png",
+        "file": "04-store.webp",
         "caption": "Google Play 商店頁與官方宣傳畫面"
       },
       {
-        "file": "04-entry.png",
+        "file": "04-entry.webp",
         "caption": "登入與註冊入口；畫面註明登入後才能體驗 Demo"
       },
       {
-        "file": "06-ezid-installed.png",
+        "file": "06-ezid-installed.webp",
         "caption": "重新擷取：Google Play 顯示「解除安裝／更新」，App 已安裝",
-        "width": 1080,
-        "height": 1000
+        "width": 720,
+        "height": 667
       }
     ],
     "sources": [
@@ -1135,14 +1135,14 @@
     "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-07-30）。廠商資料描述抽成及薪酬計算。2026-12-05 模擬器安裝曾停在 Google Play 的 Pending 狀態；2026-12-08 重新確認已安裝，Google Play 顯示「開啟」。功能尚未實測，實際付款流程待查。",
     "screenshots": [
       {
-        "file": "05-newdate-store.png",
+        "file": "05-newdate-store.webp",
         "caption": "Google Play 商店頁；2026-12-05 安裝停在 Pending"
       },
       {
-        "file": "06-newdate-installed.png",
+        "file": "06-newdate-installed.webp",
         "caption": "重新擷取：Google Play 顯示「解除安裝／開啟」，目前已安裝",
-        "width": 1080,
-        "height": 1000
+        "width": 720,
+        "height": 667
       }
     ],
     "sources": [

@@ -107,9 +107,9 @@ def screenshot_gallery(product, prefix):
     figures = []
     for screenshot in screenshots:
         filename = screenshot["file"]
-        if not re.fullmatch(r"[a-z0-9-]+\.png", filename):
+        if not re.fullmatch(r"[a-z0-9-]+\.(png|webp)", filename):
             raise ValueError(f"Invalid screenshot filename: {filename}")
-        width, height = screenshot.get("width", 1080), screenshot.get("height", 2400)
+        width, height = screenshot.get("width", 720), screenshot.get("height", 1600)
         if not isinstance(width, int) or not isinstance(height, int) or width <= 0 or height <= 0:
             raise ValueError("Invalid screenshot dimensions")
         caption = e(screenshot["caption"])
@@ -218,10 +218,10 @@ class Handler(BaseHTTPRequestHandler):
             self.review()
         elif path.path == "/static/style.css":
             self.send((ROOT / "static/style.css").read_bytes(), mime="text/css; charset=utf-8")
-        elif match := re.fullmatch(r"/static/screenshots/([a-z0-9-]+\.png)", path.path):
+        elif match := re.fullmatch(r"/static/screenshots/([a-z0-9-]+\.(?:png|webp))", path.path):
             image = ROOT / "static" / "screenshots" / match[1]
             if image.is_file():
-                self.send(image.read_bytes(), mime="image/png")
+                self.send(image.read_bytes(), mime="image/webp" if image.suffix == ".webp" else "image/png")
             else:
                 self.error(404, "找不到這張截圖。")
         elif re.fullmatch(r"/tools/[a-z0-9-]+", path.path):
