@@ -2714,7 +2714,7 @@
       "複製全文。"
     ],
     "price": "待確認；公開貼文未提及價格，作者僅留言表示已開放。",
-    "verification": "2026-12-24 依作者 2026-12-22 Threads 原貼文、留言與介面截圖核實；公開搜尋未查得工具正式網址，同開發者 VINO TWU 產品站亦未見此工具連結，未實際操作。平台、取得方式、價格、資料儲存與開放範圍待確認。貼文附圖無公開直連，未能取得圖片存入本站，詳情頁暫無截圖。",
+    "verification": "2026-12-24 依作者 2026-12-22 Threads 原貼文、留言與介面截圖核實；公開搜尋未查得工具正式網址，同開發者 VINO TWU 產品站亦未見此工具連結，未實際操作。平台、取得方式、價格、資料儲存與開放範圍待確認。詳情頁截圖取自作者 Threads 原貼文附圖。",
     "sources": [
       [
         "Threads 作者原貼文",
@@ -2724,6 +2724,14 @@
         "同開發者 VINO TWU 產品站",
         "https://vino-twu-software.apt-root-9998.chatgpt.site/"
       ]
+    ],
+    "screenshots": [
+      {
+        "file": "vino-supervision-document.webp",
+        "caption": "工具介面截圖（來源：作者 Threads 原貼文附圖）",
+        "width": 640,
+        "height": 394
+      }
     ]
   },
   {
