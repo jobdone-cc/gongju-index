@@ -56,7 +56,17 @@ def banner(p, number, total, attrs):
     Keeps class="card" so catalog filtering/counting still includes it as
     the last item, but it is not inside a .cards grid, so it never shuffles.
     """
-    features = "".join(f"<li>{e(f)}</li>" for f in p["features"])
+    # Banner shows highlights only (Lee: 重點就好，不要太詳細);
+    # the full feature list stays on the detail page from seed.json.
+    highlights = [
+        "平面圖轉 3D：手機匯入平面圖，自動生成立體空間",
+        "工程浮水印相機：方位、水平、工程黑板一次到位",
+        "語音施工日誌：邊走邊講，自動整理成日誌",
+        "缺失追蹤複驗：建檔、派工、期限與複驗狀態",
+        "工班點工與合約請款：出工對帳、請款進度管理",
+        "35 項工程計算＋14 項離線工具：免登入、地下室也能用",
+    ]
+    features = "".join(f"<li>{e(f)}</li>" for f in highlights)
     return f"""<section class="card miao-banner" {attrs} aria-labelledby="miao-banner-title">
 <div class="miao-banner-head"><div>
 <p class="miao-banner-eyebrow">本站自家工具 · 編號 {number:03d}／{total} · {e(p['category'])} · {e(p['stage'])}</p>
@@ -71,11 +81,11 @@ def banner(p, number, total, attrs):
 </div></div>
 <img class="miao-banner-mascot" src="static/miao-avatar.webp" alt="微笑戴著安全帽的喵總工" width="420" height="420" loading="lazy" decoding="async">
 </div>
-<h3 class="miao-banner-features-title">全部功能（依官方網站 jobdoit.cc）</h3>
+<h3 class="miao-banner-features-title">重點功能</h3>
 <ul class="miao-banner-features">{features}</ul>
 <div class="miao-banner-request">
 <h3>歡迎大家提需求</h3>
-<p>你在工地遇到的問題、想要的功能，或使用喵總工的回饋，都歡迎告訴我們，我們會評估加入喵總工。也歡迎推薦或投稿其他工程工具，一起把這個目錄補齊。</p>
+<p>想要的功能、使用回饋，或推薦其他工程工具，都歡迎告訴我們。</p>
 <div class="miao-banner-request-actions">
 <a class="miao-banner-request-button" href="contribute.html?target={quote(p['id'])}">提出功能需求／使用回饋</a>
 <a class="miao-banner-store" href="contribute.html">推薦／投稿工程工具</a>

@@ -85,3 +85,18 @@ body{font-size:1rem}
 .miao-banner-request-button{padding:8px 14px;font-size:.92rem}
 @media(max-width:900px){.miao-banner-features{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.miao-banner{padding:16px}.miao-banner-mascot{width:88px}.miao-banner-features{grid-template-columns:1fr}.miao-banner-features li{font-size:.85rem}}
+/* Compact highlights banner (Lee: 重點就好, smaller) */
+.miao-banner{margin-top:24px;padding:18px 22px}
+.miao-banner h2{font-size:clamp(1.3rem,2.2vw,1.6rem)}
+.card.miao-banner p.miao-banner-slogan{font-size:1rem;margin-top:4px}
+.card.miao-banner p.miao-banner-summary{font-size:.9rem;margin-top:4px}
+.card.miao-banner p.miao-banner-meta{font-size:.83rem;margin-top:4px}
+.miao-banner-cta{margin-top:10px}
+.miao-banner-mascot{width:min(96px,20vw)}
+.miao-banner-features-title{margin:12px 0 6px;font-size:.98rem}
+.miao-banner-features li{padding:6px 10px;font-size:.85rem;line-height:1.4}
+.miao-banner-request{margin-top:12px;padding:10px 14px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}
+.miao-banner-request h3{font-size:1rem}
+.card.miao-banner .miao-banner-request p{margin:0;font-size:.88rem}
+.miao-banner-request-actions{margin:0 0 0 auto}
+@media(max-width:760px){.miao-banner{padding:14px}.miao-banner-mascot{width:72px}.miao-banner-request-actions{margin:6px 0 0;width:100%}}
