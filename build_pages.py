@@ -73,6 +73,13 @@ def banner(p, number, total, attrs):
 </div>
 <h3 class="miao-banner-features-title">全部功能（依官方網站 jobdoit.cc）</h3>
 <ul class="miao-banner-features">{features}</ul>
+<div class="miao-banner-request">
+<h3>歡迎大家提需求</h3>
+<p>你在工地遇到的問題、想要的功能，或使用喵總工的回饋，都歡迎告訴我們，我們會評估加入喵總工。也歡迎推薦或投稿其他工程工具，一起把這個目錄補齊。</p>
+<div class="miao-banner-request-actions">
+<a class="miao-banner-request-button" href="contribute.html?target={quote(p['id'])}">提出功能需求／使用回饋</a>
+<a class="miao-banner-store" href="contribute.html">推薦／投稿工程工具</a>
+</div></div>
 </section>"""
 
 
@@ -108,6 +115,7 @@ def home():
     return layout("探索台灣工程軟體", f"""
 <main><section class="hero"><div class="wrap"><div><h1>{hero_title()}</h1>
 <p>收齊台灣工程團隊與獨立開發者做的工具，從工地拍照、施工日誌到工程計算、法規速查。</p>
+<p class="hero-invite">歡迎大家提需求：想要的功能、使用回饋，或推薦／投稿工程工具，都可以<a href="contribute.html">到投稿表單留言</a>告訴我們。</p>
 <a class="button" href="#catalog">瀏覽工具</a></div>
 <aside class="hero-side" aria-label="分類數量"><small>工具分類</small>{sections}</aside></div></section>
 <div class="wrap content" id="catalog"><section class="panel filter" aria-label="搜尋與篩選">
@@ -164,7 +172,7 @@ def contribute():
     return layout("作者匿名留言", f"""
 <main class="wrap content narrow"><section class="panel">
 <h1>作者匿名留言</h1>
-<p id="submission-intro">分享產品特色、功能或使用情境。送出後由編輯審閱，無法再修改。</p>
+<p id="submission-intro">歡迎提出功能需求與使用回饋（例如對喵總工的建議），也歡迎推薦或投稿工程工具、分享產品特色與使用情境。送出後由編輯審閱，無法再修改。</p>
 <noscript><p class="notice">請開啟 JavaScript 以送出留言。</p></noscript>
 <form id="author-submission" data-endpoint="{e(SUBMISSION_ENDPOINT)}" aria-describedby="submission-intro" hidden>
 <label id="tool-choice" class="field"><span>工具</span><select name="target">
