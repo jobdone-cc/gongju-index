@@ -98,11 +98,12 @@ def home():
         f"<div><span>{e(c)}</span><strong>{sum(p['category'] == c for p in SEED):02d}</strong></div>"
         for c in ("工地影像", "施工日誌", "工程計算", "工程法規")
     )
-    ordered = ([p for p in SEED if not p.get("market") and not p.get("pin_last")]
-               + [p for p in SEED if p.get("market") and not p.get("pin_last")]
+    # All entries merge into one catalog (no 補充收錄 section, Lee 2026-12-23);
+    # only the pinned own product stays last as the banner.
+    ordered = ([p for p in SEED if not p.get("pin_last")]
                + [p for p in SEED if p.get("pin_last")])
     numbers = {p["id"]: i + 1 for i, p in enumerate(ordered)}
-    items, supplemental_items, pinned_items = [], [], []
+    items, pinned_items = [], []
     for p in SEED:
         description = " ".join([p["developer"], *p["features"]])
         attrs = " ".join(f'data-{k}="{e(v)}"' for k, v in {
@@ -112,14 +113,8 @@ def home():
             pinned_items.append(banner(p, numbers[p["id"]], len(SEED), attrs))
             continue
         item = card(p, numbers[p["id"]], len(SEED)).replace(f'href="/tools/{p["id"]}"', f'href="tools/{p["id"]}.html"')
-        group = supplemental_items if p.get("market") else items
-        group.append(item.replace('<a class="card"', f'<a class="card" {attrs}', 1))
+        items.append(item.replace('<a class="card"', f'<a class="card" {attrs}', 1))
 
-    supplemental = f"""
-<section id="supplemental" class="catalog-supplement" aria-labelledby="supplemental-title" data-catalog-group>
-<div class="list-header"><h2 id="supplemental-title">補充收錄</h2></div>
-<p class="muted">補齊已找到的工具。各卡片標示台灣公司、海外開發或台灣關聯待確認。</p>
-<div class="cards">{''.join(supplemental_items)}</div></section>""" if supplemental_items else ""
     pinned = f'<div data-catalog-group>{"".join(pinned_items)}</div>' if pinned_items else ""
 
     return layout("探索台灣工程軟體", f"""
@@ -137,7 +132,7 @@ def home():
 <div class="list-header"><h2>工程軟體目錄</h2><span class="muted" id="count" role="status">共 {len(SEED)} 項工具</span></div>
 <p class="muted">卡片每次開啟隨機排序，編號僅方便計數與查找，不代表排名、評分或推薦順序。</p>
 <p class="notice" id="empty" hidden>沒有符合的工具。<button class="button secondary" id="reset-filters">清除篩選</button></p>
-<div class="cards" data-catalog-group>{''.join(items)}</div>{supplemental}{pinned}</div></main>""",
+<div class="cards" data-catalog-group>{''.join(items)}</div>{pinned}</div></main>""",
         search=True, tag_manager=True,
         description=f"台灣工程軟體目錄，共收錄 {len(SEED)} 項工具，依公開來源查核整理功能、開發者、價格與來源連結。卡片隨機排序，編號不代表排名。",
         canonical=BASE,
