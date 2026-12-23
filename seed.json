@@ -2628,6 +2628,31 @@
     ]
   },
   {
+    "id": "kingforhunter-quick-daily-report",
+    "name": "快速日報程式（kingforhunter1228）",
+    "category": "施工日誌",
+    "stage": "社群線索",
+    "developer": "Threads @kingforhunter1228；個人程式，公司主體與所在地待確認",
+    "summary": "在 Mac 上以口語化內容自動完成施工日報，可同時產出私人建案與工務局兩種格式，並登記物料管制表。",
+    "description": "依作者 2026-12-01 Threads 貼文，作者使用一段時間後接入 LLM AI，減少回報出工後另外寫日報的時間；可在 Mac 使用，支援 Gemini API、LM Studio、Ollama、oMLX。作者指出多數公司日報格式為 Excel，程式可適用任何私人建案日報格式，並同時產出私人建案與工務局格式兩份日報（新北市要求提送工務局格式），同時完成物料管制表登記。貼文附影片，畫面有「思築之道」字樣，其與程式的關係待確認。",
+    "features": [
+      "口語化內容自動完成施工日報。",
+      "支援 Gemini API、LM Studio、Ollama、oMLX 等 LLM 來源。",
+      "適用私人建案日報格式（多數公司日報格式為 Excel）。",
+      "同時產出私人建案與工務局格式兩份日報。",
+      "同時完成物料管制表登記。",
+      "可在 Mac 使用。"
+    ],
+    "price": "待確認；公開貼文未提及價格或公開下載方式。",
+    "verification": "2026-12-23 僅依作者 2026-12-01 Threads 貼文核實；貼文內無外部下載或官網連結，未查得 App 商店頁，未實際安裝操作。開放範圍、匯出檔案格式細節、資料儲存方式與開發者所在地待確認。作者自述接入 LLM AI 協助產出日報，未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。",
+    "sources": [
+      [
+        "Threads 作者貼文",
+        "https://www.threads.com/@kingforhunter1228/post/DgY8QjljQkF"
+      ]
+    ]
+  },
+  {
     "id": "miao-construction",
     "name": "喵總工 - 工程相機・施工日誌與監工",
     "category": "施工日誌",
