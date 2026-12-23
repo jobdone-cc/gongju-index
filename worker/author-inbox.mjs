@@ -62,6 +62,23 @@ async function confirmHuman(token, secret) {
     && result.action === "author_submission";
 }
 
+async function authorized(request, secret) {
+  if (!secret) return false;
+  const header = request.headers.get("Authorization") ?? "";
+  const token = header.startsWith("Bearer ") ? header.slice("Bearer ".length) : "";
+  if (!token) return false;
+  const encoder = new TextEncoder();
+  const [given, expected] = await Promise.all([
+    crypto.subtle.digest("SHA-256", encoder.encode(token)),
+    crypto.subtle.digest("SHA-256", encoder.encode(secret)),
+  ]);
+  const a = new Uint8Array(given);
+  const b = new Uint8Array(expected);
+  let difference = 0;
+  for (let index = 0; index < a.length; index++) difference |= a[index] ^ b[index];
+  return difference === 0;
+}
+
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin");
@@ -70,7 +87,38 @@ export default {
     if (origin === allowedOrigin) headers["Access-Control-Allow-Origin"] = allowedOrigin;
     const reply = (value, status = 200) => Response.json(value, { status, headers });
 
-    const path = new URL(request.url).pathname;
+    const requestUrl = new URL(request.url);
+    const path = requestUrl.pathname;
+    if (request.method === "GET" && path === "/submissions") {
+      if (!env.ADMIN_TOKEN) return reply({ error: "服務未設定。" }, 503);
+      if (!await authorized(request, env.ADMIN_TOKEN)) {
+        return reply({ error: "未授權。" }, 401);
+      }
+      const status = requestUrl.searchParams.get("status") ?? "pending";
+      if (!["pending", "published", "rejected"].includes(status)) {
+        return reply({ error: "狀態參數有誤。" }, 400);
+      }
+      const requested = Number.parseInt(requestUrl.searchParams.get("limit") ?? "50", 10);
+      const limit = Number.isFinite(requested) ? Math.min(50, Math.max(1, requested)) : 50;
+      const { results } = await env.DB.prepare(
+        "SELECT id, tool_id, product_name, message, source_url, status, record_kind, received_at FROM author_submissions WHERE status = ? ORDER BY received_at ASC, id ASC LIMIT ?"
+      ).bind(status, limit).all();
+      const images = new Map(results.map((row) => [row.id, []]));
+      if (results.length) {
+        const placeholders = results.map(() => "?").join(", ");
+        const { results: pictures } = await env.DB.prepare(
+          `SELECT submission_id, token, preview_url FROM author_submission_images WHERE submission_id IN (${placeholders}) ORDER BY submission_id, token`
+        ).bind(...results.map((row) => row.id)).all();
+        for (const picture of pictures) {
+          images.get(picture.submission_id)?.push(
+            picture.preview_url || workerOrigin + "/attachment/" + picture.token
+          );
+        }
+      }
+      return reply({
+        submissions: results.map((row) => ({ ...row, images: images.get(row.id) ?? [] })),
+      });
+    }
     if (request.method === "GET" && path === "/submission-count") {
       const hour = 3600000;
       const end = new Date(Math.floor(Date.now() / hour) * hour);
