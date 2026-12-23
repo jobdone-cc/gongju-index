@@ -103,3 +103,24 @@ body{font-size:1rem}
 /* Mascot must stay a perfect circle, never stretched by the grid */
 .miao-banner-mascot{width:96px;height:96px;aspect-ratio:1/1;object-fit:cover;border-radius:50%;flex:0 0 auto;flex-shrink:0;align-self:center;justify-self:end}
 @media(max-width:760px){.miao-banner-mascot{width:72px;height:72px;justify-self:start}}
+/* Golden orb circling the CTA button (Lee: 光球像金探子一樣環繞，強化點擊) */
+.miao-banner-button{position:relative;overflow:visible;animation:miao-cta-glow 2.4s ease-in-out infinite}
+.miao-banner-button::before,.miao-banner-button::after{content:"";position:absolute;left:0;top:0;border-radius:50%;pointer-events:none;z-index:2;transform:translate(-50%,-50%)}
+.miao-banner-button::before{width:15px;height:15px;background:radial-gradient(circle at 35% 32%,#fffbe6 0,#ffe066 38%,#f5b301 72%,#c47f02 100%);box-shadow:0 0 10px 3px rgba(250,204,21,.95),0 0 22px 8px rgba(250,204,21,.45),-11px 0 7px -2px rgba(255,224,102,.75),11px 0 7px -2px rgba(255,224,102,.75);animation:miao-orb-orbit 3.6s linear infinite}
+.miao-banner-button::after{width:8px;height:8px;background:radial-gradient(circle at 40% 35%,#fff7d6,#facc15 70%,rgba(245,179,1,0));box-shadow:0 0 10px 4px rgba(250,204,21,.55);opacity:.75;animation:miao-orb-orbit 3.6s linear -0.16s infinite}
+@keyframes miao-orb-orbit{
+0%{left:0;top:0}
+10%{left:24%;top:-7px}
+21%{left:50%;top:1px}
+32%{left:76%;top:-7px}
+43%{left:100%;top:0}
+50%{left:calc(100% + 6px);top:50%}
+57%{left:100%;top:100%}
+68%{left:76%;top:calc(100% + 7px)}
+79%{left:50%;top:calc(100% - 1px)}
+90%{left:24%;top:calc(100% + 7px)}
+97%{left:0;top:100%}
+100%{left:-6px;top:50%}
+}
+@keyframes miao-cta-glow{0%,100%{box-shadow:0 0 0 0 rgba(250,204,21,.0),0 2px 10px rgba(0,0,0,.25)}50%{box-shadow:0 0 18px 3px rgba(250,204,21,.55),0 2px 10px rgba(0,0,0,.25)}}
+@media(prefers-reduced-motion:reduce){.miao-banner-button,.miao-banner-button::before,.miao-banner-button::after{animation:none}.miao-banner-button::before{left:100%;top:0}.miao-banner-button::after{display:none}}
