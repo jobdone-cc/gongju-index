@@ -50,6 +50,32 @@ def layout(title, content, prefix="", search=False, tag_manager=False,
 </body></html>"""
 
 
+def banner(p, number, total, attrs):
+    """Full-width bottom banner for the pinned own product (喵總工).
+
+    Keeps class="card" so catalog filtering/counting still includes it as
+    the last item, but it is not inside a .cards grid, so it never shuffles.
+    """
+    features = "".join(f"<li>{e(f)}</li>" for f in p["features"])
+    return f"""<section class="card miao-banner" {attrs} aria-labelledby="miao-banner-title">
+<div class="miao-banner-head"><div>
+<p class="miao-banner-eyebrow">本站自家工具 · 編號 {number:03d}／{total} · {e(p['category'])} · {e(p['stage'])}</p>
+<h2 id="miao-banner-title">{e(p['name'])}</h2>
+<p class="miao-banner-slogan">動口不動手，一支手機搞定全場。</p>
+<p class="miao-banner-summary">{e(p['summary'])}</p>
+<p class="miao-banner-meta">{e(p['developer'])}｜費用：{e(p.get('price', ''))}</p>
+<div class="miao-banner-cta">
+<a class="miao-banner-button" href="{e(p['card_url'])}" rel="noopener noreferrer">前往喵總工官方網站 jobdoit.cc</a>
+<a class="miao-banner-store" href="https://apps.apple.com/tw/app/id6806988183" rel="noopener noreferrer">App Store 免費下載</a>
+<a class="miao-banner-store" href="https://play.google.com/store/apps/details?id=com.pyramius.jobdoing" rel="noopener noreferrer">Google Play 免費下載</a>
+</div></div>
+<img class="miao-banner-mascot" src="https://jobdoit.cc/images/miao-avatar.jpg" alt="微笑戴著安全帽的喵總工" loading="lazy">
+</div>
+<h3 class="miao-banner-features-title">全部功能（依官方網站 jobdoit.cc）</h3>
+<ul class="miao-banner-features">{features}</ul>
+</section>"""
+
+
 def home():
     sections = "".join(
         f"<div><span>{e(c)}</span><strong>{sum(p['category'] == c for p in SEED):02d}</strong></div>"
@@ -61,12 +87,15 @@ def home():
     numbers = {p["id"]: i + 1 for i, p in enumerate(ordered)}
     items, supplemental_items, pinned_items = [], [], []
     for p in SEED:
-        item = card(p, numbers[p["id"]], len(SEED)).replace(f'href="/tools/{p["id"]}"', f'href="tools/{p["id"]}.html"')
         description = " ".join([p["developer"], *p["features"]])
         attrs = " ".join(f'data-{k}="{e(v)}"' for k, v in {
             "category": p["category"], "stage": p["stage"], "keywords": description,
         }.items())
-        group = pinned_items if p.get("pin_last") else supplemental_items if p.get("market") else items
+        if p.get("pin_last"):
+            pinned_items.append(banner(p, numbers[p["id"]], len(SEED), attrs))
+            continue
+        item = card(p, numbers[p["id"]], len(SEED)).replace(f'href="/tools/{p["id"]}"', f'href="tools/{p["id"]}.html"')
+        group = supplemental_items if p.get("market") else items
         group.append(item.replace('<a class="card"', f'<a class="card" {attrs}', 1))
 
     supplemental = f"""
@@ -74,7 +103,7 @@ def home():
 <div class="list-header"><h2 id="supplemental-title">補充收錄</h2></div>
 <p class="muted">補齊已找到的工具。各卡片標示台灣公司、海外開發或台灣關聯待確認。</p>
 <div class="cards">{''.join(supplemental_items)}</div></section>""" if supplemental_items else ""
-    pinned = f'<div class="cards" data-catalog-group>{"".join(pinned_items)}</div>' if pinned_items else ""
+    pinned = f'<div data-catalog-group>{"".join(pinned_items)}</div>' if pinned_items else ""
 
     return layout("探索台灣工程軟體", f"""
 <main><section class="hero"><div class="wrap"><div><h1>{hero_title()}</h1>

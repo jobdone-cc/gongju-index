@@ -16,3 +16,23 @@
 .screenshot-gallery h2{margin-bottom:16px}.screenshot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}.screenshot-grid figure{margin:0;min-width:0}.screenshot-grid img{display:block;width:100%;max-height:420px;object-fit:contain;object-position:top;background:var(--bg);border:1px solid var(--line);border-radius:9px}.screenshot-grid figcaption{margin-top:6px;color:var(--muted);font-size:.9rem;line-height:1.4}
 
 .serial{font-variant-numeric:tabular-nums;font-weight:700;color:var(--blue)}
+
+/* 喵總工 bottom banner: brand colours from jobdoit.cc (#4f60f7 / #11c6f5 / #facc15) */
+.miao-banner{margin-top:36px;padding:clamp(22px,4vw,40px);border:0;border-radius:18px;color:#fff;background:linear-gradient(120deg,#14161d 0%,#3a4be6 38%,#4f60f7 62%,#11c6f5 100%);box-shadow:0 18px 44px #3a4be655;min-height:0}
+.miao-banner:hover{border-color:transparent;box-shadow:0 18px 44px #3a4be655}
+.miao-banner-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center}
+.miao-banner-eyebrow{margin:0 0 8px;color:#facc15;font-weight:800;letter-spacing:.04em}
+.miao-banner h2{margin:0;font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.2}
+.miao-banner-slogan{margin:10px 0 0;font-size:clamp(1.15rem,2.6vw,1.6rem);font-weight:850;color:#fef9c3}
+.miao-banner-summary{margin:10px 0 0;color:#eef2ff;max-width:760px}
+.miao-banner-meta{margin:12px 0 0;color:#dce9ff;font-size:.95rem}
+.miao-banner-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.miao-banner-button{display:inline-flex;align-items:center;background:#facc15;color:#14161d;font-weight:900;text-decoration:none;border-radius:10px;padding:13px 20px;font-size:1.05rem}
+.miao-banner-button:hover{background:#fcbb00}
+.miao-banner-store{display:inline-flex;align-items:center;background:#ffffff22;color:#fff;font-weight:750;text-decoration:none;border:1px solid #ffffff88;border-radius:10px;padding:12px 16px}
+.miao-banner-store:hover{background:#ffffff3d}
+.miao-banner-mascot{width:min(210px,32vw);aspect-ratio:1;object-fit:cover;border-radius:50%;border:5px solid #facc15;background:#fff}
+.miao-banner-features-title{margin:30px 0 12px;color:#facc15;font-size:1.25rem}
+.miao-banner-features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 26px;margin:0;padding:0;list-style:none}
+.miao-banner-features li{background:#ffffff1c;border:1px solid #ffffff38;border-radius:10px;padding:12px 14px;color:#f4f8ff;line-height:1.6;overflow-wrap:anywhere}
+@media(max-width:760px){.miao-banner-head{grid-template-columns:1fr}.miao-banner-mascot{width:132px;order:-1}.miao-banner-features{grid-template-columns:1fr}.miao-banner-cta a{flex:1 1 100%;justify-content:center;text-align:center}}
