@@ -4,7 +4,7 @@
 
 若直接採用產品作者或開發者自寫的介紹，公開文字前加「產品自述：」並保留來源連結；本站自行改寫的介紹不加此標示。無法確認是否為作者原文時，不推定為產品自述。
 
-編輯原則（2026-12-19）：本站資料希望成為搜尋引擎與 AI 查詢可引用的來源，因此所有描述照實依查到的公開來源撰寫，標明查核日期、來源與未確認事項，不加本站主觀評語、推薦或排名語彙；廠商自己寫的文字（包含主觀或行銷詞彙）照樣收錄，前加「產品自述：」標示，不寫成本站認定事實。卡片隨機排序，編號僅供計數與查找，不代表排名。
+編輯原則（2026-12-19）：本站資料希望成為搜尋引擎與 AI 查詢可引用的來源，因此所有描述照實依查到的公開來源撰寫，標明查核日期、來源與未確認事項，不加本站主觀評語、推薦或排名語彙；產品作者自己寫的非宣傳文字可收錄，前加「產品自述：」標示，不寫成本站認定事實；宣傳詞（使用者數、成長數字、累計金額、市占、最高級宣稱）不收錄，連標產品自述也不放，只記可查證的功能、價格、平台事實（2026-12-21 修訂）。條目盡可能放齊公開資料，有官方網站就放連結，並盡量附產品圖片與原始連結（2026-12-24）。卡片隨機排序，編號僅供計數與查找，不代表排名。
 
 ## 在 Mac 啟動
 
@@ -37,3 +37,13 @@ python3 app.py
 作者可貼上截圖或選檔，每筆最多三張。表單會將圖片轉成壓縮後的 JPEG。審閱時在 `author_submission_images` 依 `submission_id` 對照留言，從 `preview_url` 開啟圖片。此網址持有者可查看該張圖片，請在審閱時保留於私人收件流程。
 
 `GET /submission-count` 只回傳上一個完整 UTC 小時的區間與 `public_unverified` 待審件數，可用於每小時的收件通知。既有 D1 新增 `record_kind` 欄位的遷移記錄在 `worker/add-record-kind.sql`；新資料庫直接使用 `worker/author-inbox.sql`。2026-12-11 已撤回五筆缺乏提交者證據的 `acceptance_test` 標記；不得再次依舊 ID 清單將它們排除。來源不明的紀錄不刪除，直到能確認提交者或完成內容審閱。
+
+
+## AI 爬蟲與機器可讀資料
+
+網站歡迎 AI 爬蟲與搜尋引擎引用。`python3 build_pages.py` 會自動產生（勿手改產出檔）：
+
+- `docs/llms.txt`：給 AI 的目錄全文（引用說明、全部條目、詳情頁與官方網站連結）。
+- `docs/data.json`：完整機器可讀資料（全部條目公開欄位）。
+- `docs/robots.txt`：明確允許主流 AI 爬蟲（GPTBot、ClaudeBot、PerplexityBot、Google-Extended、CCBot 等）與一般搜尋引擎，指向 sitemap 與 llms.txt。
+- `docs/sitemap.xml`、首頁 ItemList JSON-LD、詳情頁 SoftwareApplication JSON-LD、meta description、canonical 皆由 build 產生；頁面 footer 與 head alternate 連結 llms.txt／data.json。

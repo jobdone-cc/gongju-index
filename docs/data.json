@@ -1,0 +1,3381 @@
+{
+  "site": "土木建築工程工具大全",
+  "description": "台灣工程軟體目錄，依公開來源查核整理。編號不代表排名、評分或推薦順序；標「產品自述：」為作者說法，非本站認定事實。",
+  "base_url": "https://jobdone-cc.github.io/gongju-index/",
+  "llms_txt": "https://jobdone-cc.github.io/gongju-index/llms.txt",
+  "sitemap": "https://jobdone-cc.github.io/gongju-index/sitemap.xml",
+  "count": 109,
+  "tools": [
+    {
+      "number": 1,
+      "id": "pocket-osh-law",
+      "name": "口袋職安｜重點由我",
+      "category": "工程法規",
+      "stage": "正式產品",
+      "developer": "CHUN-YEN TSENG；台灣 App Store 上架，開發者所在地待確認",
+      "summary": "離線查閱職業安全衛生法規與勞動部指引，整理個人重點。",
+      "description": "iPhone、iPad App；適合現場查詢職安條文與附件，也提供背誦複習。",
+      "features": [
+        "離線閱讀法規、指引及附件，依目錄或關鍵字查詢。",
+        "標記條文重點，建立個人背誦內容並備份資料。",
+        "條文朗讀與上次閱讀位置記錄。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/pocket-osh-law.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "台灣 App Store（功能、版本與下載狀態）",
+          "url": "https://apps.apple.com/tw/app/id6808437108"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-20 查核台灣 App Store 版本 1.1.1。功能依開發者商店說明，尚未實測；商店標示免費下載，未確認整套服務是否免費，因此不列費用。此為獨立開發工具，並非政府官方 App；法規現況應以主管機關公告為準。"
+    },
+    {
+      "number": 2,
+      "id": "site-project-ledger",
+      "name": "工地專案記帳本－裝修記工丈量",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "Chen Shihhsin；台灣 App Store 提供繁體中文與新台幣方案，開發者所在地待確認",
+      "summary": "記錄工地收支、工人出勤與丈量資料，整理案場帳務。",
+      "description": "iPhone、iPad App；免費版可管理 1 個工地，丈量可試量 1 間。",
+      "features": [
+        "記錄工地收支、預算、工人上工及廠商報價。",
+        "標註工地照片尺寸，記錄丈量並匯出 DXF 平面圖。",
+        "製作追加減簽名單及完工結案報表。"
+      ],
+      "price": "免費版可管理 1 個工地；記帳 NT$150／月或 NT$1,490／年；記帳＋拍照 NT$180／月或 NT$1,990／年；完整版 NT$290／月或 NT$2,990／年",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/site-project-ledger.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "台灣 App Store（功能、版本與費用）",
+          "url": "https://apps.apple.com/tw/app/id6845900223"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 查核台灣 App Store 版本 1.4。功能依開發者商店說明，尚未實測。商店內購清單的年費與介紹文字不同，此處採內購清單金額；首次訂閱的 7 天免費試用限符合資格者。"
+    },
+    {
+      "number": 3,
+      "id": "time-gps-camera",
+      "name": "時間GPS相機：精準定位與雲端歸檔",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "ming tung chen；台灣 App Store 上架，開發者所在地待確認",
+      "summary": "拍攝帶有時間、位置與案場資訊的工程照片，整理巡檢紀錄。",
+      "description": "iPhone、iPad App；工程照片可加入工地白板浮水印，開發者另提供 Google Drive 案場歸檔。",
+      "features": [
+        "照片浮水印可顯示時間、GPS 座標、地址、案場與工項備註。",
+        "工地白板模式可記錄設備、拍攝人員及現場狀態。",
+        "版本記錄列出依案場與施工階段分類上傳至個人 Google Drive。"
+      ],
+      "price": "App 免費下載；App 內購買：月訂閱 NT$150、年訂閱 NT$590、終身版 NT$590、5 機包 NT$1,990",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/time-gps-camera.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "台灣 App Store（功能、版本與費用）",
+          "url": "https://apps.apple.com/tw/app/id6836617853"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-18 查核台灣 App Store 版本 1.1.0。功能依開發者商店說明，尚未實測。商店敘述的年費與 App 內購買清單金額不同，此處採清單所列 NT$590；實際結帳金額以商店為準。免費下載不代表所有功能免費。"
+    },
+    {
+      "number": 4,
+      "id": "p12",
+      "name": "Gonday 工地管理與施工日報",
+      "category": "施工日誌",
+      "stage": "正式產品",
+      "developer": "HUAN-PO WANG；法人所在地待確認",
+      "summary": "用同一個工地把進度、事項、廠商回報與每日施工紀錄連起來。",
+      "description": "差異在回報與採納的分工，以及共享事項和私人提醒分離。下包不用安裝 App，直接降低協作導入門檻。",
+      "features": [
+        "日報記出工、天氣、工作與照片，可沿用最近日報明細，輸出正式 PDF。",
+        "大項與細項時間軸呈現原訂和目前計畫，追蹤順延天數。",
+        "安全、品質、進度、業主指示、送審、請款、圖面澄清可建立事項，記下等待對象與追蹤日期。",
+        "工地成員共同填日報與事項；個人提醒與共用追蹤日期分開；業主可用唯讀連結。",
+        "下包透過 QR 或連結免帳號回報，先進待採納區，由工地人員核對後寫入日報。",
+        "甘特圖可匯出 PDF；快記可設定指定日期提醒。"
+      ],
+      "price": "App 免費下載；Plus NT$150／月、Team NT$399／月；商店版本記錄標示 Plus 與 Team 可試用 2 週",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p12.html",
+      "official_url": "https://gonday.app/",
+      "sources": [
+        {
+          "label": "官網",
+          "url": "https://gonday.app/"
+        },
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/gonday-%E5%B7%A5%E5%9C%B0%E7%AE%A1%E7%90%86-%E6%96%BD%E5%B7%A5%E6%97%A5%E5%A0%B1/id6800538755"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-21 查核台灣 App Store 版本 1.7.7。功能與費用依商店頁，未實測；App 免費下載及方案試用不代表完整服務免費。商店另列 Plus NT$1,500、Team NT$3,990，但未明示計費週期，故不列入費用。官網明列正式 PDF 需網路；照片與備份責任範圍仍需依官方說明確認。"
+    },
+    {
+      "number": 5,
+      "id": "p03",
+      "name": "SiteShot 工地管理相簿",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "Threads 帳號 siteshot.app；法人所在地待進一步確認",
+      "summary": "以室內設計、統包、監工和裝修團隊為對象，把照片整理成帶有工作脈絡的相簿。",
+      "description": "差異在照片與問題狀態的關聯。它讓同一個缺失的發現與修復能成對回看，比只有資料夾分類更接近現場問題管理。",
+      "features": [
+        "照片分類：拍攝後設定空間、工項與備註，例如客廳、木作或水電；可依分類快速篩選。",
+        "問題追蹤：將問題照片標為待處理，修復後補照片並直接關聯原問題。",
+        "交付與溝通：產出工程紀錄與修復報告，分享照片並保留溝通紀錄。",
+        "團隊功能：版本記錄列出邀請團隊成員共同管理照片與紀錄。",
+        "營運更新：商店列月繳、年繳 Pro 與符合資格者試用；近期版本記錄提到搬遷至 Google Cloud。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p03.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/siteshot-%E5%B7%A5%E5%9C%B0%E7%AE%A1%E7%90%86%E7%9B%B8%E7%B0%BF/id6784973960"
+        },
+        {
+          "label": "開發者貼文",
+          "url": "https://www.threads.com/@siteshot.app/post/DYzDP0mGr-Z"
+        }
+      ],
+      "screenshots": [],
+      "verification": "報告格式、離線範圍、權限細度及免費容量仍需實際確認。名稱相近的 Site Shot／Project Site Photos 是不同 App，不能合併。"
+    },
+    {
+      "number": 6,
+      "id": "p16",
+      "name": "工多多 MyJob",
+      "category": "工班派工",
+      "stage": "正式產品",
+      "developer": "MYJOB CO., LTD.",
+      "summary": "面向小型裝修與專業工班，串接老闆、客戶、師傅三種角色。",
+      "description": "三方共用同一個案子是主要差異：客戶不是只收報告，師傅也有回報入口。聊天、考勤與案別帳務同時存在，範圍比照片工具大。",
+      "features": [
+        "專案設定工項與時程，師傅接派工，回報進度與施工照片；客戶查看工作日誌。",
+        "每案獨立聊天室，圖片、文件與推播集中在專案。",
+        "GPS 與 QR 打卡，記到離場、彙整出勤與異常通知。",
+        "工程帳本分收款、付款，管理預付款和沖銷，提供財務報表。",
+        "合約、設計圖和估價單集中存放；工程行事曆、節點提醒、QR 進專案及 LINE 登入。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p16.html",
+      "official_url": "https://myjob.tw/",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/%E5%B7%A5%E5%A4%9A%E5%A4%9A-myjob/id6759590478"
+        },
+        {
+          "label": "官網",
+          "url": "https://myjob.tw/"
+        }
+      ],
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/01-store.webp",
+          "caption": "Google Play 商店頁"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/01-entry.webp",
+          "caption": "登入入口"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/01-home.webp",
+          "caption": "建立測試工程行後的案件首頁"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/01-create.webp",
+          "caption": "新增案件表單"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/01-case.webp",
+          "caption": "測試案件總覽"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/01-progress.webp",
+          "caption": "案件進度頁"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/01-progress-result.webp",
+          "caption": "送出進度時要求選擇負責員工"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/01-employee-list.webp",
+          "caption": "負責員工選單目前沒有可指派員工"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/01-employee-management.webp",
+          "caption": "員工管理頁顯示尚未新增師傅"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/06-myjob-installed.webp",
+          "caption": "重新擷取：Google Play 顯示「解除安裝／開啟」，App 已安裝"
+        }
+      ],
+      "verification": "GPS／QR 是出勤紀錄方法，不自動構成無法造假的證明；薪資、會計與權限的實際深度仍需驗證。"
+    },
+    {
+      "number": 7,
+      "id": "jiang-suan",
+      "name": "匠算",
+      "category": "估價算料",
+      "stage": "正式產品",
+      "developer": "CHIA LIN WU",
+      "summary": "現場量坡度，以坪和台尺算料，再把材料用量帶入 PDF 報價單。",
+      "description": "",
+      "features": [
+        "手機水平儀",
+        "台灣單位算料",
+        "PDF 報價單"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/jiang-suan.html",
+      "official_url": "https://duocalc.urpig.com/",
+      "sources": [
+        {
+          "label": "官方支援",
+          "url": "https://duocalc.urpig.com/"
+        }
+      ],
+      "screenshots": [],
+      "verification": ""
+    },
+    {
+      "number": 8,
+      "id": "p06",
+      "name": "造冊相機 驗收照片與報告",
+      "category": "巡檢驗收",
+      "stage": "正式產品",
+      "developer": "HO-CHIEN SHEN；台灣法人所在地待確認",
+      "summary": "以同一位置的施工前後或前中後照片配對為中心，輸出可編輯驗收文件。",
+      "description": "核心差異是照片配對與後勤 Word 交付，不是以每日時間軸為主。施工、清潔、修繕與改善追蹤可共用同一套欄位流程。",
+      "features": [
+        "案件命名可組合業主、承攬商、地點、樓層或區域；二欄與三欄範本可自訂欄名和編號。",
+        "同一位置可留多張候選，指定正式採用照片；可現拍或匯入相簿照片。",
+        "非破壞性裁切、旋轉、縮放和平移，不直接覆寫 Apple Photos 原圖。",
+        "可選資訊浮水印與單位標誌；按案件批次分享正式照片、候選照片或 Word 報告。",
+        "帳務到期後既有案仍可查看、輸出與刪除；新增案件等操作需要有效授權。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p06.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/%E9%80%A0%E5%86%8A%E7%9B%B8%E6%A9%9F-%E9%A9%97%E6%94%B6%E7%85%A7%E7%89%87%E8%88%87%E5%A0%B1%E5%91%8A/id6810496612"
+        }
+      ],
+      "screenshots": [],
+      "verification": "商店明列沒有開發者雲端同步或多人共編；原圖依賴 Apple Photos，需安排備份。浮水印與定位不代表防偽認證。"
+    },
+    {
+      "number": 9,
+      "id": "p15",
+      "name": "Everywhere Design 工程管理",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "Everywhere-Design LTD.；法人註冊地待確認",
+      "summary": "把班表、出勤、施工照片、品管、文件和工程記帳整合，強調手機、網頁與手錶的日常使用。",
+      "description": "差異是把多個頻繁動作放到手錶、鎖屏和桌面，並以排班和出勤連到現場工作。對比以文件為中心的 ERP，更著重每天打開的入口。",
+      "features": [
+        "甘特圖依工種排班，工期延後可整段移動；整合待辦與 Google 行事曆。",
+        "GPS 打卡、補登、請假和加班，匯出出勤月報與薪資結算資料。",
+        "施工照片按月份與工種整理；品管照片可畫線、圈選和箭頭，保留原圖。",
+        "材料確認留下人員與日期；施工規範可跨案複製；雜支可記收支並附收據。",
+        "文件多頁掃描、旋轉排序、逐頁簽名；Apple Watch、桌面小工具、控制中心快捷與即時動態降低操作次數。"
+      ],
+      "price": "Solo US$10／月起；30 天免費試用",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p15.html",
+      "official_url": "https://everywhere-design.com/",
+      "sources": [
+        {
+          "label": "官網",
+          "url": "https://everywhere-design.com/"
+        },
+        {
+          "label": "官方方案與費用",
+          "url": "https://everywhere-design.com/pricing"
+        },
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/everywhere-design-%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86/id6769671189"
+        }
+      ],
+      "screenshots": [],
+      "verification": "官網美元方案和台灣商店內購金額不是同一計費頁，不能直接當同期間報價比較；完整離線能力與薪資計算邊界需另確認。"
+    },
+    {
+      "number": 10,
+      "id": "p01",
+      "name": "工程萬用相機",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "智服能股份有限公司",
+      "summary": "以工程照片資訊標示、批次整理和現場交付為入口，讓照片離開 App 後仍能看出案場與工作內容。",
+      "description": "相較只加日期的相機，這款工具把公司、案場、工項與報告串起來。Word 可接續後勤編修，也是與只提供 PDF 的產品不同之處。",
+      "features": [
+        "資訊浮水印：時間、地點、天氣、工作區域、工作內容、拍攝人、備註與公司 Logo；可保存多組公司資料。",
+        "現場拍攝：同一地點連續拍攝，記住拍攝比例；常用案場、棟別與工項可快速帶入。",
+        "既有照片處理：從相簿多選照片，批次補入工程資料、選擇歸屬工程並輸出至工程相簿。",
+        "整理與交付：商店版本記錄列出 Word 與 XLSX 匯出；Threads 開發者另介紹工程照片報告及缺失改善紀錄。",
+        "可靠性細節：儲存空間預檢、同名工程相簿提醒，以及工程名稱與地址修改後同步更新照片資料。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p01.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/%E5%B7%A5%E7%A8%8B%E8%90%AC%E7%94%A8%E7%9B%B8%E6%A9%9F/id6803324381"
+        },
+        {
+          "label": "開發者更新",
+          "url": "https://www.threads.com/@jiukonger/post/DgHdPevT9--"
+        }
+      ],
+      "screenshots": [],
+      "verification": "Threads 最新貼文提及鏡頭切換、重複照片偵測與相簿修復，但商店較早回覆仍稱超廣角待加入；這些能力應按安裝版本確認。欄位可編輯，不能直接當成防偽認證。"
+    },
+    {
+      "number": 11,
+      "id": "p02",
+      "name": "工程相機 CPMS",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "TAIWAN SHENG HUO PIN ZHI DEVELOPMENT CO., LTD.；官網說明由傑凱工程團隊設計",
+      "summary": "從防水抓漏實務出發，以案件、工序和檢測時間組織影像。",
+      "description": "照片記錄檢測程序與經過時間，包含試水計時分鐘數；適用情境為防水試驗與抓漏交付紀錄。",
+      "features": [
+        "照片與錄影可帶公司、案號、工序、地點、GPS、地址和時間；依案件、工序與地點歸檔。",
+        "前後對照：可把施工前後照片組成對比圖；重要照片可加星標記，供報告選用。",
+        "試水計時：牆面、地面與馬桶可各自計時，照片附上試水經過分鐘數；Apple Watch 也可啟動計時。",
+        "報告：PDF 含公司抬頭、分組照片、結論與現場簽名；版本記錄另列可內嵌影片的 HTML 電子報告。",
+        "現場支援：離線拍攝後同步、照片另存手機相簿、手稿或平面圖放進報告、手錶會勘錄音歸案。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p02.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/%E5%B7%A5%E7%A8%8B%E7%9B%B8%E6%A9%9F-cpms-%E5%B7%A5%E7%A8%8B%E7%B4%80%E9%8C%84/id6790534643"
+        },
+        {
+          "label": "功能與版本邊界",
+          "url": "https://beyond.tqldc.com.tw/cpms/"
+        }
+      ],
+      "screenshots": [],
+      "verification": "官網將公開版與團隊內部版分開。AI 草稿、進階正式檢測紀錄等內部功能不能全部算進對外 App；廠商所稱證據力仍需保留原圖與完整紀錄支撐。"
+    },
+    {
+      "number": 12,
+      "id": "p04",
+      "name": "Zotolu 做頭路",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "做頭路有限公司",
+      "summary": "把案場照片、任務、協作與照片報表集中管理，面向多案場工程團隊。",
+      "description": "相較個人離線相機，核心在多人協作的照片歸屬與權限。角色與專案層次比單純分享整本相簿更細。",
+      "features": [
+        "照片依專案與任務歸屬，搭配日期、人員及備註，減少照片混在私人相簿與 LINE。",
+        "公司層級負責資料、邀請、審核與專案建立；專案層級負責照片、任務、PDF 與成員權限。",
+        "角色涵蓋主管、工班、師傅、散工與業主；官網將管理成員與協作對象分開描述。",
+        "弱網處理：先連網登入並載入專案，暫時離線時照片進入待上傳佇列，恢復網路後補傳。",
+        "報告：選定工程照片與範本，產生 PDF；社群貼文亦描述以地點、標籤和備註改善日後查找。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p04.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "功能頁",
+          "url": "https://zotolu.com/features"
+        },
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/zotolu%E5%81%9A%E9%A0%AD%E8%B7%AF/id6796595627"
+        },
+        {
+          "label": "社群貼文",
+          "url": "https://www.threads.com/@jfjddd_/post/DdnYY_xGsQJ"
+        }
+      ],
+      "screenshots": [],
+      "verification": "官網明確說明無法完全離線：未登入、未載入專案或背景被系統中止時，部分離線功能不可用。不要把弱網補傳寫成任意情境完整離線。"
+    },
+    {
+      "number": 13,
+      "id": "p05",
+      "name": "踏點 FootPoint",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "Kairong Liou；語果工作室 Logua Studio",
+      "summary": "以專案和地圖點位連接照片、座標、方向與工程交付資料，偏向現勘及空間紀錄。",
+      "description": "差異在位置資料的結構與輸出，能接到 GIS 或工程資料流程；照片方向和坐標精度比一般 GPS 浮水印更具體。",
+      "features": [
+        "每張照片記錄位置、朝向、時間與所屬點位，並可快速帶入工區、工種、施工階段。",
+        "支援 WGS84、台灣 TWD97／TWD67 與 TM2 分帶；地圖可查看點位和照片方向。",
+        "輸出完整版、簡潔版、測量版與現勘版 PDF，可加入公司標誌與封面。",
+        "資料介接：CSV、KML、KMZ、GeoJSON、TXT；CSV 匯入點位可指定坐標系統並預覽。",
+        "保存與移轉：原圖、時間戳及工程資訊浮水印照片包；ZIP 備份還原；自選 iCloud 同步。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p05.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/%E8%B8%8F%E9%BB%9E/id6805722466"
+        },
+        {
+          "label": "開發者說明",
+          "url": "https://www.threads.com/@mysads0131/post/DetL6MVlAc8"
+        }
+      ],
+      "screenshots": [],
+      "verification": "手機 GPS 紀錄不是正式測量成果。需區分坐標轉換精度與定位精度；多人共享案場權限未列為核心能力。"
+    },
+    {
+      "number": 14,
+      "id": "p07",
+      "name": "工印 工地水印相機",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "開發者所在地尚需確認",
+      "summary": "主打多樓層巡拍時自動更新浮水印樓層，減少現場重複選欄位。",
+      "description": "在大量重複樓層巡拍情境有明確切入點：用感測器降低手動變更樓層的次數，而非僅增加報表樣式。",
+      "features": [
+        "氣壓計換樓層：依高度變化切換地下層、地上層與 RF，可設定標準樓高和特殊樓高。",
+        "浮水印欄位可自訂工程、樓層、戶別、工項、備註；自動帶入時間、定位和海拔，可移動與縮放。",
+        "每個工程可建模板，透過 LINE 或 AirDrop 分享匯入，使同事使用一致格式。",
+        "錄影同樣加浮水印；文件掃描可找邊、拉正、裁切及套濾鏡，輸出 PDF 或圖片。",
+        "App 內相簿可搜尋；Pro 加入指定相簿、分類排序、Logo、掃描自動快門等。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p07.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/%E5%B7%A5%E5%8D%B0-%E5%B7%A5%E5%9C%B0%E6%B0%B4%E5%8D%B0%E7%9B%B8%E6%A9%9F/id6830037570"
+        }
+      ],
+      "screenshots": [],
+      "verification": "樓層判定屬推估，應確認不同樓高、電梯和氣壓變化時的可靠程度。PDF 是掃描文件輸出，不能逕推有完整工程照片報告。"
+    },
+    {
+      "number": 15,
+      "id": "p08",
+      "name": "BDA Pictures",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "hsien che lin；法人所在地待確認",
+      "summary": "以團隊前中後施工照片和 Word 報表為主，採雲端專案協作。",
+      "description": "與本機造冊工具相比，重點在團隊共用及資料是否完整上傳。拍攝時間與上傳時間的區別，也直接影響報告日期可信度。",
+      "features": [
+        "拍照後依工程專案上傳歸檔，以邀請碼讓成員加入專案。",
+        "角色分為 Owner、Editor、Viewer，區分管理、編輯與檢視。",
+        "依照片產生 Word 網格、前後對照、編號清單等報表。",
+        "Google 或 Apple 登入；商店說明資料放在 Google 雲端並限制專案成員存取。",
+        "版本細節包括匯出前檢查未上傳照片、同格重複照片偵測，以及讀取 EXIF 原始拍攝時間；EXIF 不在時回退上傳時間。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p08.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/bda-pictures/id6766387355"
+        }
+      ],
+      "screenshots": [],
+      "verification": "完整離線操作、保留年限與總容量未在已讀說明中確認；上傳時間回退應在報告或資料中清楚辨識。"
+    },
+    {
+      "number": 16,
+      "id": "p09",
+      "name": "工地現場管理",
+      "category": "施工日誌",
+      "stage": "正式產品",
+      "developer": "YOU WEI CHANG；waamao",
+      "summary": "以個人現場紀錄為入口，逐步擴充到進度、材料、估驗與工地文件。",
+      "description": "相較要全公司共同導入的平台，個人就能先使用是其切入點。開發者另展示 Google 試算表專案報告，連接既有表格工作方式。",
+      "features": [
+        "月曆集中施工日誌、材料訂單、備忘錄與出勤，可分享至 LINE。",
+        "照片、會議與巡檢紀錄；施工前中後標籤；PDF 圖紙上放照片、文字與引線。",
+        "工程進度以樓層和系統／工項統計，提供進度條、出工數與甘特圖。",
+        "材料訂單記錄已訂數量，可分享訂貨群並連結 Google 試算表。",
+        "案場資料包含廠商、施工人員職安文件、估驗計價與追加報價；支援搜尋及 ZIP 備份。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p09.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/%E5%B7%A5%E5%9C%B0%E7%8F%BE%E5%A0%B4%E7%AE%A1%E7%90%86/id6783778346"
+        },
+        {
+          "label": "功能彙整貼文",
+          "url": "https://www.threads.com/@waamao/post/DbKs3F9klOy"
+        },
+        {
+          "label": "AI 與試算表",
+          "url": "https://www.threads.com/@waamao/post/Df7PMQPkqp6"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-11 查核台灣 App Store：版本 5.2 已上架，列出出勤記錄及圖紙標記更新；標示 14 天免費試用及 App 內訂閱，但未清楚標示訂閱週期。操作、同步與付款尚未實測。"
+    },
+    {
+      "number": 17,
+      "id": "p10",
+      "name": "營建工程管理日報表",
+      "category": "施工日誌",
+      "stage": "正式產品",
+      "developer": "SHENG-CHIH YU；法人所在地待確認",
+      "summary": "著重現場把每日工程資料填完，轉成可保存的 PDF 日報。",
+      "description": "功能範圍集中，適合只想完成日報的人。與 Gonday 或工地管家相比，公開描述未顯示同等深度的多人流程、排程及缺失覆核。",
+      "features": [
+        "建立工程專案，逐日記錄日期、天氣、施工進度。",
+        "管理人員、材料與機具設備進場紀錄，可依工地需求新增紀錄項目。",
+        "附現場照片，預覽並輸出 PDF 日報供檢查與分享。",
+        "依日期區間彙整人員、材料與機具的數量統計，並可匯出 Excel。",
+        "提供資料備份與匯入，支援長期保存與回查。"
+      ],
+      "price": "一次購買 NT$190（台灣 App Store）",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p10.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/%E7%87%9F%E5%BB%BA%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86%E6%97%A5%E5%A0%B1%E8%A1%A8/id6785353699"
+        },
+        {
+          "label": "可能重疊的社群線索",
+          "url": "https://www.threads.com/@castieo/post/DcGfapfk0io"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-17 查核台灣 App Store，版本 1.0.11，支援 iPhone、iPad；商店標示一次購買 NT$190。數量統計及 Excel 匯出依官方版本紀錄，尚未實測。搜尋功能仍只列為開發者評估事項。"
+    },
+    {
+      "number": 18,
+      "id": "p11",
+      "name": "SiteLog Pro",
+      "category": "施工日誌",
+      "stage": "正式產品",
+      "developer": "Yu Shiung Jiang；法人所在地待確認",
+      "summary": "把日誌、照片、簽章、估價和儀表板放在同一個行動工作台。",
+      "description": "與只出日報的工具相比，加入估價、簽章和 AI；一次解鎖的付費方式亦降低持續訂閱門檻。功能廣度仍應與實際完成度分開評估。",
+      "features": [
+        "日誌記錄天氣、工項、人員、機具、安全與問題；首頁總覽工程、日誌及待處理事項。",
+        "口述轉為可審閱草稿；照片備註、標籤及 AI 輔助辨識。",
+        "PDF 與 Excel 匯出日誌及統計；現場電子簽章。",
+        "估價項目、稅率及報價 PDF；Dashboard 顯示出工、安全、進度與待處理事項。",
+        "商店將天氣與電子圍籬列入 Pro 解鎖功能。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p11.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/sitelog-pro/id6780858474"
+        }
+      ],
+      "screenshots": [],
+      "verification": "商店早期評論反映拍照入口與文字可讀性問題；屬特定日期使用者經驗，不能當成現版必有缺陷。AI 服務條件、用量及協作範圍需另確認。"
+    },
+    {
+      "number": 19,
+      "id": "p14",
+      "name": "工地管家",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "HUANG YU LUN",
+      "summary": "從公司到多工地，整合日報、缺失稽核、進度、合約請款與施工圖面。",
+      "description": "相較個人相機，已進入公司協作與工程程序管理。前置關係、正式改善覆核和顧問受限權限，是不能只用「有進度、有缺失」概括的細節。",
+      "features": [
+        "公司和工地分層權限；協力廠商可只回報缺失改善，顧問可只使用圖面空間。",
+        "日報累計人力、臨時工、材料與機具，附照片、氣象署測站天氣及線上簽核。",
+        "缺失、安全與品質稽核可在樓層圖定位；改善提交後可覆核通過或退回，保留歷程與 PDF。",
+        "甘特圖對照基準、預期及實際，支援四種前置關係、緩衝天數、三週進度及 Excel 匯入。",
+        "合約付款條件與請款；圖面雲端資料夾、批次上傳下載、管理者核准刪除、回收桶與多裝置同步。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p14.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/%E5%B7%A5%E5%9C%B0%E7%AE%A1%E5%AE%B6/id6801358227"
+        },
+        {
+          "label": "網頁版",
+          "url": "https://gongdi.startk.com.tw/"
+        }
+      ],
+      "screenshots": [],
+      "verification": "需評估實際權限、稽核歷程匯出、照片保留與網路中斷處理；不因有合約請款就推定具完整會計總帳。"
+    },
+    {
+      "number": 20,
+      "id": "p17",
+      "name": "戰神工具箱",
+      "category": "工班派工",
+      "stage": "正式產品",
+      "developer": "Ponien Chen；QSP 工具社群推廣",
+      "summary": "以木作現場工具為入口，擴充到工班派工、材料、報價與 AI 助理。",
+      "description": "工具計算和木作設計能先吸引個人使用，再帶進工班管理。它也把商品、耗材服務接入工具情境，與純軟體訂閱的獲客方式不同。",
+      "features": [
+        "老闆按人員與工地派工，師傅看今日行程、工項和工地資料，現場回傳照片；支援副管理者與代管師傅。",
+        "多工班切換，依權限匯出行程、人員、工地與材料紀錄。",
+        "家具尺寸與配置預覽、AI 拍照作設計參考，建立專業報價、常用品項和追加減；支援 CSV／XLSX 匯入與 PDF 交付。",
+        "長度、材料、油漆、天花、樓梯、裁切、角度、磁磚與空壓用氣等現場計算。",
+        "AI 用自然語言查工地、派工與材料，準備報價草稿；知識文章、首頁版型和 iOS 小工具。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p17.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/%E6%88%B0%E7%A5%9E%E5%B7%A5%E5%85%B7%E7%AE%B1/id6760529901"
+        },
+        {
+          "label": "開發者產品貼文",
+          "url": "https://www.threads.com/@qspprotoolsmall/post/DeiSvkXH5Kl"
+        }
+      ],
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/02-store.webp",
+          "caption": "Google Play 搜尋結果"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/02-entry.webp",
+          "caption": "工具首頁（未登入）"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/02-conversion.webp",
+          "caption": "1 英吋換算結果"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/02-briefing.webp",
+          "caption": "Crew PRO 頁面與互動示範入口"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/02-demo.webp",
+          "caption": "派工互動示範（畫面標示為範例資料）"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/06-zhanshen-install-info.webp",
+          "caption": "重新擷取：Android App 資訊頁顯示「解除安裝」，App 已安裝"
+        }
+      ],
+      "verification": "AI 寫入需確認，正式報價不自動發布。Facebook 未具名工班 App 貼文與此品牌功能相似，未確認前不重複計數。"
+    },
+    {
+      "number": 21,
+      "id": "p18",
+      "name": "派工管家 WorkCrew",
+      "category": "工班派工",
+      "stage": "正式產品",
+      "developer": "CenHo Co., Ltd.；公司所在地另確認",
+      "summary": "以小工程行從客戶來電到收款與保固的案件生命週期為主。",
+      "description": "把勘查、收款和保固也當成要追的步驟，適合短週期修繕與防水案件；與大型建案的工程進度網圖是不同管理粒度。",
+      "features": [
+        "八階段案件狀態：來電、勘查、準備、約期、施工、驗收、收款與完成。",
+        "月曆把勘查和施工用不同色標記，搭配施工前、未報價、逾期款項和保固提醒。",
+        "報價內容與金額，追蹤未請款、已請款、已收款。",
+        "客戶和師傅通訊簿，施工地址、電話與 LINE；可直接聯絡。",
+        "施工前中後照片、合約或單據附件、留言與日誌；付費團隊帳號有編輯及檢視權限。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p18.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/%E6%B4%BE%E5%B7%A5%E7%AE%A1%E5%AE%B6-workcrew-%E6%96%BD%E5%B7%A5%E6%8E%92%E6%9C%9F%E8%88%87%E9%80%B2%E5%BA%A6/id6791567423"
+        },
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.cenho.workcrew"
+        }
+      ],
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/03-search.webp",
+          "caption": "Google Play 搜尋結果"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/03-entry.webp",
+          "caption": "Google 帳號登入入口"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/03-google-result.webp",
+          "caption": "Google 登入失敗，錯誤碼 10"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/06-workcrew-installed.webp",
+          "caption": "重新擷取：Google Play 顯示「解除安裝／開啟」，App 已安裝"
+        }
+      ],
+      "verification": "版本記錄提單機使用，但資料哪些在本機、哪些需雲端，應逐項核對。未見完整工程排程前置網路或公共工程表單承諾。"
+    },
+    {
+      "number": 22,
+      "id": "p19",
+      "name": "易裝修 室內設計與工程 ERP",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "ZHENGHAO YANG；Ezibits Digital Technology Ltd.",
+      "summary": "以室內設計與裝修公司的案件流程為核心，另有業主版和快速報價產品。",
+      "description": "差異在設計公司營運流程、案件授權與業主對接，功能跨越現場紀錄。三個 App 應視為相關產品家族，不能直接算三家競爭者。",
+      "features": [
+        "案件從設計、施工、驗收到結案更新狀態；施工進度附圖片與備註。",
+        "會議記錄、圖面、合約及各式檔案整合；公開／非公開分類與標籤。",
+        "追加減明細控管，降低變更資訊與付款爭議；工務日誌、進度和排程持續更新。",
+        "團隊與案件授權可邀請或移除成員，個人及團隊資料與網頁版同步。",
+        "產品家族另含業主版與快速報價系統；快速報價頁介紹客戶回簽後可查簽名與時間的 PDF。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p19.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "ERP App",
+          "url": "https://apps.apple.com/tw/app/%E6%98%93%E8%A3%9D%E4%BF%AE-%E5%AE%A4%E5%85%A7%E8%A8%AD%E8%A8%88-%E5%B7%A5%E7%A8%8B-erp/id6739514982"
+        },
+        {
+          "label": "業主版",
+          "url": "https://apps.apple.com/tw/app/%E6%98%93%E8%A3%9D%E4%BF%AE-%E6%A5%AD%E4%B8%BB%E7%89%88/id6743514078"
+        },
+        {
+          "label": "快速報價",
+          "url": "https://apps.apple.com/tw/app/%E6%98%93%E8%A3%9D%E4%BF%AE-%E5%BF%AB%E9%80%9F%E5%A0%B1%E5%83%B9%E7%B3%BB%E7%B5%B1/id6739277694"
+        }
+      ],
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/04-store.webp",
+          "caption": "Google Play 商店頁與官方宣傳畫面"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/04-entry.webp",
+          "caption": "登入與註冊入口；畫面註明登入後才能體驗 Demo"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/06-ezid-installed.webp",
+          "caption": "重新擷取：Google Play 顯示「解除安裝／更新」，App 已安裝"
+        }
+      ],
+      "verification": "ERP 名稱不等於已包含完整總帳、稅務或採購模組；每個 App 可操作的功能需分別核對。"
+    },
+    {
+      "number": 23,
+      "id": "p20",
+      "name": "UTT 工程管理",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "xing zhang chen；育創科技有限公司",
+      "summary": "既有 UTT 企業系統的行動端，把簽核、採購、人事和工地紀錄搬到手機。",
+      "description": "差異在企業交易與簽核流程，並非下載即用的個人日誌。拍照辨識是單據輸入自動化，與現場照片存證是不同用途。",
+      "features": [
+        "待簽單據推播，手機審核、退回及提出申請，申請可保留草稿。",
+        "GPS 出勤，可選臉部辨識；忘刷卡走補單簽核；請假、加班、年假與薪資明細查詢。",
+        "出勤日報與照片可離線留存，連線後自動同步；施工圖和工地照片歸戶到工程。",
+        "請購、詢價、採購、發包、估驗；拍廠商單據可辨識品項、數量與單價帶入表單。",
+        "公司公告與日曆；Face ID／Touch ID 登入、Keychain 憑證與企業獨立資料庫。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p20.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/utt-%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86/id6800521463"
+        },
+        {
+          "label": "可讀同一產品頁",
+          "url": "https://apps.apple.com/us/app/utt-%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86/id6800521463"
+        }
+      ],
+      "screenshots": [],
+      "verification": "實際權限、各單據模組授權、主系統導入與維運成本需另評估；不把 App 免費下載當成整套系統免費。"
+    },
+    {
+      "number": 24,
+      "id": "p21",
+      "name": "偉域工程作業系統",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "偉域資訊；與原始 App 連結關聯仍需確認",
+      "summary": "官網以公共工程的標單、計畫書、施工紀錄與查核文件串接為主。",
+      "description": "與輕量照片 App 相比，差異在公共工程文件體系與資料重用，導入深度及作業責任不同。官網工時節省數字屬廠商宣稱，未據此評分。",
+      "features": [
+        "匯入工程標單、建立工程基本資料，接續產出可編輯 Word 監造計畫書。",
+        "官網列施工計畫、品質計畫、查核與送審文件，強調沿用同一工程資料。",
+        "施工日誌、半月報、會議紀錄、督工、工程進度與網狀圖整合。",
+        "智慧公文介紹從上傳與分類到回文草稿，供人員確認編修。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p21.html",
+      "official_url": "https://wei-yu.com/",
+      "sources": [
+        {
+          "label": "官網",
+          "url": "https://wei-yu.com/"
+        },
+        {
+          "label": "原始 App 連結待核",
+          "url": "https://apps.apple.com/tw/app/%E5%81%89%E5%9F%9F%E5%B7%A5%E7%A8%8B%E7%AE%A1%E7%90%86/id6800225340"
+        }
+      ],
+      "screenshots": [],
+      "verification": "你提供的偉域工程管理 App ID 6800225340 本次未取得可核對內容，不能把官網所有能力推定為該 App 既有功能。"
+    },
+    {
+      "number": 25,
+      "id": "s01",
+      "name": "工誌 Markflow",
+      "category": "施工日誌",
+      "stage": "社群線索",
+      "developer": "",
+      "summary": "文章稱：支援手機現場填報、會議紀錄簽名及產出 PDF。",
+      "description": "",
+      "features": [],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/s01.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "公開貼文",
+          "url": "https://www.threads.com/@im.markflow/post/DbxGaKpkbZv"
+        },
+        {
+          "label": "貼文所附產品網址",
+          "url": "https://im-markflow.app/intro"
+        }
+      ],
+      "screenshots": [],
+      "verification": "另有產品介紹網址，服務現況及開發公司待確認。"
+    },
+    {
+      "number": 26,
+      "id": "s02",
+      "name": "工程小精靈",
+      "category": "工班派工",
+      "stage": "測試中",
+      "developer": "Threads @viking728922（工程小精靈）；公司主體待確認",
+      "summary": "給水電、裝修、室內設計與統包使用的工程管理工具，整合報價、合約、派工、出勤薪資、請款與記帳。",
+      "description": "產品自述：報價、案場、工班一支手機搞定。報價、合約、派工、請款、發薪、記帳隨時隨地一機搞定；一個帳號可綁定三種裝置，資料自動同步。作者 2026-12-19 至 12-20 貼文說明，此工具原為 2 至 3 人小工班取代電話派工與月底翻行事曆算薪而做，現已擴及較大營造公司使用，並新增電子名片與作品集功能。",
+      "features": [
+        "報價單：Excel 風格分大項、可存範本與廠商詢價版本、改版比對，匯入 Excel／CSV，存成 PDF。",
+        "合約與請款：客戶同意報價後產生工程承攬契約，每期出請款單傳給客戶，記錄支票與尾款。",
+        "今日工事：當日案場、公司車、材料與工具清單，一鍵導航；備料清單轉叫貨單並可指定負責人。",
+        "工班與薪資：員工以 LINE 連結回報到場與下班，老闆確認出勤後計算薪資；可設結算日、發薪日，點工臨時約聘契約，勞安證照到期提醒。",
+        "帳務與報表：拍單據記帳，材料行月結、合夥人墊款、月底結帳，案場損益與應付未付，匯出給會計師。",
+        "客戶與案場：客戶案場、歷史報價與設計圖面集中管理，場勘、施工進度、驗收簽名與保固報修。",
+        "電子名片與作品集：顯示案場履歷、完工數與施工照片，QR code 加 LINE，客戶可留下聯絡資訊（作者 2026-12-20 貼文）。",
+        "平台與資料：網頁版加到主畫面、Android App 與 Windows 電腦版；Android 與電腦版可離線使用並於恢復連線後同步，iPhone 與網頁版需連網。資料加密存於使用者裝置，雲端加密備份（官網稱主機在日本東京），可改為只存手機。",
+        "帳號：Email 或 LINE 驗證註冊；一個帳號最多綁定手機、平板、電腦各一台。"
+      ],
+      "price": "試營運／封測期間免費（封測有名額，額滿進候補）；官網稱上架後月訂閱暫時預估 NT$599／月起，優惠方案上架後公布，開始收費前於 App 內通知。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/s02.html",
+      "official_url": "https://elf.gongxin.tw/",
+      "sources": [
+        {
+          "label": "產品官網",
+          "url": "https://elf.gongxin.tw/"
+        },
+        {
+          "label": "Threads 作者貼文（2026-12-19）",
+          "url": "https://www.threads.com/@viking728922/post/DhIlsdHkRe6"
+        },
+        {
+          "label": "Threads 作者貼文（2026-12-20）",
+          "url": "https://www.threads.com/@viking728922/post/DhK4fpgk7vi"
+        },
+        {
+          "label": "公開貼文",
+          "url": "https://www.threads.com/@viking728922/post/Df7FPchk4VN"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-21 依官方網站 elf.gongxin.tw 與作者 2026-12-19、12-20 Threads 貼文核實並更新；官網公開頁面可開啟，未註冊帳號、未登入、未下載 Android／Windows 版實測。公司主體、正式上架日期與最終價格待確認。"
+    },
+    {
+      "number": 27,
+      "id": "s03",
+      "name": "LINE 工地日報 Bot",
+      "category": "施工日誌",
+      "stage": "社群線索",
+      "developer": "",
+      "summary": "文章稱：LINE 群組照片可依日期歸檔到雲端硬碟，填寫施工內容後生成日誌。",
+      "description": "",
+      "features": [],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/s03.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "公開貼文",
+          "url": "https://www.threads.com/@ken_wang54/post/DeBr_nKmsUQ"
+        },
+        {
+          "label": "同作者公開貼文",
+          "url": "https://www.threads.com/@ken_wang54/post/Df_29UzoaPr"
+        }
+      ],
+      "screenshots": [],
+      "verification": ""
+    },
+    {
+      "number": 28,
+      "id": "s04",
+      "name": "案場特工",
+      "category": "工班派工",
+      "stage": "社群線索",
+      "developer": "",
+      "summary": "文章稱：可透過 LINE 讓工班簽到、回報照片，並提供業主查看案場的頁面。",
+      "description": "",
+      "features": [],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/s04.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "公開貼文",
+          "url": "https://www.threads.com/@v7756488/post/DZZx3m6GDo6"
+        }
+      ],
+      "screenshots": [],
+      "verification": ""
+    },
+    {
+      "number": 29,
+      "id": "s05",
+      "name": "AI 公共工程日誌工具",
+      "category": "施工日誌",
+      "stage": "社群線索",
+      "developer": "",
+      "summary": "文章稱：可上傳預算或日誌範本，由 AI 擷取工項和材料，回報後匯出 PDF 或 Word，照片依日期保存。",
+      "description": "",
+      "features": [],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/s05.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "公開貼文",
+          "url": "https://www.threads.com/@yutsung_tseng/post/DfeCLZ5mtYW"
+        }
+      ],
+      "screenshots": [],
+      "verification": ""
+    },
+    {
+      "number": 30,
+      "id": "s06",
+      "name": "LINE Agent 語音工作日誌",
+      "category": "施工日誌",
+      "stage": "社群線索",
+      "developer": "",
+      "summary": "文章稱：可用 LINE 語音輸入，將工作日誌存到 Notion 和本機 Markdown，並記錄勞務及應收應付。",
+      "description": "",
+      "features": [],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/s06.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "公開貼文",
+          "url": "https://www.threads.com/@raytio.ray/post/DaaPXLpCc1T"
+        }
+      ],
+      "screenshots": [],
+      "verification": ""
+    },
+    {
+      "number": 31,
+      "id": "s07",
+      "name": "castieo 施工日報工具",
+      "category": "施工日誌",
+      "stage": "社群線索",
+      "developer": "",
+      "summary": "文章稱：可輸入人員、機具、材料、工項、數量與照片，再產出 PDF，支援離線。",
+      "description": "",
+      "features": [],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/s07.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "公開貼文",
+          "url": "https://www.threads.com/@castieo/post/DcGfapfk0io"
+        }
+      ],
+      "screenshots": [],
+      "verification": "貼文提到 iOS 與 Android 測試。"
+    },
+    {
+      "number": 32,
+      "id": "timemark",
+      "name": "時刻印記 TimeMark",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "Ray（RUEI HUNG SHIU）",
+      "summary": "施工前後照片配對、時間與定位浮水印、A4 PDF 工作報告。",
+      "description": "",
+      "features": [
+        "施工前後照片配對",
+        "批次浮水印",
+        "匯出 A4 PDF"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/timemark.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/id6795553236"
+        }
+      ],
+      "screenshots": [],
+      "verification": ""
+    },
+    {
+      "number": 33,
+      "id": "phototoreport",
+      "name": "圖成報告 PhotoToReport",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "小凡時代 Fan Style",
+      "summary": "從瀏覽器整理施工前後照片，輸出可編輯的 Word 報告。",
+      "description": "",
+      "features": [
+        "照片前後對照",
+        "瀏覽器拍照或上傳",
+        "可編輯 Word"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/phototoreport.html",
+      "official_url": "https://phototoreport.com/",
+      "sources": [
+        {
+          "label": "產品網站",
+          "url": "https://phototoreport.com/"
+        }
+      ],
+      "screenshots": [],
+      "verification": ""
+    },
+    {
+      "number": 34,
+      "id": "cityglow",
+      "name": "城光工程 AI 工具",
+      "category": "施工日誌",
+      "stage": "社群線索",
+      "developer": "城光顧問公司／Threads @ctiy_glow",
+      "summary": "文章稱：團隊表示已開發九款工程 AI 工具，並招募 5～10 位營造業或工程從業人員參與試用共創。貼文提到施工日誌、品管文件與行政作業是團隊想處理的場景。",
+      "description": "",
+      "features": [],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/cityglow.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 招募原文",
+          "url": "https://www.threads.com/@ctiy_glow/post/DgjDOyMk6rK"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。貼文未逐款列出工具名稱或功能，也未附公開下載入口。"
+    },
+    {
+      "number": 35,
+      "id": "archpeople",
+      "name": "建築人 ArchPeople",
+      "category": "工程法規",
+      "stage": "正式產品",
+      "developer": "Hsu Chia-cheng",
+      "summary": "查閱中央及六都建築法規，支援離線閱讀和修法通知。",
+      "description": "",
+      "features": [
+        "中央與地方建築法規",
+        "法規離線閱讀",
+        "修法通知"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/archpeople.html",
+      "official_url": "https://arch-people.com/",
+      "sources": [
+        {
+          "label": "官方網站",
+          "url": "https://arch-people.com/"
+        },
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/id6469451503"
+        },
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.saxo.archpeople"
+        }
+      ],
+      "screenshots": [],
+      "verification": "公開功能查核於 2026-12-08。 可用來找條文；適用版本請回查主管機關公布的原文。"
+    },
+    {
+      "number": 36,
+      "id": "building-law-guide",
+      "name": "建築法規全圖解",
+      "category": "工程法規",
+      "stage": "正式產品",
+      "developer": "Yu Shiung Jiang",
+      "summary": "以圖卡瀏覽建築、無障礙與防火避難規範，查摘要及條文出處。",
+      "description": "",
+      "features": [
+        "圖解與分類瀏覽",
+        "官方法規連結",
+        "前期檢核輔助"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/building-law-guide.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/id6776642417"
+        }
+      ],
+      "screenshots": [],
+      "verification": "公開功能查核於 2026-12-08。 可用來找條文；適用版本請回查主管機關公布的原文。"
+    },
+    {
+      "number": 37,
+      "id": "renovation-rules",
+      "name": "裝修法規速查",
+      "category": "工程法規",
+      "stage": "正式產品",
+      "developer": "Su YI-HUNG",
+      "summary": "用流程卡查室內裝修審查、變更使用及應備文件。",
+      "description": "",
+      "features": [
+        "申請流程與文件清單",
+        "條文來源與縣市差異",
+        "本機保存勾選進度"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/renovation-rules.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/id6775202512"
+        }
+      ],
+      "screenshots": [],
+      "verification": "公開功能查核於 2026-12-08。 可用來找條文；適用版本請回查主管機關公布的原文。"
+    },
+    {
+      "number": 38,
+      "id": "building-toolbox",
+      "name": "建築工具箱 100",
+      "category": "工程計算",
+      "stage": "正式產品",
+      "developer": "Yu Shiung Jiang",
+      "summary": "容積與面積速算、混凝土與鋼筋估算、單位換算。",
+      "description": "",
+      "features": [
+        "樓地板與基地面積",
+        "建蔽及容積相關計算",
+        "混凝土、鋼筋與單位換算"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/building-toolbox.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/tw/app/id6766032710"
+        }
+      ],
+      "screenshots": [],
+      "verification": "公開功能查核於 2026-12-08。"
+    },
+    {
+      "number": 39,
+      "id": "hygeoworks",
+      "name": "HyGeoWorks 線上試算",
+      "category": "工程計算",
+      "stage": "正式產品",
+      "developer": "HyGeoWorks",
+      "summary": "台灣水利、水保、大地、結構與通用工程線上試算工具目錄，共 37 項，免安裝、免登入即可在瀏覽器試算；正式匯出計算書與圖檔需授權。",
+      "description": "台灣專區工具目錄收錄 37 項線上計算工具，分水理、大地、結構、水保、通用五類，每項附控制方程式與符號表、台灣標準算例與常見問答。試算在瀏覽器內即時重算；已授權使用者登入後可正式匯出 Word 計算書與 .dxf 圖檔，也可匯出 .toml 專案設定檔於桌面版（Windows 10／11 64 位元）開啟。線上試算預覽標示非供技師簽證送審。",
+      "features": [
+        "37 項工具分水理、大地、結構、水保、通用五類，含懸臂擋土牆穩定、圓弧邊坡穩定（Bishop 法）、水保滯洪池、二維淹水三維場景等頁面。",
+        "免登入試算：改輸入即在瀏覽器內即時重算，結果分「圖示與檢核」「明細與計算式」分頁，附控制方程式、符號定義與單位對照表。",
+        "輸出：列印檢核單、複製表格、下載 CSV、分享連結、匯出 .toml 專案設定檔；Word 計算書與 DXF／SXF 圖檔正式匯出需授權登入。",
+        "價格（2026-12-24 官網所載）：單次正式匯出券營業人 NT$590（未稅）／個人 NT$620（含稅），單一工具、首次正式匯出起 24 小時內合計 3 次；全功能旗艦版永久買斷未稅 NT$95,000（個人含稅 99,750 元）、年繳未稅 NT$33,600（個人 35,280 元）；專業單科版 30 天單案急件包未稅 NT$2,500（個人 2,625 元）。",
+        "語言版本：台灣繁體中文、International English（SI）、United States English（US customary）、日本語。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/hygeoworks.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "台灣工具目錄",
+          "url": "https://hygeoworks.com/tw/tools/"
+        },
+        {
+          "label": "曼寧公式流量速算（實測工具頁）",
+          "url": "https://hygeoworks.com/tw/tools/manning-flow/"
+        }
+      ],
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/hygeoworks.webp",
+          "caption": "曼寧公式流量速算工具預覽圖（來源：官方工具頁預覽圖）"
+        }
+      ],
+      "verification": "2026-12-24 實際操作官網試算（免登入、未註冊、未付費）：開啟台灣工具目錄（37 項），操作「已知水深求流量（Manning 曼寧公式）」梯形斷面範例（底寬 1.2 m、邊坡 1.0、n=0.013、坡度 0.005、水深 0.6 m），即時算得通水面積 1.0800 m²、流速 2.817 m/s、流量 3.0428 m³/s、福祿數 1.341，並確認公式、符號表與匯出按鈕存在。未實際下載 CSV／範例檔，未測試正式匯出、登入授權與其餘 36 項工具；頁面稱試算於瀏覽器內執行、輸入不上傳，未獨立驗證。官網未見版本號或頁面更新日期。"
+    },
+    {
+      "number": 40,
+      "id": "ntust-rc-calculator",
+      "name": "台科大 RC 設計試算",
+      "category": "工程計算",
+      "stage": "測試中",
+      "developer": "國立臺灣科技大學 AEML",
+      "summary": "瀏覽器試算純混凝土構材，附計算原理及相關條文索引。",
+      "description": "",
+      "features": [
+        "純混凝土構材牆試算",
+        "柱墩與基腳試算",
+        "公式與使用說明"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/ntust-rc-calculator.html",
+      "official_url": "https://news.concrete.tw/2026/11/rc_01219815128.html",
+      "sources": [
+        {
+          "label": "實驗室公告及試算入口",
+          "url": "https://news.concrete.tw/2026/11/rc_01219815128.html"
+        }
+      ],
+      "screenshots": [],
+      "verification": "公開功能查核於 2026-12-08。 作者列為教學與測試工具，計算結果未經專業技師檢核。"
+    },
+    {
+      "number": 41,
+      "id": "proposal-showcase",
+      "name": "標案參謀室｜服務建議書案例展示",
+      "category": "投標與預算",
+      "stage": "網頁預覽",
+      "developer": "",
+      "summary": "瀏覽公共工程投標可參考的服務建議書案例，可依領域搜尋，線上閱讀或下載 PDF。",
+      "description": "",
+      "features": [
+        "首頁標示收錄 12 份完整 PDF 範例",
+        "可用範例對照評選項目與建議書章節"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/proposal-showcase.html",
+      "official_url": "https://proposal-showcase.preview.tenonry.net/",
+      "sources": [
+        {
+          "label": "公開網頁",
+          "url": "https://proposal-showcase.preview.tenonry.net/"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核公開網頁。網站提供案例展示，開發者或公司名稱未確認。"
+    },
+    {
+      "number": 42,
+      "id": "pcces-item-review",
+      "name": "PCCES 工項校正",
+      "category": "投標與預算",
+      "stage": "網頁預覽",
+      "developer": "",
+      "summary": "依預覽頁說明，可匯入 PCCES XML 或預算書 Excel，取得工項編碼候選，核對名稱、單位與規格後再套用。",
+      "description": "",
+      "features": [
+        "列候選 PCCES 工項編碼供人工核對",
+        "預覽頁列出可下載供匯回 PCCES 的修正檔"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/pcces-item-review.html",
+      "official_url": "https://pcces.preview.tenonry.net/",
+      "sources": [
+        {
+          "label": "公開網頁",
+          "url": "https://pcces.preview.tenonry.net/"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核公開預覽頁。未上傳預算書，也未驗證修正檔匯回 PCCES 的結果。開發者或公司名稱未確認。"
+    },
+    {
+      "number": 43,
+      "id": "newdate",
+      "name": "NewDate 預約管理",
+      "category": "工班派工",
+      "stage": "正式產品",
+      "developer": "JICHUANG DIGITAL LLC",
+      "summary": "整理預約、指派案件並通知技師，適合安排到府服務。",
+      "description": "",
+      "features": [
+        "指派與改期可透過 LINE 發送通知。",
+        "技師可透過 App 或網頁接單並查行程。",
+        "管理端可按案件彙整與計算技師薪酬。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/newdate.html",
+      "official_url": "https://newdate.app/",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/newdate-%E9%A0%90%E7%B4%84%E7%AE%A1%E7%90%86/id6794631002"
+        },
+        {
+          "label": "產品官網",
+          "url": "https://newdate.app/"
+        }
+      ],
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/05-newdate-store.webp",
+          "caption": "Google Play 商店頁；2026-12-05 安裝停在 Pending"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/06-newdate-installed.webp",
+          "caption": "重新擷取：Google Play 顯示「解除安裝／開啟」，目前已安裝"
+        }
+      ],
+      "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-07-30）。廠商資料描述抽成及薪酬計算。2026-12-05 模擬器安裝曾停在 Google Play 的 Pending 狀態；2026-12-08 重新確認已安裝，Google Play 顯示「開啟」。功能尚未實測，實際付款流程待查。"
+    },
+    {
+      "number": 44,
+      "id": "labor-ledger",
+      "name": "點工本",
+      "category": "工班派工",
+      "stage": "正式產品",
+      "developer": "Su YI-HUNG",
+      "summary": "記錄工班出工、點工計價與扣款，再依月整理工資。",
+      "description": "",
+      "features": [
+        "計價可用日薪、按量或固定金額。",
+        "依工人與期間整理工資及相關扣款。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/labor-ledger.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/%E9%BB%9E%E5%B7%A5%E6%9C%AC/id6776777202"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-07-04）。商店以台灣工班點工場景介紹工作方式。"
+    },
+    {
+      "number": 45,
+      "id": "dispatch-esign",
+      "name": "點工e指簽",
+      "category": "工班派工",
+      "stage": "正式產品",
+      "developer": "CHEN KUO WANG",
+      "summary": "用手機記錄人力與機具點工，現場簽署並留存紀錄。",
+      "description": "",
+      "features": [
+        "人力及機具點工作業各有紀錄。",
+        "簽認後可整理報表。",
+        "離線開單與簽收，恢復連線後同步。"
+      ],
+      "price": "30 天免費試用；App 內購買：月訂閱 NT$390、半年 NT$1,790、年 NT$2,990",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/dispatch-esign.html",
+      "official_url": "https://epken-cpu.github.io/dispatch-app-site/",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/%E9%BB%9E%E5%B7%A5e%E6%8C%87%E7%B0%BD/id6780508478"
+        },
+        {
+          "label": "產品官網",
+          "url": "https://epken-cpu.github.io/dispatch-app-site/"
+        },
+        {
+          "label": "Threads 使用情境貼文",
+          "url": "https://www.threads.com/@ken_wang54/post/DgqxiUvof3u"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-06-25）。離線同步、電子簽認與價格依產品公開資料，尚未實測；App 免費下載不代表訂閱免費。實際優惠及收費以 App Store 結帳畫面為準。"
+    },
+    {
+      "number": 46,
+      "id": "worklog-ecalc",
+      "name": "記工e指算",
+      "category": "工班派工",
+      "stage": "正式產品",
+      "developer": "CHEN KUO WANG",
+      "summary": "記錄工班出勤與工資，讓管理者依權限查看用工報表。",
+      "description": "",
+      "features": [
+        "登錄每日工人與工數。",
+        "依角色管理存取，彙整工資報表。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/worklog-ecalc.html",
+      "official_url": "https://epken-cpu.github.io/worklog-app-site/",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/%E8%A8%98%E5%B7%A5e%E6%8C%87%E7%AE%97/id6808403215"
+        },
+        {
+          "label": "產品官網",
+          "url": "https://epken-cpu.github.io/worklog-app-site/"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-09-28）。與點工e指簽為同一開發者，由商店以不同 App 上架。"
+    },
+    {
+      "number": 47,
+      "id": "workorder-go",
+      "name": "工單GO",
+      "category": "工班派工",
+      "stage": "正式產品",
+      "developer": "古達工作室／HUAI PO Wu",
+      "summary": "給獨立接案的水電、冷氣師傅整理工單、報價與收款。",
+      "description": "",
+      "features": [
+        "保存各次到場工單與客戶歷史。",
+        "可依現場工作補記報價及回訪。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/workorder-go.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/%E5%B7%A5%E5%96%AEgo-%E6%B0%B4%E9%9B%BB%E5%86%B7%E6%B0%A3%E6%8E%A5%E6%A1%88-%E5%A0%B1%E5%83%B9%E6%94%B6%E6%AC%BE/id6836925767"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-11-28）。2026 年 11 月底上架。以台灣接案用語與在地聯絡方式介紹。"
+    },
+    {
+      "number": 48,
+      "id": "renovation-unit-calculator",
+      "name": "裝修材料單位換算機",
+      "category": "工程計算",
+      "stage": "正式產品",
+      "developer": "Su YI-HUNG",
+      "summary": "用台灣裝修常用單位換算面積與材料用量。",
+      "description": "",
+      "features": [
+        "支援坪與台尺等現場單位。",
+        "可加計材料損耗及概算。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/renovation-unit-calculator.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/%E8%A3%9D%E4%BF%AE%E6%9D%90%E6%96%99%E5%96%AE%E4%BD%8D%E6%8F%9B%E7%AE%97%E6%A9%9F/id6774941574"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-06-07）。以台灣裝修常用單位為主要使用場景。"
+    },
+    {
+      "number": 49,
+      "id": "home-inspection-helper",
+      "name": "驗屋小幫手",
+      "category": "巡檢驗收",
+      "stage": "正式產品",
+      "developer": "Su YI-HUNG",
+      "summary": "依台灣常見驗屋項目逐項檢查，拍照記錄缺失並整理報告。",
+      "description": "",
+      "features": [
+        "用檢查清單巡查不同空間。",
+        "把缺失照片與文字一併整理匯出。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/home-inspection-helper.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/%E9%A9%97%E5%B1%8B%E5%B0%8F%E5%B9%AB%E6%89%8B/id6775209689"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-06-03）。商店明列台灣常用驗屋清單。"
+    },
+    {
+      "number": 50,
+      "id": "site-camera-whiteboard",
+      "name": "工地相機｜電子小白板",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "Chen-Han Yang",
+      "summary": "拍攝工程照片時加入電子小白板與浮水印，保留施工紀錄。",
+      "description": "",
+      "features": [
+        "小白板可填寫工程相關資訊。",
+        "拍攝後可按工程整理照片。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/site-camera-whiteboard.html",
+      "official_url": "https://studio.musen.tw/site-camera/",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/%E5%B7%A5%E5%9C%B0%E7%9B%B8%E6%A9%9F-%E5%B7%A5%E7%A8%8B%E7%85%A7%E7%89%87%E6%B5%AE%E6%B0%B4%E5%8D%B0-%E9%9B%BB%E5%AD%90%E5%B0%8F%E7%99%BD%E6%9D%BF/id6832611676"
+        },
+        {
+          "label": "開發者產品頁",
+          "url": "https://studio.musen.tw/site-camera/"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-11-19）。開發者官網與台灣商店均有公開介紹。"
+    },
+    {
+      "number": 51,
+      "id": "yineng-timestamp",
+      "name": "益能／益恆時間相機",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "Kaijie Zhang",
+      "summary": "工程維運相機，按維運、工程或巡檢模式加上站點資訊與浮水印。",
+      "description": "",
+      "features": [
+        "可按站名或代碼選站，巡檢模式會加入座標與地址。",
+        "以月曆查看曾到過的站點，也可替相簿照片補水印。",
+        "商店標示照片儲存在手機。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/yineng-timestamp.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/%E7%9B%8A%E8%83%BD-%E7%9B%8A%E6%81%86%E6%99%82%E9%96%93%E7%9B%B8%E6%A9%9F/id6835025749"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-11-15）。過往版本資料提及全台站點。站點覆蓋及名單取得方式待實測。"
+    },
+    {
+      "number": 52,
+      "id": "muse-electrical-diary",
+      "name": "妙新施工日誌",
+      "category": "施工日誌",
+      "stage": "正式產品",
+      "developer": "妙新科技／Muse Technology Co., Ltd.",
+      "summary": "針對路燈、智慧電表安裝或更新配對施工前、中、後照片。",
+      "description": "",
+      "features": [
+        "手機定位可轉換成電力座標。",
+        "照片上傳至妙新圖文雲端，作為設備施工日誌。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/muse-electrical-diary.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/%E6%96%BD%E5%B7%A5%E6%97%A5%E8%AA%8C/id1549218931"
+        },
+        {
+          "label": "Google Play｜崴騰施工日誌",
+          "url": "https://play.google.com/store/apps/details?id=tw.musetech.wtami"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2021-01-19）。iOS 商店列明需經授權。另附 Android 崴騰版，作同系列紀錄。"
+    },
+    {
+      "number": 53,
+      "id": "formosa-qa",
+      "name": "福爾摩沙工程品管",
+      "category": "巡檢驗收",
+      "stage": "正式產品",
+      "developer": "渠騰資訊／Wan Hong Yao",
+      "summary": "供工地人員填寫品管紀錄，整理工程查驗與缺失資料。",
+      "description": "",
+      "features": [
+        "在專案內管理檢查或查驗紀錄。",
+        "把現場照片與工程品管資料連結。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/formosa-qa.html",
+      "official_url": "https://formosa-building.com.tw/HOW",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/%E7%A6%8F%E7%88%BE%E6%91%A9%E6%B2%99%E5%B7%A5%E7%A8%8B%E5%93%81%E7%AE%A1%E7%B3%BB%E7%B5%B1/id6770777463"
+        },
+        {
+          "label": "產品使用說明",
+          "url": "https://formosa-building.com.tw/HOW"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-06-22）。產品官網提供使用說明。商店開發者與網站團隊名稱並列。"
+    },
+    {
+      "number": 54,
+      "id": "sunllo-pjm",
+      "name": "Sunllo PJM",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "Syno Compute X Co., Ltd.",
+      "summary": "用公司帳號在 iPhone、iPad 管理工地缺失、日報、驗收與文件。",
+      "description": "",
+      "features": [
+        "在平面圖標記缺失與照片位置，記錄改善前後照片、日報及逐項驗收結果。",
+        "工具箱會議可簽到、手寫簽名；現場紀錄可先離線保存，恢復連線後上傳。",
+        "iPad 另提供文件管理、時程表及報表功能；需要公司的 PJM 帳號登入。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/sunllo-pjm.html",
+      "official_url": "https://pjm.sunllo.io",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/sunllo-pjm/id6833413942"
+        },
+        {
+          "label": "產品官網",
+          "url": "https://pjm.sunllo.io"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-12 查核台灣 App Store 版本 1.4.1。商店標示免費下載，但公司 PJM 服務費用未公開；未將下載免費視為整套服務免費。"
+    },
+    {
+      "number": 55,
+      "id": "heybangshou",
+      "name": "嘿幫手",
+      "category": "工班派工",
+      "stage": "正式產品",
+      "developer": "嘿幫手產品團隊",
+      "summary": "用店家的 LINE 官方帳號接收水電案件，在管理介面整理報價、施工照片、派工和收款。",
+      "description": "",
+      "features": [
+        "依價目表開報價，追加報價可保留版本。",
+        "客戶可由連結查看及同意報價。",
+        "師傅查看指派給自己的案件，填寫到場、完工及收款進度。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/heybangshou.html",
+      "official_url": "https://heybangshou.com/plumbing",
+      "sources": [
+        {
+          "label": "官網｜水電業",
+          "url": "https://heybangshou.com/plumbing"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。客戶聯絡用 LINE 官方帳號，派工與進度管理有自己的操作介面。"
+    },
+    {
+      "number": 56,
+      "id": "litron-fieldgo",
+      "name": "FieldGo",
+      "category": "工班派工",
+      "stage": "正式產品",
+      "developer": "立創光電",
+      "summary": "處理巡檢、維修與外勤派單的工單管理工具。",
+      "description": "",
+      "features": [
+        "可記錄現場定位、照片及客戶簽名。",
+        "依工單填寫使用零件與處理結果。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/litron-fieldgo.html",
+      "official_url": "https://bubbletown.tw/ai/services/litron-fieldgo",
+      "sources": [
+        {
+          "label": "供應商服務頁",
+          "url": "https://bubbletown.tw/ai/services/litron-fieldgo"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。來源為台灣供應商的公開服務頁。部署與費用需洽廠商。"
+    },
+    {
+      "number": 57,
+      "id": "aep-engineering",
+      "name": "AEP 工程管理",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "陳祁蔚／AEP",
+      "summary": "把估價、合約及施工進度回報放進一個網站工作流程。",
+      "description": "",
+      "features": [
+        "估價可透過語音輸入。",
+        "串接合約與工程工作回報。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/aep-engineering.html",
+      "official_url": "https://app.aep.tw/",
+      "sources": [
+        {
+          "label": "產品官網",
+          "url": "https://app.aep.tw/"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。依產品網站整理。語音辨識及輸出的編輯方式待實測。"
+    },
+    {
+      "number": 58,
+      "id": "order-secretary",
+      "name": "訂單秘書",
+      "category": "工班派工",
+      "stage": "正式產品",
+      "developer": "Structaly",
+      "summary": "協助水電材料行及五金供應商整理從 LINE 收到的叫料訊息。",
+      "description": "",
+      "features": [
+        "將訊息拆成品項與數量。",
+        "可用別名辨識對應品項。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/order-secretary.html",
+      "official_url": "https://structaly.com/trades/hardware",
+      "sources": [
+        {
+          "label": "產品官網｜五金與水電材料行",
+          "url": "https://structaly.com/trades/hardware"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。官網有試用入口。缺漏欄位如何處理待實測。"
+    },
+    {
+      "number": 59,
+      "id": "nplus-workers",
+      "name": "N+workers",
+      "category": "工班派工",
+      "stage": "正式產品",
+      "developer": "恩加斯達國際",
+      "summary": "工程用工媒合平台，提供工班需求刊登、到場打卡及薪資管理流程。",
+      "description": "",
+      "features": [
+        "雇主可登記事件與需求，工作者接取外勤工作。",
+        "可依定位打卡並保留薪資資訊。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/nplus-workers.html",
+      "official_url": "https://workers.nplusstar.ai/",
+      "sources": [
+        {
+          "label": "產品官網",
+          "url": "https://workers.nplusstar.ai/"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。實際媒合與代收付方式依平台規則。"
+    },
+    {
+      "number": 60,
+      "id": "crsc-site-log",
+      "name": "昶睿 Site Log",
+      "category": "施工日誌",
+      "stage": "測試中",
+      "developer": "昶睿系統",
+      "summary": "在瀏覽器輸入或口述施工資訊，整理成欄位化的日誌。",
+      "description": "",
+      "features": [
+        "將口述內容拆進施工日誌欄位。",
+        "對必填缺漏提示補填，並提供簽署流程。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/crsc-site-log.html",
+      "official_url": "https://crsc.com.tw/services/ai-agent/",
+      "sources": [
+        {
+          "label": "官網｜工程場域 AI 代理",
+          "url": "https://crsc.com.tw/services/ai-agent/"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。官方頁面公開試用申請。實際支援的表單版本待確認。"
+    },
+    {
+      "number": 61,
+      "id": "arkiteki-pm",
+      "name": "ArkiTeki PM",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "ArkiTeki 產品團隊",
+      "summary": "由建築業工作流程出發，整理專案、任務與協作資訊。",
+      "description": "",
+      "features": [
+        "集中檢視專案任務及進度。",
+        "同一品牌另外提供建築法規查詢。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/arkiteki-pm.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "專案管理",
+          "url": "https://arkiteki.com/pm"
+        },
+        {
+          "label": "建築法規資料庫",
+          "url": "https://arkiteki.com/faq"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。官網有公開產品頁。與法規資料庫同品牌、功能入口不同。"
+    },
+    {
+      "number": 62,
+      "id": "arkiteki-regulations",
+      "name": "ArkiTeki 建築法規資料庫",
+      "category": "工程法規",
+      "stage": "正式產品",
+      "developer": "ArkiTeki 產品團隊",
+      "summary": "依台灣建築法規的實務問題查找解答與相關條文。",
+      "description": "",
+      "features": [
+        "以常見建築問題作為入口。",
+        "供查詢規範及建築工作常見疑問。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/arkiteki-regulations.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "建築法規資料庫",
+          "url": "https://arkiteki.com/faq"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。與 ArkiTeki PM 同品牌，這裡記的是獨立的法規查詢入口。"
+    },
+    {
+      "number": 63,
+      "id": "engineering-academy-log",
+      "name": "營造學院｜施工日誌",
+      "category": "施工日誌",
+      "stage": "正式產品",
+      "developer": "營造學院",
+      "summary": "用 Excel VBA 協助填寫台灣公共工程施工日誌。",
+      "description": "",
+      "features": [
+        "在 Excel 依公共工程日誌格式填寫。",
+        "可讀取工程進度相關資料，供日誌整理使用。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/engineering-academy-log.html",
+      "official_url": "https://school.engineeringlifetw.com/courses/construction-log",
+      "sources": [
+        {
+          "label": "工具介紹",
+          "url": "https://school.engineeringlifetw.com/courses/construction-log"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。公開頁面列出工具和使用方式，操作環境為 Excel。"
+    },
+    {
+      "number": 64,
+      "id": "engineering-academy-photo",
+      "name": "營造學院｜照片黏貼工具",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "營造學院",
+      "summary": "在 Word 內批次貼入工程照片，協助整理施工照片表。",
+      "description": "",
+      "features": [
+        "以 Word 巨集批次處理照片。",
+        "可用於工程照片表格的排版。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/engineering-academy-photo.html",
+      "official_url": "https://school.engineeringlifetw.com/courses/photo-paste",
+      "sources": [
+        {
+          "label": "工具介紹",
+          "url": "https://school.engineeringlifetw.com/courses/photo-paste"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。公開頁面有使用說明，工具在桌面版 Word 執行。"
+    },
+    {
+      "number": 65,
+      "id": "servicejdc",
+      "name": "外勤筋斗雲",
+      "category": "工班派工",
+      "stage": "正式產品",
+      "developer": "三商電腦",
+      "summary": "派發維修與外勤服務工單，讓到場人員回填工作紀錄。",
+      "description": "",
+      "features": [
+        "現場人員接單並回填處理結果。",
+        "支援照片等工單紀錄。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/servicejdc.html",
+      "official_url": "https://www.servicejdc.com/successcase-zhi-bang.html",
+      "sources": [
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=zh-TW&id=com.mds.servicejdc.app"
+        },
+        {
+          "label": "官網應用案例",
+          "url": "https://www.servicejdc.com/successcase-zhi-bang.html"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。Google Play 有產品頁，官網列出台灣外勤應用案例。"
+    },
+    {
+      "number": 66,
+      "id": "goingnet-facility",
+      "name": "國霖機電｜維保服務",
+      "category": "巡檢驗收",
+      "stage": "正式產品",
+      "developer": "國霖機電",
+      "summary": "用於社區與建物機電設備維護服務，供客戶查詢維護資訊。",
+      "description": "",
+      "features": [
+        "服務涵蓋建物設備維保。",
+        "客戶可透過服務入口或 App 連結維護作業。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/goingnet-facility.html",
+      "official_url": "https://www.goingnet.com.tw/home/index?lang=zh",
+      "sources": [
+        {
+          "label": "公司官網",
+          "url": "https://www.goingnet.com.tw/home/index?lang=zh"
+        },
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=tw.com.goingnet.goingapp"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。有台灣公司官網及商店資料，使用資格依維保服務安排。"
+    },
+    {
+      "number": 67,
+      "id": "hank-ai-construction-log",
+      "name": "Hank Lin｜AI 代理人施工日誌彙整",
+      "category": "施工日誌",
+      "stage": "社群線索",
+      "developer": "Hank Lin",
+      "summary": "文章稱：用 AI 代理人從多張施工日誌工作表取出欄位，先集中到中繼表，供人工核對後帶入標準日誌。",
+      "description": "",
+      "features": [
+        "中繼表保留來源工作表，並可標出需人工確認的資料。",
+        "核對後以試算表公式將資料帶入日誌。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/hank-ai-construction-log.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "作者原文",
+          "url": "https://www.hanksvba.com/posts/148859960/"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。作者文章為流程示範。公開下載或上架狀態待查。"
+    },
+    {
+      "number": 68,
+      "id": "site-one-hand-log",
+      "name": "工地一手記",
+      "category": "巡檢驗收",
+      "stage": "正式產品",
+      "developer": "Hung KAILI",
+      "summary": "在現場填自主檢查表、施工日誌及缺失改善紀錄。",
+      "description": "",
+      "features": [
+        "從 Excel 匯入依合約與核定圖說整理的檢查標準，逐項勾選並附照片。",
+        "不合格可建立缺失單，記協力廠商、改善期限及複查結果。",
+        "日誌可記天氣、出工人數與工項，報表可匯出 Word、PDF 或 Excel。"
+      ],
+      "price": "3 天免費試用；30 天 NT$999、90 天 NT$2,500、180 天 NT$4,590（使用權一次付清，不自動續訂）",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/site-one-hand-log.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/id6838951373"
+        },
+        {
+          "label": "LINE｜Android 封閉測試",
+          "url": "https://openchat.line.me/tw/cover/dDS27Y0pUCN1JO7RCT7xp8tFMClaMNx8Fv75AtcucoVFDEddXbcMYnGMdxQ"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-13 查核台灣 App Store。App 免費下載不代表完整功能免費；3 天試用及使用權價格以 App Store 為準。Android 另有台灣 LINE 社群的封閉測試入口。開發者所在地待確認。"
+    },
+    {
+      "number": 69,
+      "id": "muse-cam",
+      "name": "Muse Cam",
+      "category": "工地影像",
+      "stage": "社群線索",
+      "developer": "林敬謙／繆思雅集",
+      "summary": "文章稱：作者用 AI 開發工程相機，透過 GPS 對應案場，把施工照片整理成工作日誌。工具目前供公司內部使用。",
+      "description": "",
+      "features": [
+        "照片自動加入時間、拍攝者及公司標誌，有浮水印和無浮水印各留一份。",
+        "依案場分類照片並做兩份雲端備份，業主可查看自己的工程相簿。",
+        "AI 先產生日誌，由人員核對後再以 LINE 發給業主。",
+        "可產出 PDF，結案後彙整成冊。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/muse-cam.html",
+      "official_url": "https://www.muse-aristo.com.tw/article.php?cid=135&lang=tw&tb=3",
+      "sources": [
+        {
+          "label": "Threads 作者原文",
+          "url": "https://www.threads.com/@yichenlin1517/post/Dghd76JEo3F"
+        },
+        {
+          "label": "公司官網｜作者介紹",
+          "url": "https://www.muse-aristo.com.tw/article.php?cid=135&lang=tw&tb=3"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。功能與使用範圍依作者原文，貼文稱暫不開放下載。"
+    },
+    {
+      "number": 70,
+      "id": "cityglow-bid-fit",
+      "name": "城光｜政府標案履約能力檢測",
+      "category": "投標與預算",
+      "stage": "社群線索",
+      "developer": "城光顧問公司／Threads @ctiy_glow",
+      "summary": "文章稱：輸入公司基本履約能力和有意投的標案，工具會提供初步檢測。",
+      "description": "",
+      "features": [],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/cityglow-bid-fit.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者原文",
+          "url": "https://www.threads.com/@ctiy_glow/post/DaMvr3IEbLf"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。貼文招募首批使用者。評估項目、檢測方法及公開入口待查。"
+    },
+    {
+      "number": 71,
+      "id": "genbalog",
+      "name": "Genbalog",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "YANGLI CHEN",
+      "summary": "將工地照片分成施工前、中、後等區段，標註後輸出 A4 PDF。",
+      "description": "",
+      "features": [
+        "可記錄拍攝時間與 GPS，並加上文字、箭頭或圈選。",
+        "照片可依範本分類。報表可在離線環境生成，再透過 LINE 或其他方式分享。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/genbalog.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/genbalog-%E5%B7%A5%E5%9C%B0%E7%85%A7%E7%89%87%E8%BD%89pdf%E5%B7%A5%E7%A8%8B%E5%A0%B1%E5%91%8A%E6%9B%B8/id6770864162"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。台灣 App Store 已上架。台灣商店提供繁中說明。開發者所在地與對台灣工程業的專門支援待確認。"
+    },
+    {
+      "number": 72,
+      "id": "engineering-assistant",
+      "name": "工程助手",
+      "category": "案場管理",
+      "stage": "社群線索",
+      "developer": "Tang Siao Pang／Threads @darter321242",
+      "summary": "文章稱：工具可整理施工前、中、後照片，追蹤施工進度，也能記錄日誌、人員分工與材料庫存。",
+      "description": "",
+      "features": [
+        "每日相簿可按日期整理照片。",
+        "貼文列出 PDF、Word 和 Excel 三種匯出格式。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/engineering-assistant.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者原文",
+          "url": "https://www.threads.com/@darter321242/post/DeHFCGEk6er"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。作者的 2026-10-05 貼文稱當時在 Google Play 封閉測試。公開上架和台灣關聯待確認。"
+    },
+    {
+      "number": 73,
+      "id": "site-survey-assistant",
+      "name": "現勘特助",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "YU-CHUAN CHEN",
+      "summary": "按地址與樓層整理工程現勘照片，附量測結果和平面圖。",
+      "description": "",
+      "features": [
+        "照片可帶案號、地址、樓層及經緯度，另存無浮水印原圖。",
+        "支援機型可用 AR 量測，具光達的機型可輔助描牆。",
+        "可輸出 PDF、Word 照片報告和 CSV 量測資料。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/site-survey-assistant.html",
+      "official_url": "https://hengyuegit.github.io/hyec-app-site/",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/%E7%8F%BE%E5%8B%98%E7%89%B9%E5%8A%A9/id6809495776"
+        },
+        {
+          "label": "開發者支援頁",
+          "url": "https://hengyuegit.github.io/hyec-app-site/"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。台灣 App Store 已上架。公開資料列有繁中介面及新台幣方案。開發者所在地及台灣場域案例待確認。"
+    },
+    {
+      "number": 74,
+      "id": "inspection-plus",
+      "name": "屋檢Plus",
+      "category": "巡檢驗收",
+      "stage": "正式產品",
+      "developer": "潮宇智能科技有限公司／Tideverse",
+      "summary": "按空間和檢查項目記錄驗屋缺失，產出報告並追蹤複驗。",
+      "description": "",
+      "features": [
+        "現場可離線拍照、畫記和記錄缺失，連線後同步。",
+        "可用自家品牌版型出報告，並依案件權限提供屋主查看。",
+        "可帶出前次缺失進行複驗。相容機型可用 LiDAR 量測現場。"
+      ],
+      "price": "標準報告免費且不限份數；報告點數 5 點 NT$490、20 點 NT$1,690（App 內購買）",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/inspection-plus.html",
+      "official_url": "https://inspectionplus.tideverse.com.tw/",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/%E5%B1%8B%E6%AA%A2plus-%E9%A9%97%E5%B1%8B%E5%A0%B1%E5%91%8A-app/id6818948948"
+        },
+        {
+          "label": "產品官網",
+          "url": "https://inspectionplus.tideverse.com.tw/"
+        },
+        {
+          "label": "官方隱私權政策",
+          "url": "https://inspectionplus.tideverse.com.tw/privacy/"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-15 查核台灣 App Store 版本 1.0.25。商店明列標準報告免費且不限份數，專業報告、AI 報告檢查等付費功能依檢驗紀錄筆數計費；內購標示 5 點 NT$490、20 點 NT$1,690。功能依官方說明，尚未實測。官方隱私權政策列出潮宇智能科技有限公司的台灣統編與新北市營業地址。"
+    },
+    {
+      "number": 75,
+      "id": "daily-report",
+      "name": "Daily Report 施工日報表",
+      "category": "施工日誌",
+      "stage": "正式產品",
+      "developer": "Chien Hsun Hung",
+      "summary": "填寫人力、工項、材料與機具，整理現場照片並輸出施工日報。",
+      "description": "",
+      "features": [
+        "自動累計數量，可對照片及附件調整順序並輸出 A4 PDF。",
+        "Pro 方案列出群組草稿共享、依派任單號統計及 CSV 匯出。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/daily-report.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/daily-report-%E6%96%BD%E5%B7%A5%E6%97%A5%E5%A0%B1%E8%A1%A8/id6793359158"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-08 查核。台灣 App Store 已上架。台灣商店有上架。特定公共工程機關表單適用性與開發者所在地待確認。"
+    },
+    {
+      "number": 76,
+      "id": "qw-site-safety",
+      "name": "工地安全管理",
+      "category": "巡檢驗收",
+      "stage": "正式產品",
+      "developer": "品智(Q&W-wcj)；Google Play 開發者地址在台北",
+      "summary": "查看工地人員進出與現場人數，回報待改善及違規照片。",
+      "description": "Android App；商店頁可查看，帳號申請與實際服務範圍待確認。",
+      "features": [
+        "查看人員清單、進出刷卡紀錄，以及現場各工種人數。",
+        "拍攝待改善、已改善或違規佐證照片，回傳後端伺服器。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/qw-site-safety.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=air.cssm&hl=zh_TW"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-16 查核 Google Play 上架頁；功能依商店開發者說明，尚未實測。商店未公開標示整套服務費用。"
+    },
+    {
+      "number": 77,
+      "id": "tycg-site-inspection",
+      "name": "工地巡檢雲",
+      "category": "巡檢驗收",
+      "stage": "正式產品",
+      "developer": "桃園市政府新建工程處",
+      "summary": "在工地拍照、填寫施工安全狀況，將巡檢結果回報辦公室。",
+      "description": "Android、iPhone 與 iPad App；使用權限與實際操作流程尚未實測。",
+      "features": [
+        "現場拍照與施工安全狀況回報。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/tycg-site-inspection.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.tycg.insapp&hl=zh_TW"
+        },
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/%E5%B7%A5%E5%9C%B0%E5%B7%A1%E6%AA%A2%E9%9B%B2/id6749057092"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-10 查核 Google Play 與台灣 App Store 上架頁。App Store 標示免費下載；下載是否需特定帳號、整套服務費用與適用工地範圍待確認。"
+    },
+    {
+      "number": 78,
+      "id": "hosega",
+      "name": "HoSeGa 好勢加",
+      "category": "巡檢驗收",
+      "stage": "正式產品",
+      "developer": "hao-en weng（個人開發者；繁體中文市場，開發者國別待確認）",
+      "summary": "離線優先的圖面標記查驗工具，在格局圖上點位標記缺失並產生 Word 報表。",
+      "description": "產品自述：專為營造工程、室內設計、修繕查驗打造的「離線優先、雲端同步」圖面標記管理平台。在格局圖／底圖上點擊建立查驗點位、拍照記錄缺失，之後自動填入自訂 Word 範本產出報表，取代紙本、LINE 群組與破碎照片整理。",
+      "features": [
+        "離線優先（Local-First）：地下室或無收訊工地仍可載入底圖、拍照、點位標記，連線後同步。",
+        "智慧點擊標記：輕觸格局圖任意位置建立圖釘並自動生成流水號，多人協作宣稱不重號。",
+        "快速智慧輸入：內建工程查驗句型，一鍵帶入泥作、水電、油漆、木作等缺失分類。",
+        "現場拍攝或上傳多張輔助視角照片，前端壓縮後非同步上傳。",
+        "跨平台多人即時協作：宣稱網頁版與手機 App 同步，具編輯鎖與防覆蓋機制（網頁版入口待確認）。",
+        "客製化 Word 報表一鍵填充（Web 端）：上傳公司 Word 範本，自動填入缺失描述與照片。",
+        "Google 帳號快速登入（v1.0.1 新增）；商店隱私標籤顯示聯絡資訊、使用者內容、識別碼會與身分連結蒐集。"
+      ],
+      "price": "免費下載；免費版限 1 個專案、15 個查驗點位。專業版訂閱解鎖最高 100 個專案、解除點位限制、多人協作與自定義範本，台灣 App Store 顯示月繳 NT$1,490、年繳 NT$15,900。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/hosega.html",
+      "official_url": "https://mwm.ai/apps/hosega/6772384463",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/id6772384463"
+        },
+        {
+          "label": "隱私政策（商店頁所列）",
+          "url": "https://www.hosegabinkui.com/privacy"
+        },
+        {
+          "label": "App Store 產品資訊彙整（非官方）",
+          "url": "https://mwm.ai/apps/hosega/6772384463"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 查核台灣 App Store 官方頁（版本 1.0.1、2026-06-24 更新，iOS 15.0+，語言僅繁體中文）與 MWM 彙整頁；僅商店頁核實，未實機安裝、未註冊。開發者國別、Android 版、網頁版入口、免費版是否需登入待確認。"
+    },
+    {
+      "number": 79,
+      "id": "chuan-works",
+      "name": "Chuan Works",
+      "category": "巡檢驗收",
+      "stage": "測試中",
+      "developer": "台灣工安從業者個人開發（署名 Chuan，未設立公司）",
+      "summary": "以 Claude Code 開發的工安 AI 工具：照片危害辨識對應法規、會議紀錄與安全通知產生。",
+      "description": "產品自述：台灣工安從業人員以 Claude Code 打造的獨立開發專案（2026 年起、自費、尚未公司化），把工地安全文書——照片危害查核、法規查詢、會議紀錄、安全通知——用 AI 縮短成「分鐘級審閱」；另有每日自動產出的安全事故摘要，引用台灣法規並逐條對照官方條文查核。作者自述每個工具起初是為自己的安全文書需求以 Claude Code 開發，屬有證據的 Vibe Coding 案例。",
+      "features": [
+        "Site Photo Hazard Check（運作中原型）：上傳工地照片，產出危害清單並對應台灣職業安全衛生法規條文，不確定引用標記待查證。",
+        "Meeting Minutes Builder（運作中原型）：安全會議逐字稿轉結構化紀錄（決議、負責人、期限、上次追蹤事項）。",
+        "Safety Notice Writer（使用中）：由條列重點草擬工地群組安全通知。",
+        "Safety Plan Reviewer：檢查職安管理計畫與施工方法說明書的法規缺口與內部矛盾。",
+        "Daily Safety Incident Digest：自動管線讀公開事故新聞，分組去重、區分事實與推論、寫原因與預防步驟，法規條號逐條對官方法規資料庫查核後發布，產出繁體中文工具箱會議海報。",
+        "技術分工揭露：Claude API 讀照片對法規與草擬文件、Claude Code 建置維護 web apps、Claude Team 供小組從業人員測試。"
+      ],
+      "price": "測試中；公開 Digest 免費閱讀，工具價格未公開（待確認）。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/chuan-works.html",
+      "official_url": "https://www.chuanworks.com/",
+      "sources": [
+        {
+          "label": "官網",
+          "url": "https://www.chuanworks.com/"
+        },
+        {
+          "label": "每日事故摘要",
+          "url": "https://www.chuanworks.com/digest/"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 抓取官網首頁與 /digest/ 公開頁全文核實；未註冊、未上傳照片測試原型。Digest 公開頁最後更新顯示 2026-10-08（21 則已發布），與「每日更新」宣稱有落差，現況待確認；工具價格、登入與資料儲存方式、免費 PDF 工具入口待確認。"
+    },
+    {
+      "number": 80,
+      "id": "justsmart-rcm",
+      "name": "智剛 RCM 雲端工程管理系統",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "智剛科技有限公司 Just Smart Technology Co., Ltd.（台灣）",
+      "summary": "雲端工程管理系統，串接估驗計價、物價調整與施工照片紀錄。",
+      "description": "雲端／線上工程管理系統，供營造廠商、監造廠商與業主追蹤工程進度、調度人員與機具、減少工程文書整備不全，並快速輸出工程進度／品質報告。",
+      "features": [
+        "工程進度管理、文件管理與行事曆同步（服務條款所列，服務對象為合作廠商）。",
+        "人員與機具調度、進度追蹤，輸出工程進度／品質報告。",
+        "Google 日曆整合：授權後工程排程、開工檢查、會議通知自動同步至 Google 日曆，解除綁定即停止存取。",
+        "監造計畫書產生器（教學簡報佐證）。",
+        "估驗計價物價調整（2026-12 廠商公告）：自動連動 144 項政府物價指數、自訂扣減設定、Excel 匯出。",
+        "行動施工照片（2026-12 公告）：手機拍照可拖曳資訊白板疊加於現場照片。"
+      ],
+      "price": "價格未公開，需洽廠商（待確認）；服務條款稱提供合作廠商使用。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/justsmart-rcm.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "系統首頁",
+          "url": "https://rcm.justsmart.com.tw"
+        },
+        {
+          "label": "系統功能與目的",
+          "url": "https://rcm.justsmart.com.tw/purpose/"
+        },
+        {
+          "label": "服務條款",
+          "url": "https://rcm.justsmart.com.tw/terms/"
+        },
+        {
+          "label": "隱私權政策",
+          "url": "https://rcm.justsmart.com.tw/privacy/"
+        },
+        {
+          "label": "廠商公開貼文（2026-12-03）",
+          "url": "https://www.facebook.com/justsmartpublic/posts/pfbid02tsdqydQVHNPEzSb5juWqTM68c2guG5zrhk3sHAtbzMqbESh7mnt9RAAiLuNTTmt5l"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 抓取 RCM 公開頁（首頁、/purpose/、/terms/、/privacy/）與廠商 Facebook 2026-12-03 公告；系統需登入，未註冊未登入實測。公開價格、現行行動 App、離線支援、系統版本待確認。"
+    },
+    {
+      "number": 81,
+      "id": "menghua-epm",
+      "name": "孟華 ePM／PMIS 專案管理系統",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "孟華科技股份有限公司 Monmouth Technologies, Inc.（台灣廠商）",
+      "summary": "專案管理資訊系統，整合工程進度、品質圖文、估驗請款與現金流管理。",
+      "description": "ezteamwork 平台上的專案管理系統（PMIS），主打營建工程進度、品質、圖說與財務整合管理，並列新北市立美術館、桃園捷運綠線、桃園機場塔台等公共工程案例。提供雲端租賃（SaaS）與自行建置（On-Premise），並有免費行動 App 供現場回報。",
+      "features": [
+        "八大構面：全貌總覽、任務與文件、時程與進度、表單與報告、人力資源、簽核與通知、風險議題、組織權限。",
+        "AI 功能：自然語言智慧問答、AI 專案摘要、AI 風險報告、一鍵 AI 專案報告、AI 建議分派。",
+        "Word／Excel 檢查表一鍵轉電子表單，電腦／平板／手機現場填寫即時入庫、一鍵出報告。",
+        "時程進度：WBS 分派、要徑／浮時、基準版比對、甘特圖與 S-Curve、Excel／.mpp 整合。",
+        "工程品質／職安：自訂查驗單、檢試驗、缺失改善、監造表單，支援照片附件與行動簽名。",
+        "內建公共工程委員會格式施工日誌範本，可整合詳細價目表自動統計人機料與進度。",
+        "工程財務：估驗計價、採購發包、預算、收支管理。",
+        "圖文版次與送審、收發文／電子公文交換、會議待辦自動指派、驗收缺失與維保管理。"
+      ],
+      "price": "官方未公開金額；有租賃與買斷兩種方案，依工期與人數洽詢。行動 App 免費下載。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/menghua-epm.html",
+      "official_url": "https://web.mt.com.tw/products/epm/",
+      "sources": [
+        {
+          "label": "孟華 ePM 產品頁",
+          "url": "https://web.mt.com.tw/products/epm/"
+        },
+        {
+          "label": "孟華 PMIS 工程管理解決方案",
+          "url": "https://web.mt.com.tw/solutions/epc/"
+        },
+        {
+          "label": "孟華 PMIS 應用文章",
+          "url": "https://web.mt.com.tw/pmis/"
+        },
+        {
+          "label": "ezteamwork 平台頁",
+          "url": "https://web.mt.com.tw/products/ezteamwork/"
+        },
+        {
+          "label": "App Store ezteamwork",
+          "url": "https://apps.apple.com/ca/app/ezteamwork/id6738988062"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 核實官方產品頁（ePM、工程管理解決方案、ezteamwork 平台頁）與 App Store 頁（ezteamwork App v1.0.8、2026-12-07 更新，需搭配後台 9.20）；未註冊登入、未實機操作。離線功能、Android 最新版本待確認。"
+    },
+    {
+      "number": 82,
+      "id": "archi-link",
+      "name": "Archi Link",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "株式会社 Archi Village（Archi Village Inc.，日本東京）",
+      "summary": "日本建設業一站式業務管理 SaaS，整合案件、估價、成本與現場照片紀錄，正切入台灣市場。",
+      "description": "海外產品（日本）：建設業特化 all-in-one 業務管理 SaaS（2023 年推出），對象為工務店、裝修、專業工事與營造廠，將案件／顧客、檔案、估價發注契約請款、原價與經營分析集中於單一雲端平台，現場以手機上傳施工照片、投稿工事日報。2026 年正以台灣為首個海外市場切入，已有台灣企業導入申込，在地化進行中。",
+      "features": [
+        "案件／顧客資訊一元管理、檔案保管、帳票作成、經營分析彙總於單一平台。",
+        "估價書、發注書作成、契約管理、請求書與入金管理。",
+        "原價管理、分析報表、工期表。",
+        "現場手機操作：施工照片上傳、工事日報投稿、照片台帳、職人帳號與權限管理。",
+        "建材資料庫／建材搜尋，製作施工例集、建材目錄與業主提案書。",
+        "施工例資料庫、電子佈告欄、施主資料共享、存取履歷可視化。",
+        "Excel 式操作感編輯案件資料，支援既有系統／Excel 資料移轉。",
+        "官方稱每月數次功能更新；第三方新聞稿提及 AI 圖面功能，細節待確認。"
+      ],
+      "price": "官方未公開金額，洽談 demo 時說明；台灣價格待確認。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/archi-link.html",
+      "official_url": "https://archi-village.com/en/service",
+      "sources": [
+        {
+          "label": "公司產品頁（英）",
+          "url": "https://archi-village.com/en/service"
+        },
+        {
+          "label": "官方 LP",
+          "url": "https://lp.archi-link.jp/"
+        },
+        {
+          "label": "日本數位化補助金工具頁",
+          "url": "https://it-shien.smrj.go.jp/search/tooldetail/?it_tool_numbering=DL06-0050145"
+        },
+        {
+          "label": "官方徵才：台灣 CS",
+          "url": "https://herp.careers/v1/archirecruit/UxOIKMParP6O"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 核實官方 LP、公司英文頁、日本政府補助金登錄頁與官方徵才頁（台灣進出證據：2026-11-30 徵才稱已取得台灣企業導入申込、招募台灣 CS）；未註冊登入、未實機操作。台灣法人狀態、繁中介面上線程度、原生 App 有無、台灣價格待確認。"
+    },
+    {
+      "number": 83,
+      "id": "spiderplus",
+      "name": "SPIDERPLUS（SPIDER+）",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "スパイダープラス株式会社 SpiderPlus & Co.（日本東京）",
+      "summary": "日本施工現場圖面與照片管理 SaaS，平板離線看圖、標記查驗並輸出報表。",
+      "description": "海外產品（日本）：工地現場管理／資訊共享系統，主打圖面與照片管理，圖面登錄伺服器後下載至 iPad／iPhone 攜帶，現場在圖面上加備忘與照片、即時共享，並以 Web 瀏覽器編輯輸出 Excel／PDF 報告。台灣未列入官方展開國家，台灣代理與繁中支援均未查證。",
+      "features": [
+        "圖面管理：大量圖面下載儲存於平板，資料夾＋縮圖檢索，免攜紙本圖面。",
+        "圖面上附加備忘與照片、比例尺量測約略距離。",
+        "照片管理＋電子黑板，照片表單 Excel 輸出、快速產出照片報告。",
+        "備忘／照片輸出 Excel／PDF 報告，圖面照片轉 PDF 可直接寄出。",
+        "即時資訊共享，可與專門工事分包商共享資訊（選項）。",
+        "360° 相機（RICOH THETA）連動、風量測定（選項）。",
+        "新版 SPIDER+（2026-11-17 上線）：離線模式、多人同圖備忘共同編輯自動同步、UI 全面更新；目前僅 iOS，Android 規劃中。"
+      ],
+      "price": "App 免費下載、無內購；服務本身需洽詢報價，官方未公開一律價格。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/spiderplus.html",
+      "official_url": "https://global.spider-plus.com/",
+      "sources": [
+        {
+          "label": "官方全球站",
+          "url": "https://global.spider-plus.com/"
+        },
+        {
+          "label": "官方新聞稿：新版 SPIDER+",
+          "url": "https://en.spiderplus.co.jp/news/news-release/7808/"
+        },
+        {
+          "label": "App Store（iPhone）",
+          "url": "https://apps.apple.com/us/app/spiderplus-for-iphone/id479875792"
+        },
+        {
+          "label": "App Store（iPad）",
+          "url": "https://apps.apple.com/mu/app/spider-plus/id452916601"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 核實官方全球站、官方新聞稿（新版 SPIDER+）與 App Store 條目（iPhone 版 v243401.84.1、2026-11-17 更新，語言英／日／越，無繁體中文）；未註冊登入、未實機操作。官方展開國家不含台灣，台灣代理未查到（僅 2022 年商標註冊）。"
+    },
+    {
+      "number": 84,
+      "id": "photokip",
+      "name": "PhotoKip 工作現場相機",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "CONNECTIONVALUE Inc.（韓國）",
+      "summary": "工作照片與個人圖庫分開管理，資訊板、時間戳、浮水印與照片黏貼表 PDF。",
+      "description": "海外產品（韓國）：工作・現場照片相機 App，將工作照片與個人圖庫分開，拍攝時直接存入指定集合，並加入資訊板、時間戳記或公司 Logo 浮水印；以空間與集合依專案整理，進階版可製作照片黏貼表 PDF／Excel。免註冊、照片主要儲存在裝置本機，支援繁體中文，已在 Threads 投放繁體中文廣告切入台灣市場。",
+      "features": [
+        "工作照片、影片與個人圖庫分開保存，拍攝後直接存入所選集合，集合可再以空間依專案分組。",
+        "資訊板：工程名稱、位置、日期、內容，日期與地址可自動填入；內建一般施工、查驗、材料檢查、缺失改善範本，也可自建。",
+        "時間戳記與 Logo 浮水印（最多儲存 5 個 Logo）；資訊板、時間戳記、浮水印每張照片擇一，舊照片可批次加入並保留原圖。",
+        "匯入既有照片，未分類者先放「未分類」；可匯出至系統圖庫或分享。",
+        "集合鎖定：6 位數密碼，可用 Face ID、指紋或裝置密碼重設。",
+        "照片黏貼表（進階版）：格狀、表格、側邊表格、前後對照版式，A4／Letter、封面、頁碼，輸出 PDF／Excel。",
+        "備註與搜尋：依格狀或日期瀏覽，搜尋備註、集合名稱與說明。",
+        "不需註冊登入，資料存裝置本機，Android 無網路可用；iOS 可選 iCloud 同步（上傳需進階版）。"
+      ],
+      "price": "免費下載；免費版合計可儲存 100 張照片／影片（未分類不計、集合不限）。進階版解鎖無限儲存與照片黏貼表，台灣 App Store 顯示月繳 NT$70、年繳 NT$610、終身 NT$1,460。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/photokip.html",
+      "official_url": "https://www.photokip.app/zh-tw",
+      "sources": [
+        {
+          "label": "官方繁中站",
+          "url": "https://www.photokip.app/zh-tw"
+        },
+        {
+          "label": "繁中隱私政策",
+          "url": "https://www.photokip.app/zh-tw/privacy"
+        },
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/id6779031842"
+        },
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.memvault"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 核實官方繁中站、繁中隱私政策、Google Play 與台灣 App Store 頁（版本 2.2.1、2026-11-30 更新，含廣告，隱私標籤含識別碼追蹤）；未實際安裝測試。台灣專屬表單與客服待確認。"
+    },
+    {
+      "number": 85,
+      "id": "vino-twu",
+      "name": "VINO TWU 施工日誌暨監造報表系統",
+      "category": "施工日誌",
+      "stage": "正式產品",
+      "developer": "Vino｜不正常人類研究中心（Threads @vinoisme）；公司主體待確認",
+      "summary": "施工日誌與監造報表共用契約工項，串接進度、估驗與報表輸出。",
+      "description": "產品自述：以契約工項為核心的工程內業專案管理工具，將施工日誌、監造報表、每日數量、進度、估驗計價與報表輸出串在同一工作流程。每日填報一次即可供日誌與監造報表共用，支援 Excel／PCCES 預算匯入、進度比較、物價調整核對，以及 PDF、Excel 與不含契約單價的業主查看版輸出。同站另介紹施工查驗照片系統與工程預定進度管理系統。",
+      "features": [
+        "契約工項維護一次，數量、進度、估驗與報表共用；每日填報一次，日誌與監造報表共用。",
+        "每日紀錄天氣、人力、機具、材料與重要事項，可接續前一天紀錄。",
+        "匯入 Excel 或 PCCES 預算建立契約工項，核對數量與單價。",
+        "預定與實際進度比較，接續前期估驗，核對物價調整與計價結果。",
+        "檢查報表缺漏後輸出 PDF、Excel 與業主查看版（不含契約單價）。",
+        "查驗照片分施工抽查、自主檢查、取樣、缺失改善，拖拉整理並輸出 Word／PDF（作者影片示範）。",
+        "天氣雨量串接、不同政府機關報表範本（作者影片示範）。"
+      ],
+      "price": "售價待確認；產品站未公開價格，僅照片系統段落說明授權為綁定手機號碼、每組最多 10 台設備，是否適用本系統待確認。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/vino-twu.html",
+      "official_url": "https://vino-twu-software.apt-root-9998.chatgpt.site/",
+      "sources": [
+        {
+          "label": "產品站",
+          "url": "https://vino-twu-software.apt-root-9998.chatgpt.site/"
+        },
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@vinoisme/post/DhA_J5fo4ez"
+        },
+        {
+          "label": "Threads 作者甘特圖貼文",
+          "url": "https://www.threads.com/@vinoisme/post/DhBCUDimBE0"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 實測瀏覽公開產品站（不需登入、未註冊送資料）並核對作者 Threads 產品影片；未取得帳號、未登入實際系統。售價、開發者公司主體、部署平台、離線與資料儲存方式待確認。"
+    },
+    {
+      "number": 86,
+      "id": "liwen-call-work",
+      "name": "客製化叫工工具（Liwen）",
+      "category": "工班派工",
+      "stage": "社群線索",
+      "developer": "Liwen（Threads @wangjie9676）；真實姓名／公司待確認",
+      "summary": "文章稱：承包商自製叫工工具，減少客戶反覆詢問工種、人數、地點與開工時間。",
+      "description": "工程行專用的客製化叫工詢問工具（測試體驗版）。客戶免下載、透過連結選擇工種，填入人數、地點與到場時間後，系統將需求整理成詢問草稿，經工程行自己的 LINE 帳號送出，減少來回追問。工種、計價方式與表單欄位可依各工程行需求客製。",
+      "features": [
+        "客戶選擇工種，填入人數、案場地點與到場／開始時間。",
+        "需求彙整成詢問草稿，透過工程行自己的 LINE 帳號送出。",
+        "工種、計價與表單欄位可依各工程行業務客製。",
+        "測試版不實際送出訊息、不派工、不收費。"
+      ],
+      "price": "測試體驗版不收費；正式客製費用待確認。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/liwen-call-work.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@wangjie9676/post/Dg-FoOEjIeY"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 僅核實作者 Threads 貼文（2026-12-15 發布）；未取得示範連結實際操作，未找到官網、商店頁或其他公開貼文。正式產品名稱、開放購買狀態、平台形式、登入與資料儲存方式、正式價格待確認。"
+    },
+    {
+      "number": 87,
+      "id": "civilcost",
+      "name": "築帳通 CivilCost",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "個人開發者「芝芝」（Threads @annalove0208）；登記地待確認",
+      "summary": "土木營造成本與進度控管網頁工具：進料記帳、S-Curve 進度與請款產值計算。",
+      "description": "產品自述：專為土木營造老闆與工地主任打造的網頁版成本與進度控管工具，取代紙本與 Excel，工地進料記帳、工期進度（S-Curve）、請款產值一鍵掌控，手機拍送貨單雲端存證並可打包 ZIP 下載。作者自述為在工地工作的伴侶開發，2026-12-06 起公開推廣免費試用。",
+      "features": [
+        "主／次要工項管理，次要子項目收合展開、拖曳排序、安插臨時工項（PRO）。",
+        "自動繪製預計 vs. 實際 S-Curve 雙曲線，全案工期倒數看板。",
+        "現場進料統計：鋼筋、混凝土、油漆數量快速登記自動累計。",
+        "送貨單手機拍照雲端存證，PRO 可一鍵批次打包 ZIP 下載。",
+        "匯出原生 .xlsx 進度報表與施工工作狀況日誌（PRO 完整版）。",
+        "合約產值即時試算：依完工比例換算產值、扣除訂金與 10% 保留款。",
+        "Google Firebase 雲端儲存＋單一裝置登入保護，手機／電腦同步；核心功能需註冊登入。"
+      ],
+      "price": "免費體驗版 NT$0：限 1 案場、進料記帳 20 筆、CSV 匯出前 10 筆。PRO NT$490／月：多案場、無上限記帳與送貨單存證、ZIP 打包、拖曳排序與完整 .xlsx 匯出。付費方式與年繳折扣待確認。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/civilcost.html",
+      "official_url": "https://anna850208.github.io/construction-cost-tracker/",
+      "sources": [
+        {
+          "label": "產品站",
+          "url": "https://anna850208.github.io/construction-cost-tracker/"
+        },
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@annalove0208/post/DgmJnOTETG3"
+        },
+        {
+          "label": "Threads 貼文（2026-12-10）",
+          "url": "https://www.threads.com/@annalove0208/post/DgwaRJfkSGn"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 抓取官網首頁核實功能與方案；未註冊登入，登入後介面與付費流程未實測。App 商店查無同名 App；付費方式與離線功能待確認。"
+    },
+    {
+      "number": 88,
+      "id": "taskgo",
+      "name": "TaskGo 匠管",
+      "category": "工班派工",
+      "stage": "正式產品",
+      "developer": "匠管股份有限公司 Inforcraft（台灣，2024 年設立於台北）",
+      "summary": "工班派工與施工回報平台，整合 LINE Bot、照片紀錄與進度管理。",
+      "description": "工程／工班數位管理平台，主打簡單、即時、透明：管理端用 Web 後台派工排程、管成本與報價，現場師傅免裝 App、直接在 LINE 裡打卡、拍照回報、電子簽名與請款，另有「點工Go」全台點工媒合地圖。2026 年 1 月正式上線（產品自述）。",
+      "features": [
+        "派工行事曆：視覺化排程、拖拉派工、人員工作量查看、派工衝突自動偵測。",
+        "LINE Bot 整合：任務推播、打卡、拍照回報、電子簽名、請假、請款都在 LINE 內完成。",
+        "AI 智能派工與估價：AI 生成任務描述／工時預估、案場照片辨識工項產生報價單（AI 模組）。",
+        "成本與財務管理：即時成本追蹤、預算對比、供應商報價、財務報表 Excel／PDF 匯出（進階模組）。",
+        "報價系統：AI 解析報價單、工項庫、一鍵生成報價，客戶線上確認簽名。",
+        "地理定位：員工位置追蹤、打卡定位驗證、台灣縣市專案地圖。",
+        "業主查看模組：即時查看進度、LINE Bot 查詢（按人數計費）。",
+        "點工Go 媒合：地圖依工種／區域／日期找已審核點工，派工後浮水印照片＋簽名留存。"
+      ],
+      "price": "模組化年租：基礎模組 NT$13,680／年、進階 NT$11,400／年、AI 進階 NT$9,120／年、客戶查看模組 NT$3,420／年（按人數）、員工 LINE Bot NT$899／人／年。免費試用天數官網（14 天）與 Threads／報導（30 天）不一致，待確認。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/taskgo.html",
+      "official_url": "https://dev.taskgo.com.tw/",
+      "sources": [
+        {
+          "label": "官網",
+          "url": "https://dev.taskgo.com.tw/"
+        },
+        {
+          "label": "價格頁",
+          "url": "https://dev.taskgo.com.tw/pricing"
+        },
+        {
+          "label": "公開報導（2025-10-21）",
+          "url": "https://wantrich.chinatimes.com/news/20251021900576-420501"
+        },
+        {
+          "label": "Threads 廠商貼文",
+          "url": "https://www.threads.com/@inforcraft_/post/DhFwmXfGxDU"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 抓取官網與價格頁核實模組定價及公司登記資料；未註冊試用，登入後功能未實測，官網「模擬操作」僅抓到範例文字。App 商店查無匠管 TaskGo（同名 App 為哥倫比亞公司，無關）；離線可用性待確認。"
+    },
+    {
+      "number": 89,
+      "id": "guagua-crew",
+      "name": "呱呱工班系統",
+      "category": "工班派工",
+      "stage": "正式產品",
+      "developer": "呱呱工具箱團隊（台灣；公司登記資訊待確認）",
+      "summary": "水電、裝修工班派工排班與報價工具，撞班自動提醒、成本利潤僅老闆可見。",
+      "description": "給水電、裝修等小工班老闆用的手機派工系統：派工排班、點菜式報價、案場管理一次搞定，師傅綁進案場只看自己的工作，到場／完工／照片直接回報，老闆隨時看進度與成本（成本利潤僅老闆可見）。2026-12-08 大升級新增報價管理、對帳管理、收入報表與員工薪資。",
+      "features": [
+        "派工＋排班行事曆：今日派工一覽，同師傅撞班自動警告。",
+        "案場分頁：客戶、地址、施工內容、日期、人力、材料、廠商、進度照片一頁看完，地址一鍵 Google 導航。",
+        "點菜式報價：常用工項一點就加、可附照片，自動加總，成本／利潤僅老闆可見，報價單可附匯款資料。",
+        "師傅回報：綁定案場只看自己的工作，到場、完工、現場照片直接回報。",
+        "報價管理、對帳管理、收入報表、員工薪資（2026-12-08 新增）。",
+        "案場分已完成／未完成，刪除後垃圾桶 30 天內可還原。",
+        "會員額度 1 個工班、照片 300 張；資料雲端儲存、每日自動備份。"
+      ],
+      "price": "NT$199／月（單買或全工具會員早鳥價，早鳥至 2027-01-31，正式價 NT$599／月）；新工班免費試用 3 天，經 LINE 領取與開通。開通後不接受取消或退款，到期停用、雲端資料保留 30 天。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/guagua-crew.html",
+      "official_url": "https://guagua.happiness888.com.tw/",
+      "sources": [
+        {
+          "label": "產品站",
+          "url": "https://guagua.happiness888.com.tw/"
+        },
+        {
+          "label": "更新日誌",
+          "url": "https://guagua.happiness888.com.tw/changelog"
+        },
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@guaguatoolbox/post/DgzxryqD_fd"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 抓取官網與更新日誌核實功能、價格與會員額度；未加 LINE 領試用，系統內介面僅依官方宣傳影片描述，未實測。開發公司登記資訊、登入方式、離線可用性待確認。"
+    },
+    {
+      "number": 90,
+      "id": "avocado-toolbox",
+      "name": "酪梨營造工具箱",
+      "category": "案場管理",
+      "stage": "社群線索",
+      "developer": "周柏駪（Threads @chrislove866）個人開發",
+      "summary": "文章稱：可離線使用的工地行動工具，個人開發者以 AI 協助開發、免費提供。",
+      "description": "作者自述：個人開發的營造現場工具，可離線使用、目前免費，持續修正備份與安全性問題。2026-12-12 更新重點在照片分段備份、選擇性備份、容量警告、檔案大小限制與匯入安全；公開貼文未列出完整工具清單、平台或下載方式。作者稱上營造學院課程後開始開發、一人開發無贊助。",
+      "features": [
+        "離線使用（作者自述；離線範圍待確認）。",
+        "照片備份：分段／增量上傳、可手動選擇備份項目、操作確認提示（2026-12-12 更新）。",
+        "備份提醒與容量警告：超過 7 天未備份提醒，儲存空間 80% 與 95% 警告。",
+        "檔案大小限制：照片單檔上限 5 MB、平面圖單檔上限 40 MB。",
+        "匯入與資料合併安全檢查、備份保留機制改善。"
+      ],
+      "price": "目前免費（作者 2026-12-12 公告）；未來是否收費待確認。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/avocado-toolbox.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@chrislove866/post/Dg4Djj3gX8h"
+        },
+        {
+          "label": "Facebook 同步公告",
+          "url": "https://www.facebook.com/bo.shen.jhou/posts/pfbid0AUzh2FGnF9wsqBCUFY2VWSxwNRGBtYy9gduXR61hd43ewBtmCtacpAPdC19awUwKl"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 僅依作者 Threads 與 Facebook 2026-12-12 更新公告核實；未找到官網、App 商店頁、公開下載方式或完整功能清單，未安裝實測。平台、登入方式、離線範圍與核心工具內容待確認。"
+    },
+    {
+      "number": 91,
+      "id": "roomdreaming-paipai",
+      "name": "案場拍拍",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "夢建科技股份有限公司 RoomDreaming（台灣，2024 年成立）",
+      "summary": "LINE 工程管理工具：師傅照常傳群組，AI 自動備份工程照片並照案子分類。",
+      "description": "產品自述：LINE 工程管理工具，給建材廠商、裝修、統包、水電與工班團隊使用。師傅照常在既有 LINE 群組傳照片、影片與檔案，系統自動備份並依案件分類；公司成員以 LINE 登入管理案件相簿、照片標注、待辦與進度，並以 LINE 進度卡分享給業主。協力師傅免費且不限人數，只看得到受邀案件。",
+      "features": [
+        "LINE 群組自動收檔：官方帳號加入群組並綁定案件後，新照片、影片、檔案自動備份雲端歸入案件，AI 依對話判斷案件，歸錯可改；師傅不需加好友或下載 App。",
+        "限制：官方帳號加入前傳的照片、LINE 相簿與記事本收不到，舊照片需多選上傳。",
+        "高清拍照：在群組 @案場拍拍 點「高清拍照」，避免 LINE 壓縮。",
+        "案件相簿與施工階段：現況／施工中／完工驗收拍照，記錄時間、拍攝者與地點，可篩選與搜尋。",
+        "照片標注尺寸、產品型號與型錄產品。",
+        "待辦指派與 LINE 到期提醒，可設定拍照回報才算完成。",
+        "業主以 LINE 進度卡或相簿連結查看，不需登入，內部訊息與待辦不分享。",
+        "協力成員免費不限人數，只看受邀案件，看不到報價與業主電話；結案一鍵移出。",
+        "無訊號拍照先存手機，恢復網路自動補傳。",
+        "團隊以上方案可自動備份至公司 Google 雲端硬碟（案件一資料夾，標注照片存原圖）。"
+      ],
+      "price": "免費版 NT$0（1 位公司成員、5 案件、200 張照片）。個人 NT$833／月（年繳 NT$10,000／年）、團隊 NT$1,250／月（年繳 NT$15,000／年）、門市 NT$5,250／月（年繳 NT$63,000／年）、企業洽談；以上為官網預設 1 位公司成員顯示金額，多人計費公式待確認。邀請同事自動開始 14 天團隊試用。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/roomdreaming-paipai.html",
+      "official_url": "https://www.roomdreaming.com/paipai",
+      "sources": [
+        {
+          "label": "官方產品頁",
+          "url": "https://www.roomdreaming.com/paipai"
+        },
+        {
+          "label": "LINE 群組功能頁",
+          "url": "https://www.roomdreaming.com/paipai/features/line-group"
+        },
+        {
+          "label": "施工照片功能頁",
+          "url": "https://www.roomdreaming.com/paipai/features/photos"
+        },
+        {
+          "label": "Google 雲端備份（官方文章）",
+          "url": "https://www.roomdreaming.com/resources/blog/line-group-photos-google-drive"
+        },
+        {
+          "label": "Threads 廠商貼文",
+          "url": "https://www.threads.com/@roomdreaming.paipai/post/Dgz3uTgkdMJ"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 依官網產品頁、LINE 群組與施工照片功能頁、Google 雲端備份官方文章核實；未註冊、未登入、未實際加入 LINE 群組或連結 Google 雲端測試。多人計費公式待確認；App 商店未查得相符頁面，與官網「不用下載 App」定位一致。"
+    },
+    {
+      "number": 92,
+      "id": "site-measure-app",
+      "name": "現場丈量 App（世杰）",
+      "category": "工程計算",
+      "stage": "社群線索",
+      "developer": "世杰（Threads @happysj0416）個人自製，使用 Muse 開發",
+      "summary": "文章稱：以 Muse 自製的現場丈量 App，在照片上標示牆面寬度與深度尺寸。",
+      "description": "作者自述以 Muse 在一個下午自製的丈量工具示範，屬有證據的 Vibe Coding 案例：拍攝現場照片並直接標注牆面與柱體尺寸，一鍵轉成數位平面圖，再把櫃體模型放入量測空間以 3D 檢視配置。公開貼文未提供下載、平台或價格資訊，現階段屬個人自製示範。",
+      "features": [
+        "照片標注尺寸：尺寸線標示牆寬、深度與柱寬（示範含左柱寬 35 cm、整面牆寬 210 cm）。",
+        "一鍵轉平面圖：丈量資料轉數位平面圖，顯示整體尺寸與柱體細節。",
+        "櫃體 3D 配置：在量測空間加入櫃體模型，檢視擺放與尺寸，示範含櫃門與抽屜控制。"
+      ],
+      "price": "待確認；公開貼文未提及售價或公開下載。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/site-measure-app.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@happysj0416/post/DhAUP41mPPk"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-19 僅依作者 2026-12-16 Threads 示範貼文核實；未找到官網、App 商店頁、公開下載／試用連結或其他更新紀錄，未安裝實測。平台、價格、登入、離線、匯出與量測精度待確認。"
+    },
+    {
+      "number": 93,
+      "id": "ken-site-ai-safety-bot",
+      "name": "Ken's Site AI 職安危害辨識 Bot",
+      "category": "巡檢驗收",
+      "stage": "測試中",
+      "developer": "Ken Wang（Threads @ken_wang54）；工地主任個人開發，公司主體待確認",
+      "summary": "LINE Bot 工地照片危害辨識：上傳現場照片，回傳危害項目、紅黃綠嚴重程度、法規對應與改善建議。",
+      "description": "產品自述：AI 不是取代巡檢，是多一雙眼睛。作者為工地主任，自行開發 LINE Bot 分析上傳的工地照片，回傳辨識到的危害、嚴重程度（紅／黃／綠）、法規對應與改善建議；作者說明 AI 對照片中明顯缺失辨識較佳，無法判斷內部結構問題、即時作業狀況或取代人員判斷，傳統巡檢仍有必要。貼文圖卡標示正在工地現場測試。",
+      "features": [
+        "以 LINE 上傳工地照片進行 AI 危害辨識。",
+        "回傳危害項目與紅／黃／綠嚴重程度分級。",
+        "附法規對應與改善建議。",
+        "作者自述限制：僅能辨識照片可見的明顯缺失，無法判斷內部結構、即時作業狀況，不取代傳統巡檢。"
+      ],
+      "price": "待確認；公開貼文未提及價格或公開加入方式。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/ken-site-ai-safety-bot.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@ken_wang54/post/DhH9OHAoV8_"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-21 僅依作者 2026-12-19 Threads 貼文核實；未查得官網、App 商店頁或公開 LINE Bot 加入連結，未實際加入或上傳照片測試。開發工具、價格、開放範圍與辨識準確度待確認；未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
+    },
+    {
+      "number": 94,
+      "id": "micam-miworks",
+      "name": "MiCam 邊拍邊整理",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "CHIEH CHI HUANG／MiWorks；台灣 App Store 上架，開發者所在地待確認",
+      "summary": "拍照前先選相簿、拍完自動分類的現場照片 App，支援多層子相簿、存證浮水印、照片文字搜尋與 PDF／ZIP 匯出。",
+      "description": "產品自述：拍照前先選相簿，拍完就分好類，不用回家再整理。商店頁列出的使用情境包括工地、驗屋、裝修、巡店與維修；照片存入手機「照片」App 的同名相簿，分類、備註、地點與辨識文字留在手機，不上傳開發者伺服器，不用註冊、沒有廣告。",
+      "features": [
+        "先選相簿再拍：照片存進手機「照片」App 並自動放入同名相簿。",
+        "多層子相簿：可依案場、樓層、房間分層，照片可移動或複製到其他相簿。",
+        "存證浮水印：可印日期時間、拍攝地點與相簿名稱，也可另外保留無浮水印原圖。",
+        "照片文字搜尋：在手機上辨識招牌、門牌、單據、白板文字，可用文字、相簿名、備註、地點或日期搜尋。",
+        "整理舊照片：從「照片」多選放入相簿，或依同一天加同一地點自動建議分組。",
+        "匯出：整個相簿匯出 PDF 報告（每頁 1／2／4 張，附時間、地點、備註）或打包 ZIP 原檔。",
+        "本機儲存：不用註冊、沒有廣告，商店頁說明照片與分類資料不上傳開發者伺服器。"
+      ],
+      "price": "免費（台灣 App Store 顯示 NT$0；商店頁未列 App 內購買）。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/micam-miworks.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/micam-%E9%82%8A%E6%8B%8D%E9%82%8A%E6%95%B4%E7%90%86/id6846886922"
+        },
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@miworksapp/post/DhKAvb_kZpw"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-22 依作者 2026-12-20 Threads 貼文與台灣 App Store 頁核實：供應商 CHIEH CHI HUANG、版權標示 MiWorks、繁體中文、需要 iOS／iPadOS 18.0 以上（Mac 需 macOS 15.0 以上與 Apple M1 以上晶片）。未實機安裝測試；Android 版、開發者所在地與版本號待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
+    },
+    {
+      "number": 95,
+      "id": "line-photo-inbox-helper",
+      "name": "LINE Photo Inbox Helper",
+      "category": "工地影像",
+      "stage": "社群線索",
+      "developer": "RuRu（Threads @liuli6060 介紹）；公司主體與所在地待確認",
+      "summary": "文章稱：免費開源 Windows 工具：把照片傳到指定 LINE 官方帳號，辦公室電腦自動存入資料夾，可另存浮水印副本。",
+      "description": "依介紹貼文，工具處理工程人員下班後從多個 LINE 群組逐張存照片的流程：使用者把照片傳到指定 LINE 官方帳號，辦公室電腦自動把照片存入資料夾；可選擇另存一份加浮水印的副本、保留原圖。貼文說明附 Windows 安裝程式與圖文指南，專案放在 GitHub。",
+      "features": [
+        "傳照片到指定 LINE 官方帳號，辦公室電腦自動存入資料夾，減少逐張手動存檔。",
+        "可選擇另存浮水印副本，原圖保持不變。",
+        "免費、開源，附 Windows 安裝程式與圖文指南（依貼文說明）。"
+      ],
+      "price": "免費、開源（依介紹貼文）。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/line-photo-inbox-helper.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 介紹貼文",
+          "url": "https://www.threads.com/@liuli6060/post/DhNpk3GGofH"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-22 僅依 2026-12-21 Threads 介紹貼文核實；公開搜尋未查得對應 GitHub repo 或官方下載頁，貼文以留言索取下載連結，未下載、未安裝測試。LINE 官方帳號設定方式、支援的檔案類型、授權條款與開發者所在地待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
+    },
+    {
+      "number": 96,
+      "id": "speedopt-change-approval",
+      "name": "速必優系統 SPEEDOPT｜裝修變更簽核",
+      "category": "案場管理",
+      "stage": "社群線索",
+      "developer": "速必優系統工作室 SPEEDOPT SYSTEMS STUDIO（Threads @sss_studio2026）；公司主體與所在地待確認",
+      "summary": "文章稱：裝修變更互動簽核系統：材料或作法變更先以手機表單列明差價，屋主數位簽認後才施工，雙方同步留存。",
+      "description": "依作者示範影片，系統處理裝修現場口頭約定變更、追加款各執一詞的問題：變更簽核表單列明原方案、變更方案與差價（影片範例為國產石英石改進口大理石、加 NT$18,500），屋主在手機上檢視後數位簽名，確認材料、色差與價格；影片標示「未簽認不開工、雙方同步留存」。",
+      "features": [
+        "手機變更簽核表單：列明變更內容與差價金額。",
+        "屋主以手機檢視並數位簽認，確認材料、色差與價格。",
+        "簽認紀錄雙方同步留存，未簽認不開工（依影片標示）。"
+      ],
+      "price": "待確認；公開貼文未提及價格。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/speedopt-change-approval.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@sss_studio2026/post/DhNdLm_DBmW"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-22 僅依作者 2026-12-21 Threads 示範影片核實；公開搜尋未查得官網、App 商店頁或價格頁，未註冊、未登入、未實測簽核流程。平台（App／網頁／LINE）、電子簽名效力、開放範圍與開發者所在地待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
+    },
+    {
+      "number": 97,
+      "id": "allen-building-inspection-demo",
+      "name": "建築工程驗屋系統（展示版）",
+      "category": "巡檢驗收",
+      "stage": "測試中",
+      "developer": "Allen（Threads @allen_chou86）；公司主體與所在地待確認",
+      "summary": "手機網頁驗屋流程：依樓層與戶別建立驗屋、平面圖標記缺失、拍照編號、客戶簽名確認並產生 PDF 缺失單。",
+      "description": "依作者 2026-12-22 示範影片，系統從樓層總覽（影片為 1F–5F）選擇戶別後建立初驗紀錄，新增缺失時選擇分類與項目、在平面圖放置標記、拍攝照片並在照片上編號；完成後由客戶輸入姓名並手寫簽名確認，最後產生「客戶驗屋缺失單」PDF，內容包含平面圖標記、編號照片與簽名確認。影片標示為展示版。",
+      "features": [
+        "依樓層與戶別建立驗屋紀錄。",
+        "缺失分類與項目選擇，影片範例為主浴室防水積水。",
+        "在平面圖放置缺失標記，並拍攝、編號缺失照片。",
+        "客戶姓名輸入與手寫簽名確認。",
+        "產生包含平面圖標記、照片與簽名的客戶驗屋缺失單 PDF。"
+      ],
+      "price": "待確認；公開貼文未提及價格或公開使用方式。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/allen-building-inspection-demo.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@allen_chou86/post/DhQLrjLk-m2"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-23 僅依作者 2026-12-22 Threads 示範影片核實；公開搜尋未查得官網、App 商店頁或公開展示連結，未實際操作。平台細節、資料儲存方式、開放範圍、開發者所在地與價格待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
+    },
+    {
+      "number": 98,
+      "id": "lil-ai-drawing-checker",
+      "name": "AI 看圖查驗工具（安安安安）",
+      "category": "巡檢驗收",
+      "stage": "社群線索",
+      "developer": "安安安安（Threads @lil.annnnnn）；個人開發，公司主體與所在地待確認",
+      "summary": "文章稱：手機看建築平面圖，點選柱、梁、門窗、樓板展開配筋與詳圖，並可標記查驗通過或未通過。",
+      "description": "依作者 2026-12-22 示範影片，工具在手機上顯示標準層平面圖，點選圖面上的柱、梁、窗、門等構件可展開對應配筋或詳圖與尺寸，樓板查驗畫面有通過／未通過選項。作者在影片文字中說明這是參考先前貼文、以 AI 做出來的查驗工具，目的是減少攜帶紙本圖面到工地，後續規劃加入量測與報告功能；留言中作者回覆 AI 可依需求客製。目前為個人自製工具，未見公開下載。",
+      "features": [
+        "手機檢視建築平面圖與構件編號。",
+        "點選柱、梁展開配筋與剖面詳圖。",
+        "點選門、窗展開立面詳圖與尺寸。",
+        "樓板等構件查驗可標記通過或未通過。",
+        "作者規劃後續加入量測與報告功能。"
+      ],
+      "price": "待確認；公開貼文未提及價格或公開下載方式。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/lil-ai-drawing-checker.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@lil.annnnnn/post/DhPvdoBDWJD"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-23 僅依作者 2026-12-22 Threads 示範影片與留言核實；未查得官網、App 商店頁或公開下載連結，未實際安裝操作。圖面匯入方式、支援格式、資料儲存、開放範圍與開發者所在地待確認。作者自述以 AI 做出此工具，具 Vibe Coding 證據。"
+    },
+    {
+      "number": 99,
+      "id": "ruoyu-engineering-quotation-v2",
+      "name": "Engineering Quotation V2（Ruoyu Interior Design）",
+      "category": "估價算料",
+      "stage": "社群線索",
+      "developer": "Wheat Chen／Ruoyu Interior Design（Threads @wheatchen0627）；所在地待確認",
+      "summary": "文章稱：室內設計工程報價系統：同一工作區整理工種、空間、規格與數量，預覽客戶總額，並保留刪除項目供還原。",
+      "description": "依作者 2026-12-23 貼文，作者以 Codex 協助開發此報價系統並用於日常工作流程，處理報價改版時追蹤變更的問題。介面在單一工作區整理工種與空間，逐項列出規格與數量，定義每項的施作範圍與計價單位，並可預覽給客戶的總額；刪除的項目會暫存，原規格可還原。作者說明 AI 協助整理，材料、工法與數量仍由設計者依圖面與現場狀況核對。",
+      "features": [
+        "單一工作區依工種與空間整理報價項目。",
+        "逐項記錄規格、數量、施作範圍與計價單位。",
+        "預覽客戶報價總額。",
+        "刪除項目暫存，可還原原規格。",
+        "作者自述以 Codex 協助開發，數量與工法仍由設計者核對。"
+      ],
+      "price": "待確認；公開貼文未提及對外提供或價格，屬作者日常工作使用的自製系統。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/ruoyu-engineering-quotation-v2.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@wheatchen0627/post/DhQernVDLFr"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-23 僅依作者 2026-12-23 Threads 貼文核實；公開搜尋未查得官網、公開試用或下載連結，未實際操作。平台、資料儲存、版本追蹤細節、開放範圍與所在地待確認。作者自述以 Codex 開發，具 Vibe Coding 證據。"
+    },
+    {
+      "number": 100,
+      "id": "xeriof-phone-drawing-measure",
+      "name": "手機現場繪圖量測工具（瑋）",
+      "category": "工程計算",
+      "stage": "社群線索",
+      "developer": "瑋（Threads @xeriof199331）；個人開發，公司主體與所在地待確認",
+      "summary": "文章稱：在手機上直接繪製現場尺寸圖：輸入寬高與位置建立矩形，畫面標示尺寸與角度，供窗戶等現場量測使用。",
+      "description": "依作者 2026-12-23 貼文，作者自製手機繪圖工具，在現場量窗戶尺寸後直接在手機上畫圖，不需回辦公室用電腦繪製，並說明仍在改進中。截圖介面包含選取、移動、矩形、直線、刪除等編輯工具，以及手動輸入寬、高與放置座標建立矩形的功能，畫布上標示尺寸線與角度。",
+      "features": [
+        "手機畫布繪圖，含選取、移動、矩形、直線與刪除工具。",
+        "手動輸入寬、高與放置座標建立矩形。",
+        "畫布標示尺寸線、內縮距離與角度。",
+        "作者自述用於現場量測窗戶尺寸並直接繪圖，仍在改進中。"
+      ],
+      "price": "待確認；公開貼文未提及價格或公開下載方式。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/xeriof-phone-drawing-measure.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@xeriof199331/post/DhQq4iIjhoq"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-23 僅依作者 2026-12-23 Threads 貼文與截圖核實；未查得官網、App 商店頁或公開下載連結，未實際安裝操作。平台、匯出格式、資料儲存、開放範圍與開發者所在地待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
+    },
+    {
+      "number": 101,
+      "id": "kingforhunter-quick-daily-report",
+      "name": "快速日報程式（kingforhunter1228）",
+      "category": "施工日誌",
+      "stage": "社群線索",
+      "developer": "Threads @kingforhunter1228；個人程式，公司主體與所在地待確認",
+      "summary": "文章稱：在 Mac 上以口語化內容自動完成施工日報，可同時產出私人建案與工務局兩種格式，並登記物料管制表。",
+      "description": "依作者 2026-12-01 Threads 貼文，作者使用一段時間後接入 LLM AI，減少回報出工後另外寫日報的時間；可在 Mac 使用，支援 Gemini API、LM Studio、Ollama、oMLX。作者指出多數公司日報格式為 Excel，程式可適用任何私人建案日報格式，並同時產出私人建案與工務局格式兩份日報（新北市要求提送工務局格式），同時完成物料管制表登記。貼文附影片，畫面有「思築之道」字樣，其與程式的關係待確認。",
+      "features": [
+        "口語化內容自動完成施工日報。",
+        "支援 Gemini API、LM Studio、Ollama、oMLX 等 LLM 來源。",
+        "適用私人建案日報格式（多數公司日報格式為 Excel）。",
+        "同時產出私人建案與工務局格式兩份日報。",
+        "同時完成物料管制表登記。",
+        "可在 Mac 使用。"
+      ],
+      "price": "待確認；公開貼文未提及價格或公開下載方式。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/kingforhunter-quick-daily-report.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@kingforhunter1228/post/DgY8QjljQkF"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-23 僅依作者 2026-12-01 Threads 貼文核實；貼文內無外部下載或官網連結，未查得 App 商店頁，未實際安裝操作。開放範圍、匯出檔案格式細節、資料儲存方式與開發者所在地待確認。作者自述接入 LLM AI 協助產出日報，未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
+    },
+    {
+      "number": 102,
+      "id": "hunterchien-ai-photo-recognition",
+      "name": "AI 照片辨識（HunterChien）",
+      "category": "工地影像",
+      "stage": "社群線索",
+      "developer": "投稿者自述：HunterChien；個人工具，公司主體與所在地待確認（投稿身分未確認）",
+      "summary": "文章稱：投稿者自述：以地端、雲端 AI 辨識照片內容，自動修改照片檔案名稱並貼上特定格式。",
+      "description": "投稿者自述：利用地端、雲端 AI 辨識照片內容，改照片檔案名稱，貼上特定格式。投稿附 YouTube 示範影片連結；影片標題與說明於 2026-12-23 查核時因 YouTube 限流未能讀取，工具的適用照片類型（是否專為工地照片）、平台與取得方式待確認。",
+      "features": [
+        "投稿者自述：以地端 AI 辨識照片內容。",
+        "投稿者自述：以雲端 AI 辨識照片內容。",
+        "投稿者自述：依辨識結果修改照片檔案名稱。",
+        "投稿者自述：貼上特定格式。"
+      ],
+      "price": "待確認；投稿未提及價格或公開下載方式。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/hunterchien-ai-photo-recognition.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "投稿者提供的 YouTube 影片",
+          "url": "https://youtu.be/U0n4fdzWOPI"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-23 依網站投稿表單內容收錄（record_kind: public_unverified，投稿者身分未確認）；YouTube 影片頁查核時回傳限流，未能讀取標題與說明，未實際安裝操作。平台、AI 模型來源、命名格式細節與開放範圍待確認。"
+    },
+    {
+      "number": 103,
+      "id": "hunterchien-ai-document-system",
+      "name": "AI 公文收發系統（HunterChien）",
+      "category": "案場管理",
+      "stage": "社群線索",
+      "developer": "投稿者自述：HunterChien；個人工具，公司主體與所在地待確認（投稿身分未確認）",
+      "summary": "文章稱：投稿者自述：以 AI 辨識公文內容，自動歸檔並登記 Excel，投稿者認為對行政職較有用。",
+      "description": "投稿者自述：利用 AI 辨識公文內容，自動歸檔、登記 Excel；投稿者表示這類工具對行政職應該比較有用。投稿附 YouTube 示範影片連結；影片標題與說明於 2026-12-23 查核時因 YouTube 限流未能讀取，是否針對工程監造/工務公文流程、平台與取得方式待確認。",
+      "features": [
+        "投稿者自述：以 AI 辨識公文內容。",
+        "投稿者自述：依辨識結果自動歸檔。",
+        "投稿者自述：自動登記 Excel。"
+      ],
+      "price": "待確認；投稿未提及價格或公開下載方式。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/hunterchien-ai-document-system.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "投稿者提供的 YouTube 影片",
+          "url": "https://youtu.be/DQoSTQP_Zvw"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-23 依網站投稿表單內容收錄（record_kind: public_unverified，投稿者身分未確認）；YouTube 影片頁查核時回傳限流，未能讀取標題與說明，未實際安裝操作。公文類型、歸檔規則、Excel 欄位、平台與開放範圍待確認。"
+    },
+    {
+      "number": 104,
+      "id": "vino-supervision-document",
+      "name": "監造公文撰寫助手（VINO）",
+      "category": "案場管理",
+      "stage": "社群線索",
+      "developer": "Vino｜不正常人類研究中心（Threads @vinoisme）；公司主體待確認，與站上 VINO TWU 施工日誌暨監造報表系統同開發者",
+      "summary": "文章稱：監造公文範本撰寫工具：選範本填表單，即時預覽函稿並標記待填欄位，可存草稿、匯出 Word、複製全文。",
+      "description": "依作者 2026-12-22 Threads 貼文與介面截圖，工具品牌為「監造公文 VINO／內業工具」，左側依工程階段分類範本，截圖顯示 53 種範本，分類含開工與施工計畫、材料送審、進度工期、估驗請款、變更設計、施工檢查、查核品管、職安防災、竣工驗收與一般函文等。中間為公文撰寫表單，分案件資料、內文編輯與發文設定；右側即時預覽函稿，待填欄位以黃色標記。作者於 2026-12-22 留言修正後開放、2026-12-23 留言已開放，並稱其為常用懶人公文工具包（原文「爛人」，疑為懶人）。貼文未附工具網址、價格或平台資訊。",
+      "features": [
+        "依工程階段分類的監造公文範本，截圖顯示 53 種（開工與施工計畫、材料送審、進度工期、估驗請款、變更設計、施工檢查、查核品管、職安防災、竣工驗收、一般函文等）。",
+        "公文撰寫表單分案件資料、內文編輯、發文設定三部分。",
+        "即時函稿預覽，待填欄位以黃色標記。",
+        "草稿儲存。",
+        "匯出 Word。",
+        "複製全文。"
+      ],
+      "price": "待確認；公開貼文未提及價格，作者僅留言表示已開放。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/vino-supervision-document.html",
+      "official_url": "https://vino-twu-software.apt-root-9998.chatgpt.site/",
+      "sources": [
+        {
+          "label": "Threads 作者原貼文",
+          "url": "https://www.threads.com/@vinoisme/post/DhPSPIGGNC-"
+        },
+        {
+          "label": "同開發者 VINO TWU 產品站",
+          "url": "https://vino-twu-software.apt-root-9998.chatgpt.site/"
+        }
+      ],
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/vino-supervision-document.webp",
+          "caption": "工具介面截圖（來源：作者 Threads 原貼文附圖）"
+        }
+      ],
+      "verification": "2026-12-24 依作者 2026-12-22 Threads 原貼文、留言與介面截圖核實；公開搜尋未查得工具正式網址，同開發者 VINO TWU 產品站亦未見此工具連結，未實際操作。平台、取得方式、價格、資料儲存與開放範圍待確認。詳情頁截圖取自作者 Threads 原貼文附圖。"
+    },
+    {
+      "number": 105,
+      "id": "zhuwu-app",
+      "name": "築務 Zhuwu 工地管理 App",
+      "category": "案場管理",
+      "stage": "社群線索",
+      "developer": "築務 Zhuwu（Threads @zhuwu.app）；公司主體與所在地待確認",
+      "summary": "文章稱：工地管理 App，貼文圖文列出報價、請款、進度與日誌可在一支手機管理。",
+      "description": "依作者 2026-12-24 Threads 貼文附圖，築務 Zhuwu 工地管理 App 正式上線，圖文列出報價、請款、進度、日誌四類功能，訴求對象包含老闆、主管、會計與工班。貼文未附官網、商店或下載連結；2026-12-24 公開搜尋未查得對應官網或台灣 App Store／Google Play 頁面。",
+      "features": [
+        "報價管理（依貼文附圖文字）。",
+        "請款管理（依貼文附圖文字）。",
+        "工程進度追蹤（依貼文附圖文字）。",
+        "施工日誌（依貼文附圖文字）。"
+      ],
+      "price": "待確認；公開貼文未提及價格。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/zhuwu-app.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@zhuwu.app/post/DhTJw1wGNip"
+        }
+      ],
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/zhuwu-app.webp",
+          "caption": "產品宣傳圖（來源：作者 Threads 原貼文附圖）"
+        }
+      ],
+      "verification": "2026-12-24 依作者 2026-12-24 Threads 貼文附圖核實，並以公開搜尋查官網與商店頁，未查得對應頁面，未實際安裝操作。平台、登入／離線方式、價格與開發者所在地待確認；產品宣傳圖取自作者 Threads 原貼文附圖。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
+    },
+    {
+      "number": 106,
+      "id": "yiyun-mep-inspection-checker",
+      "name": "機電查驗工具（段逸雲）",
+      "category": "巡檢驗收",
+      "stage": "社群線索",
+      "developer": "段逸雲（Threads @yiyun.duan）；個人開發，公司主體與所在地待確認",
+      "summary": "文章稱：作者自述以 AI 助手協助開發的機電查驗工具，涵蓋消防、給排水、電氣、弱電、空調五大系統，點選物件查看詳圖與標準、標記通過／未通過並匯出 Excel／PDF。",
+      "description": "依作者 2026-12-23 Threads 貼文，作者為避免攜帶大量圖紙到工地，在 AI 助手協助下開發機電查驗工具，涵蓋消防、給排水、電氣、弱電、空調五大系統，含 34 個物件與約 140 項標準（作者貼文數字）。點選物件可查看詳圖與標準，標記通過／未通過自動記錄缺失，可匯出 Excel 與 PDF；作者表示下一步將整合法規並對齊標準，並邀請機電同業討論缺失記錄方式。貼文未附公開下載或試用連結。",
+      "features": [
+        "涵蓋消防、給排水、電氣、弱電、空調五大系統（作者貼文）。",
+        "點選物件查看詳圖與查驗標準。",
+        "標記通過／未通過，自動記錄缺失。",
+        "匯出 Excel 與 PDF。",
+        "作者自述下一步整合法規並對齊標準。"
+      ],
+      "price": "待確認；公開貼文未提及價格或公開下載方式。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/yiyun-mep-inspection-checker.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@yiyun.duan/post/DhSK5ZfjkkG"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-24 依作者 2026-12-23 Threads 貼文核實，公開搜尋未查得官網、商店頁或公開下載連結，未實際安裝操作。平台、資料儲存、開放範圍、開發者所在地與產品圖片待確認。作者自述以 AI 助手協助開發，具 Vibe Coding 參考證據。"
+    },
+    {
+      "number": 107,
+      "id": "jb-fire-inspection-case-system",
+      "name": "消防專技人員會勘查驗案件管理系統（JB）",
+      "category": "巡檢驗收",
+      "stage": "社群線索",
+      "developer": "JB｜消防專技人員（Threads @473gj119）；作者自述自行開發，公司主體與所在地待確認",
+      "summary": "文章稱：消防專技人員自製的會勘查驗案件管理網頁應用：手機辦理竣工查驗案件、任務指派、自動產生查驗與缺失報告、常用法規引導查詢與實用計算合規判定。",
+      "description": "依作者 2026-12-23 Threads 貼文，作者為消防專技人員，自行開發消防管理程式並公開分享，適用對象為專技人員、現場主管與專案經理。功能包含以手機辦理竣工查驗案件、任務指派、自動產生查驗報告與缺失報告、常用法規引導查詢、實用計算並自動判定合規；作者表示開放回饋優化，並由現職消防專技人員持續更新、附學術討論。貼文提及附網頁應用連結，惟公開搜尋未查得對應官網。",
+      "features": [
+        "手機辦理竣工查驗案件。",
+        "任務指派。",
+        "自動產生查驗報告與缺失報告。",
+        "常用法規引導查詢。",
+        "實用計算與合規自動判定。",
+        "作者自述開放回饋、由現職消防專技人員持續更新。"
+      ],
+      "price": "待確認；公開貼文未提及價格。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/jb-fire-inspection-case-system.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@473gj119/post/DhSegeFH1ow"
+        },
+        {
+          "label": "Threads 作者貼文（同日）",
+          "url": "https://www.threads.com/@473gj119/post/DhSekl7nxEm"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-24 依作者 2026-12-23 三篇 Threads 貼文核實，公開搜尋未查得對應官網，未實際操作其網頁應用（貼文連結未經搜尋結果取得）。登入方式、資料儲存、開放範圍、開發者所在地與產品圖片待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
+    },
+    {
+      "number": 108,
+      "id": "studio-ledger-aki",
+      "name": "Studio Ledger 室內設計財務系統（Aki Zeng）",
+      "category": "案場管理",
+      "stage": "社群線索",
+      "developer": "Aki Zeng（Threads @aki_san1028）；貼文示範地點為高雄，公司主體待確認",
+      "summary": "文章稱：室內設計工作室財務管理系統：記錄現場追加、決定追加由業主負擔／自行吸收／不施作，並彙整合約、廠商成本與案件利潤結算。",
+      "description": "依作者 2026-12-23 Threads 示範影片，Studio Ledger 為室內設計工作室財務管理系統，處理報價在 Excel、請款在 LINE、追加靠記憶的分散問題。示範流程包含現場師傅提出追加時先在系統記錄，再選擇轉嫁業主、自行吸收或不施作；案件頁彙集合約總額、廠商已付成本與利潤，結算頁顯示案件獲利。影片註明使用示範資料，作者邀請留言索取完整介紹，未附官網或公開試用連結；2026-12-24 公開搜尋未查得對應官網（同名海外產品與此無關）。",
+      "features": [
+        "現場追加記錄與審核（轉嫁業主／自行吸收／不施作三種處理）。",
+        "案件合約總額與廠商成本彙整。",
+        "案件利潤與結算顯示。",
+        "與 LINE 訊息確認追加金額的示範流程（依影片）。"
+      ],
+      "price": "待確認；公開貼文未提及價格或公開試用方式。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/studio-ledger-aki.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者示範影片",
+          "url": "https://www.threads.com/@aki_san1028/post/DhR21HYihDU"
+        },
+        {
+          "label": "Threads 作者示範影片（同日）",
+          "url": "https://www.threads.com/@aki_san1028/post/DhR2qdpisxP"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-24 依作者 2026-12-23 兩篇 Threads 示範影片核實，公開搜尋未查得對應官網或商店頁，未實際操作。平台、登入／資料儲存、開放範圍與產品圖片待確認；影片金額為示範資料，不作為產品事實記錄。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
+    },
+    {
+      "number": 109,
+      "id": "miao-construction",
+      "name": "喵總工 - 工程相機・施工日誌與監工",
+      "category": "施工日誌",
+      "stage": "正式產品",
+      "developer": "Pyramius Solution Co., Ltd.",
+      "summary": "工程相機・浮水印・施工日誌與監工：平面圖轉 3D、語音巡場日誌、缺失追蹤、工班點工與合約請款，免費下載。",
+      "description": "產品自述：動口不動手，一支手機搞定全場。從平面圖一鍵長出 3D 立體空間、語音巡場記施工日誌，到工班點工與合約請款。由 Pyramius Solution Co., Ltd. 開發，iOS／Android 免費下載，14 項核心工具免登入、離線本機運作，雙平台商店聲明不收集個人資料。",
+      "features": [
+        "平面圖轉 3D 空間：手機匯入平面圖釘點，自動辨識牆線並擠出立體牆面、樓梯與電梯井，不需額外電腦軟體；建築白模、科技藍圖、深色曜石三種視覺風格，另有工種上色標註各牆面施工進度（泥作、水電配管、防水、木作封板、油漆批土到完工驗收）。",
+        "3D 巡場：牆高滑桿即時調整（官網示範 2.8m）、缺失雷達光柱、立體高程座標、360° 旋轉與第一人稱漫遊（虛擬搖桿走動、單指轉頭、小地圖瞬移房間、穿牆／天花板／透視牆切換）。",
+        "工程浮水印相機：取景即時顯示方位羅盤方位角與雙軸水平線，施工前／施工中／施工後／隱蔽／缺失階段切換，整合工程黑板浮水印、語音口述麥克風與對比疊圖（X 光比對、改善前後滑動比對）；照片依案場、樓層與平面圖座標系統化歸檔。",
+        "巡場極速模式與語音施工日誌：依客廳、廚房、主臥、次臥等站點快速切換並標施工進度／品質缺失標籤，邊走邊拍邊口述；語音即時轉文字，內建台灣營建詞庫自動校正「壓送車、澆置、搭接長度」等術語，分類整理天氣、各工種出工數、進退料與施工項目。",
+        "報告匯出：巡場結束產出 LINE 業主進度戰報（長圖）與 Word 工程報告（照片、工程黑板資訊、施工階段與備註自動排版）；快速報價單可匯出 PDF。",
+        "缺失追蹤與複驗：拍攝現場缺失直接建檔，記錄負責工班、建立日期與改善期限，依全部／待改善／已改善／複驗通過即時篩選，一鍵匯出 PDF 缺失報告。",
+        "工班點工對帳：工班名錄記錄每日出工、加班與日薪，月底自動結算應付帳款。",
+        "合約請款與追加減：從簡易報價單匯入合約總價，設定分期請款節點，掌握已收款、待請款與尾款餘額，支援業主現場手寫簽認追加減工程。",
+        "精密氣泡水平儀：手機平貼檯面或側靠牆面即時量測傾角與洩水坡度，支援設為相對 0° 與鎖定讀數。",
+        "35 項工程計算工具：台灣工地常用換算與算料，含長度（台尺／台寸）、面積（坪／才／甲）、混凝土方數與車次、鋼筋重量與強度換算、磁磚損耗，可釘選常用項目。",
+        "14 項免登入離線工具：地下室無訊號照常拍照壓黑板浮水印、量水平、排磚算料與記日誌，離線暫存、回網自動同步；工具箱另含掃描器、排磚與配電箱圖譜。",
+        "案場與名片：靠近工地自動推薦鄰近案場切換；內建電子工務名片圖與純文字複製。",
+        "隱私與平台：App Store 與 Google Play 雙平台聲明不收集個人資料、不與第三方共享，照片與契約資料存本機；可升級串接 Jobdone 雲端團隊協作。適用工地主任、室內設計師、建築監造與水電泥作分包商。"
+      ],
+      "price": "免費下載（iOS／Android，最新版本 v1.0.6，支援 iPhone／iPad iOS 17+ 與 Android 12+）。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/miao-construction.html",
+      "official_url": "https://jobdoit.cc/",
+      "sources": [
+        {
+          "label": "官方網頁",
+          "url": "https://jobdoit.cc/"
+        },
+        {
+          "label": "台灣 App Store",
+          "url": "https://apps.apple.com/tw/app/id6806988183"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-23 查核官方網頁 jobdoit.cc 全頁（亮點、3D 空間、實機工具解構、效率升級、FAQ 與下載區，含頁面程式內的分頁內容）；功能、版本與平台依官方頁說明，未實機安裝測試。"
+    }
+  ]
+}

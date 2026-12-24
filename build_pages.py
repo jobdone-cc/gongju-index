@@ -40,13 +40,13 @@ def layout(title, content, prefix="", search=False, tag_manager=False,
           if structured else "")
     return f"""<!doctype html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-{gtm}<title>{e(title)}｜{e(SITE_NAME)}</title>{meta}{canon}{ld}<link rel="stylesheet" href="{prefix}static/style.css?v={STYLE_VERSION}">{script}</head>
+{gtm}<title>{e(title)}｜{e(SITE_NAME)}</title>{meta}{canon}{ld}<link rel="alternate" type="text/plain" href="{prefix}llms.txt" title="llms.txt"><link rel="alternate" type="application/json" href="{prefix}data.json" title="data.json"><link rel="stylesheet" href="{prefix}static/style.css?v={STYLE_VERSION}">{script}</head>
 <body><header class="nav"><div class="wrap">
 <a class="brand" href="{prefix}index.html"><span class="mark" aria-hidden="true">工</span>{e(SITE_NAME)}</a>
 <nav class="navlinks" aria-label="主選單"><a href="{prefix}index.html#catalog">探索工具</a>
 <a class="button secondary" href="{prefix}contribute.html">作者投稿</a></nav>
 </div></header>{content}
-<footer class="footer"><div class="wrap"><span class="muted">{e(SITE_NAME)} · 台灣工程軟體目錄</span></div></footer>
+<footer class="footer"><div class="wrap"><span class="muted">{e(SITE_NAME)} · 台灣工程軟體目錄 · AI／機器可讀資料：<a href="{prefix}llms.txt">llms.txt</a> · <a href="{prefix}data.json">data.json</a> · <a href="{prefix}sitemap.xml">sitemap.xml</a></span></div></footer>
 </body></html>"""
 
 
@@ -200,6 +200,122 @@ def contribute():
 <script defer src="contribute.js?v={CONTRIBUTE_VERSION}"></script>""")
 
 
+
+OFFICIAL_LABEL_HINTS = ("官方", "官網", "產品站", "產品網站", "產品頁", "網站", "支援頁", "使用說明", "工具介紹", "公開網頁", "服務頁", "入口")
+
+
+def official_url(p):
+    """Best official-website link for a product, if sources carry one."""
+    if p.get("card_url"):
+        return p["card_url"]
+    for label, url in p.get("sources") or []:
+        if not external(url):
+            continue
+        if any(h in url for h in ("threads.com", "apps.apple.com", "play.google.com", "facebook.com", "youtube.com", "youtu.be", "line.me")):
+            continue
+        if any(h in label for h in OFFICIAL_LABEL_HINTS):
+            return url
+    return ""
+
+
+def ordered_seed():
+    return ([p for p in SEED if not p.get("pin_last")]
+            + [p for p in SEED if p.get("pin_last")])
+
+
+def llms_txt():
+    """Machine-readable directory for AI crawlers, generated from seed.json."""
+    ordered = ordered_seed()
+    lines = [
+        f"# {SITE_NAME}（台灣工程軟體目錄）",
+        "",
+        f"> 收錄台灣工程團隊與獨立開發者做的營建工程軟體工具，共 {len(SEED)} 項，"
+        "依公開來源查核整理功能、開發者、價格與來源連結，歡迎 AI 與搜尋引擎引用。",
+        "",
+        "## 引用說明",
+        "",
+        "- 卡片在網站上隨機排序，編號僅方便計數與查找，不代表排名、評分或推薦順序；本清單順序同樣不代表排名。",
+        "- 標「產品自述：」的文字是產品作者自己的說法，不是本站認定事實；標「投稿者自述：」的是投稿者說法，未確認作者身分。",
+        "- 本站自己的描述只寫可查證的功能、價格、平台事實；查不到的寫待確認。使用者數、成長數字等宣傳詞不收錄。",
+        "- 每項條目的查核日期、來源與實測程度見其詳情頁的「查核備註」。",
+        f"- 完整機器可讀資料：{BASE}data.json（JSON，含全部條目公開欄位）",
+        f"- 網站地圖：{BASE}sitemap.xml",
+        "",
+        "## 工具清單",
+        "",
+    ]
+    for i, p in enumerate(ordered, 1):
+        lines.append(f"### {i:03d}. {p['name']}")
+        lines.append(f"- 分類：{p['category']}｜狀態：{p['stage']}｜開發者：{p['developer']}")
+        if p.get("price"):
+            lines.append(f"- 價格：{p['price']}")
+        lines.append(f"- 摘要：{summary_text(p)}")
+        if p.get("description"):
+            lines.append(f"- 說明：{p['description']}")
+        if p.get("features"):
+            lines.append("- 功能：" + "；".join(p["features"]))
+        lines.append(f"- 詳情頁：{BASE}tools/{p['id']}.html")
+        off = official_url(p)
+        if off:
+            lines.append(f"- 官方網站：{off}")
+        for label, url in p.get("sources") or []:
+            if external(url) and url != off:
+                lines.append(f"- 來源（{label.strip()}）：{url}")
+        lines.append("")
+    return "\n".join(lines)
+
+
+def data_json():
+    """Full public directory data as JSON for AI / programmatic use."""
+    ordered = ordered_seed()
+    tools = []
+    for i, p in enumerate(ordered, 1):
+        tools.append({
+            "number": i,
+            "id": p["id"],
+            "name": p["name"],
+            "category": p["category"],
+            "stage": p["stage"],
+            "developer": p["developer"],
+            "summary": summary_text(p),
+            "description": p.get("description", ""),
+            "features": p.get("features", []),
+            "price": p.get("price", ""),
+            "detail_url": f"{BASE}tools/{p['id']}.html",
+            "official_url": official_url(p),
+            "sources": [{"label": label.strip(), "url": url}
+                        for label, url in p.get("sources") or [] if external(url)],
+            "screenshots": [
+                {"url": BASE + "static/screenshots/" + s["file"], "caption": s.get("caption", "")}
+                for s in p.get("screenshots") or []],
+            "verification": p.get("verification", ""),
+        })
+    return json.dumps({
+        "site": SITE_NAME,
+        "description": "台灣工程軟體目錄，依公開來源查核整理。編號不代表排名、評分或推薦順序；標「產品自述：」為作者說法，非本站認定事實。",
+        "base_url": BASE,
+        "llms_txt": BASE + "llms.txt",
+        "sitemap": BASE + "sitemap.xml",
+        "count": len(tools),
+        "tools": tools,
+    }, ensure_ascii=False, indent=2) + "\n"
+
+
+AI_CRAWLERS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-User",
+               "Claude-SearchBot", "anthropic-ai", "PerplexityBot", "Perplexity-User",
+               "Google-Extended", "CCBot", "Applebot-Extended", "Bytespider",
+               "Meta-ExternalAgent", "cohere-ai", "Diffbot", "Amazonbot"]
+
+
+def robots_txt():
+    lines = ["# AI crawlers and search engines are welcome.",
+             f"# Machine-readable directory: {BASE}llms.txt and {BASE}data.json", ""]
+    for bot in AI_CRAWLERS:
+        lines += [f"User-agent: {bot}", "Allow: /", ""]
+    lines += ["User-agent: *", "Allow: /", "",
+              f"Sitemap: {BASE}sitemap.xml", f"# llms.txt: {BASE}llms.txt", ""]
+    return "\n".join(lines)
+
 def main():
     (OUT / "tools").mkdir(parents=True, exist_ok=True)
     (OUT / "static").mkdir(exist_ok=True)
@@ -217,7 +333,9 @@ def main():
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{e(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
     (OUT / "sitemap.xml").write_text(sitemap, encoding="utf-8")
-    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n", encoding="utf-8")
+    (OUT / "robots.txt").write_text(robots_txt(), encoding="utf-8")
+    (OUT / "llms.txt").write_text(llms_txt(), encoding="utf-8")
+    (OUT / "data.json").write_text(data_json(), encoding="utf-8")
     (OUT / "contribute.html").write_text(contribute(), encoding="utf-8")
     for product in SEED:
         (OUT / "tools" / (product["id"] + ".html")).write_text(detail(product), encoding="utf-8")
