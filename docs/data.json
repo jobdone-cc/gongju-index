@@ -1306,13 +1306,14 @@
       "stage": "測試中",
       "developer": "國立臺灣科技大學 AEML",
       "summary": "瀏覽器試算純混凝土構材，附計算原理及相關條文索引。",
-      "description": "",
+      "description": "台科大 AEML 的 RC 設計試算工具之一（純混凝土構材）：在瀏覽器內檢核無筋或少筋的承重牆、柱墩、基腳與一般受壓構材的撓曲、軸力、剪力與承壓，可切換台灣建築物混凝土結構設計規範（112 年版）與 ACI CODE-318-25 比較。所有計算在瀏覽器內完成、資料不上傳，輸入暫存於本機瀏覽器並可匯出專案；附計算原理、公式、條文編號與使用說明。教學與設計輔助用途，計算未經專業技師檢核，使用者須自行驗算並負設計責任。",
       "features": [
-        "純混凝土構材牆試算",
-        "柱墩與基腳試算",
-        "公式與使用說明"
+        "純混凝土承重牆、柱墩、基腳與一般受壓構材檢核（撓曲、軸力、剪力、承壓、尺寸限制）。",
+        "台灣 112 年版規範與 ACI CODE-318-25 可切換比較，含耐久性與保護層（第十九、二十章）檢核。",
+        "計算全在瀏覽器內、資料不上傳；輸入本機暫存，可儲存專案匯出。",
+        "檢核列附公式與條文編號；已知限制（如開孔周邊鋼筋、二向彎矩基腳、土壤容許承載力未納入）於說明中標示。"
       ],
-      "price": "",
+      "price": "公開網頁免費使用，未見收費標示（教學與測試工具）。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/ntust-rc-calculator.html",
       "official_url": "https://news.concrete.tw/2026/11/rc_01219815128.html",
       "sources": [
@@ -1322,7 +1323,7 @@
         }
       ],
       "screenshots": [],
-      "verification": "公開功能查核於 2026-12-08。 作者列為教學與測試工具，計算結果未經專業技師檢核。"
+      "verification": "2026-12-25 實際操作：同意教學聲明後以預設參數（承重牆 b=100 cm、h=20 cm、ℓc=3 m、fc′=210 kgf/cm²、Pu=40 tf、Mu=0.5 tf·m、Vu=2 tf）試算，全部檢核通過（有效厚度 15.0 cm、φPn=69.10 tf、單向剪力 φVn=4.56 tf）；將 Pu 改為 41 tf 後即時重算，壓力面比值由 0.783 升為 0.797，仍全部通過。未使用專案儲存／計算書功能。工具版本紀錄至 v2.6.0（2026-11-12）。"
     },
     {
       "number": 41,
@@ -1330,24 +1331,29 @@
       "name": "標案參謀室｜服務建議書案例展示",
       "category": "投標與預算",
       "stage": "網頁預覽",
-      "developer": "",
+      "developer": "賴宇森（Yu-Sen Lai，標案參謀室）",
       "summary": "瀏覽公共工程投標可參考的服務建議書案例，可依領域搜尋，線上閱讀或下載 PDF。",
-      "description": "",
+      "description": "標案參謀室的服務建議書案例展示：收錄 18 份完整服務建議書 PDF（合計 1,174 頁、涵蓋 17 個領域，如 AI 與數位治理、防災與工程管理、拆除與建築工程、都市更新與建築規劃），每份有介紹頁整理內容摘要、章節架構與可參考寫法，可用領域按鈕篩選或關鍵字搜尋，線上翻頁閱讀或下載 PDF，免登入免付費。另有「依類型看範本」頁，將案例分成 6 類整理評選配分範例、建議章節與常見扣分。",
       "features": [
-        "首頁標示收錄 12 份完整 PDF 範例",
-        "可用範例對照評選項目與建議書章節"
+        "18 份完整 PDF 案例，領域篩選與關鍵字搜尋，線上閱讀器支援翻頁與縮放，桌面與手機皆可。",
+        "每份案例介紹頁：摘要、章節架構與可參考寫法；另有封面範例頁。",
+        "依類型看範本：6 類整理評選配分範例、建議章節架構、寫作重點與常見扣分。"
       ],
-      "price": "",
+      "price": "免費閱讀與下載，不需登入或付費。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/proposal-showcase.html",
       "official_url": "https://proposal-showcase.preview.tenonry.net/",
       "sources": [
         {
           "label": "公開網頁",
           "url": "https://proposal-showcase.preview.tenonry.net/"
+        },
+        {
+          "label": "標案參謀室",
+          "url": "https://service.tenonry.net"
         }
       ],
       "screenshots": [],
-      "verification": "2026-12-08 查核公開網頁。網站提供案例展示，開發者或公司名稱未確認。"
+      "verification": "2026-12-25 實際操作：點「AI 與數位治理」篩選顯示 2/18 份；開啟「116年原住民族長者AI健康促進系統建置計畫」線上閱讀（71 頁），翻頁至第 2 頁目次、放大由 200% 至 249% 皆正常，未下載 PDF。站上標示最後更新 2026-12-14；原條目記 12 份，已更新為 18 份。"
     },
     {
       "number": 42,
@@ -1355,24 +1361,30 @@
       "name": "PCCES 工項校正",
       "category": "投標與預算",
       "stage": "網頁預覽",
-      "developer": "",
+      "developer": "賴宇森（Yu-Sen Lai，標案參謀室）",
       "summary": "依預覽頁說明，可匯入 PCCES XML 或預算書 Excel，取得工項編碼候選，核對名稱、單位與規格後再套用。",
-      "description": "",
+      "description": "PCCES 工項校正：上傳 PCCES 匯出的 XML 或含「預算詳細表」的預算書 Excel（.xlsx），每個工項列出 PCCES 編碼候選並預帶最可能的一個，使用者逐筆核對名稱、單位與規格後套用（同一工項各出現處一併套用，數量與單價可直接修改），下載可匯回 PCCES 的修正版 XML，畫面顯示編碼、加權、綱要三個正確率的修正前後變化。量大時可選程式自動校正整份預算書。本站非 PCCES 或工程會官方網站；上傳檔案處理完成後最長保留 7 天自動刪除。",
       "features": [
-        "列候選 PCCES 工項編碼供人工核對",
-        "預覽頁列出可下載供匯回 PCCES 的修正檔"
+        "匯入 PCCES XML 或預算書 Excel（單檔最多 200,000 筆、256 MB），逐項列編碼候選供核對套用。",
+        "單位與規格不符標示核對；同一工項一次套用全部出現處；數量與單價可改，金額即時更新。",
+        "下載修正版 XML 匯回 PCCES，顯示編碼／加權／綱要正確率變化。",
+        "程式自動校正整份預算書（付費）；免登入完整示範可實際操作核對、套用與下載。"
       ],
-      "price": "",
+      "price": "完整示範免登入免費、不計次。分析自己的預算書需註冊並購買使用次數：自行核對 NT$600／次（分析一份用 1 次、每份可搜尋工項 500 次）；程式自動校正 NT$2,000／次（含一次分析）。同檔 30 天內重傳不重複計次，失敗或取消退回，使用次數無期限；購買聯絡網站管理員，需發票另加 5% 營業稅。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/pcces-item-review.html",
       "official_url": "https://pcces.preview.tenonry.net/",
       "sources": [
         {
           "label": "公開網頁",
           "url": "https://pcces.preview.tenonry.net/"
+        },
+        {
+          "label": "價目表",
+          "url": "https://pcces.preview.tenonry.net/pricing.html"
         }
       ],
       "screenshots": [],
-      "verification": "2026-12-08 查核公開預覽頁。未上傳預算書，也未驗證修正檔匯回 PCCES 的結果。開發者或公司名稱未確認。"
+      "verification": "2026-12-25 實際操作免登入完整示範（35 項、檔案中共 37 處）：套用項次 20「SD490W 鋼筋 D13mm」，編碼由 9999900020 改為 0321080309、名稱改為「鋼筋，SD490W，D13mm」，本次下載修正數由 12 筆變 13 筆，編碼正確率顯示原始 42.86%→目前勾選 80.00%；可見「下載 XML」按鈕，未實際下載。套用後上方已套用／待處理統計未即時更新（仍顯示 12／8）。未上傳自己的預算書，價格依站上價目表。"
     },
     {
       "number": 43,
@@ -1826,22 +1838,30 @@
       "stage": "正式產品",
       "developer": "立創光電",
       "summary": "處理巡檢、維修與外勤派單的工單管理工具。",
-      "description": "",
+      "description": "FieldGo 外勤服務與維修派工：給設備維修、空調水電、機電、電梯保養與資訊維護等外勤團隊的工單派工工具，整合客戶報修與工單、派工看板、技師手機作業與 GPS 打卡、處理前後照片、客戶電子簽收、零件扣庫存與服務費用、SLA 期限與滿意度評分、服務月報。團隊成員以 BubbleID 登入，由 Bubbletown AI 服務平台收費。",
       "features": [
-        "可記錄現場定位、照片及客戶簽名。",
-        "依工單填寫使用零件與處理結果。"
+        "工單分類與優先度，綁定客戶與設備並自動帶出保固狀態，狀態變更留紀錄。",
+        "派工看板分欄顯示待派工至完工，指派或改派技師。",
+        "技師手機 GPS 打卡、上傳處理前後照片、填結果與工時；完工客戶螢幕簽收，服務報告可列印或存 PDF。",
+        "零件庫存與安全庫存提醒，工時與零件費用計入服務報告。",
+        "SLA 逾時標紅、簽收後 1–5 星評分；月報含完工率、SLA 達標率與技師績效，可匯出 CSV。",
+        "一鍵載入示範資料，可隨時清除。"
       ],
-      "price": "",
+      "price": "團隊版 NT$14,900／年（15 位成員、每月 1,000 張工單、客戶線上報修、CSV 匯出）；企業版 NT$44,900／年（150 位成員、工單數不限）。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/litron-fieldgo.html",
       "official_url": "https://bubbletown.tw/ai/services/litron-fieldgo",
       "sources": [
         {
           "label": "供應商服務頁",
           "url": "https://bubbletown.tw/ai/services/litron-fieldgo"
+        },
+        {
+          "label": "服務入口",
+          "url": "https://bubbletown.tw/ai/apps/fieldgo/"
         }
       ],
       "screenshots": [],
-      "verification": "2026-12-08 查核。來源為台灣供應商的公開服務頁。部署與費用需洽廠商。"
+      "verification": "2026-12-25 查核供應商服務頁（功能與年租價格）；未以 BubbleID 登入，未操作示範資料。"
     },
     {
       "number": 57,
@@ -1851,22 +1871,30 @@
       "stage": "正式產品",
       "developer": "陳祁蔚／AEP",
       "summary": "把估價、合約及施工進度回報放進一個網站工作流程。",
-      "description": "",
+      "description": "AEP 工程估價平台：給台灣工程師傅與工程公司的網頁／PWA 平台，整合手機報價（可語音輸入工項）、一鍵轉合約與業主線上簽名、報價單分期收款記錄、收支帳務、薪資與供應商管理，以及現場 APP 打卡、工作回報與施工照片歸檔。支援 iPhone、Android 與電腦，以 Chrome／Edge 安裝為 PWA；免費註冊不需信用卡。",
       "features": [
-        "估價可透過語音輸入。",
-        "串接合約與工程工作回報。"
+        "手機報價、語音拆解工項、一鍵轉合約書、業主線上簽名、PDF 匯出與分享。",
+        "每張報價單分開記錄訂金、工程款、尾款與支出，收款自動同步入帳。",
+        "多帳戶收支帳務、薪資與薪資事件、供應商與員工（含證照）管理。",
+        "現場 APP：上下班打卡選工地、工作回報與領班代報、管理端審核。",
+        "施工照片依報價單整理、施工相簿、360° 環景（依方案）、業主施工紀錄分享頁。",
+        "AI 工程管家與材料／工項行情搜尋（依方案次數）。"
       ],
-      "price": "",
+      "price": "免費版 NT$0（每週期 3 張報價單、不含現場 APP）；基礎版 NT$299／月（10 張／月）；標準版 NT$599／月（30 張／月、現場 APP 10 人）；專業版 NT$1,799／月（200 張／月、現場 APP 50 人）；含稅。超額報價單每張扣 20 點，點數 100 點 NT$100 起。免費版與基礎版可啟用一次七天完整功能試用，不自動扣款。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/aep-engineering.html",
       "official_url": "https://app.aep.tw/",
       "sources": [
         {
           "label": "產品官網",
           "url": "https://app.aep.tw/"
+        },
+        {
+          "label": "方案與價格",
+          "url": "https://app.aep.tw/pricing"
         }
       ],
       "screenshots": [],
-      "verification": "2026-12-08 查核。依產品網站整理。語音辨識及輸出的編輯方式待實測。"
+      "verification": "2026-12-25 查核官網與方案價格頁（功能、價格、試用條件）；未註冊帳號，登入後功能未實測。"
     },
     {
       "number": 58,
@@ -1876,12 +1904,15 @@
       "stage": "正式產品",
       "developer": "Structaly",
       "summary": "協助水電材料行及五金供應商整理從 LINE 收到的叫料訊息。",
-      "description": "",
+      "description": "訂單秘書：給五金行、建材行等行業的 LINE 收單工具。師傅在原本的 LINE 群用一句話叫貨，系統整理成訂單卡回在群裡，客人按「✓ 沒錯」成立，不需裝 App 或註冊。同一品項的不同叫法（如四分管／4 分管／4 分水管）教一次後自動對回同一品項；對不準的標「？」請店家確認，不自行猜測；非品項的訊息與閒聊不記成訂單。各客戶群資料隔離，訂單與對帳資料可依期間匯出 CSV。官網明示尚未提供收款金流、物流、庫存、報價單與發票功能。",
       "features": [
-        "將訊息拆成品項與數量。",
-        "可用別名辨識對應品項。"
+        "LINE 群一句話叫貨，整理成訂單卡，客人確認後成立。",
+        "品項別名對照：教一次後不同叫法自動對回同一品項，單位照店家原算法。",
+        "不確定就標「？」詢問，不猜測品項；非品項訊息不誤記。",
+        "截單時間自訂，逾時進單標為加單；打「總表」彙總當日出貨量。",
+        "各客戶資料隔離，訂單與對帳可匯出 CSV。"
       ],
-      "price": "",
+      "price": "早鳥試點價 NT$799／月（限量 10 家），正式價 NT$1,499／月；加 LINE 開始試用。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/order-secretary.html",
       "official_url": "https://structaly.com/trades/hardware",
       "sources": [
@@ -1891,7 +1922,7 @@
         }
       ],
       "screenshots": [],
-      "verification": "2026-12-08 查核。官網有試用入口。缺漏欄位如何處理待實測。"
+      "verification": "2026-12-25 查核官網五金／建材行頁（功能、限制與價格）；未加 LINE、未實際收單測試。"
     },
     {
       "number": 59,
@@ -1901,12 +1932,14 @@
       "stage": "正式產品",
       "developer": "恩加斯達國際",
       "summary": "工程用工媒合平台，提供工班需求刊登、到場打卡及薪資管理流程。",
-      "description": "",
+      "description": "N+workers 工程人力調度平台：連接工程公司與技術工人的派工媒合平台。工程公司發布缺工（工種、人數、地點、日薪），平台依工種、距離與出勤分數排序推薦並派工；工人以手機接案、到場打卡記錄工時，公司確認工時後由平台代付薪資並向公司請款。官網列出的工種含水電配管、消防配管、鋼筋、衛浴安裝、機電、模板、配電盤、拉線、輕隔間、搬運、泥作與粗工打掃。",
       "features": [
-        "雇主可登記事件與需求，工作者接取外勤工作。",
-        "可依定位打卡並保留薪資資訊。"
+        "企業端派工控制台：建立缺工需求，追蹤媒合、到場與請款狀態。",
+        "平台依工種、距離、出勤分數排序推薦工人。",
+        "工人端手機接案、到場打卡，工時即時記錄。",
+        "公司確認工時後平台代付薪資並向公司請款。"
       ],
-      "price": "",
+      "price": "官網未公開平台收費或抽成方式（待確認）；工人日薪由發布缺工的工程公司填寫。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/nplus-workers.html",
       "official_url": "https://workers.nplusstar.ai/",
       "sources": [
@@ -1915,8 +1948,13 @@
           "url": "https://workers.nplusstar.ai/"
         }
       ],
-      "screenshots": [],
-      "verification": "2026-12-08 查核。實際媒合與代收付方式依平台規則。"
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/nplus-workers.webp",
+          "caption": "企業派工控制台示意圖（來源：N+workers 官網）"
+        }
+      ],
+      "verification": "2026-12-25 查核官方網站公開頁（派工流程與工種）；未註冊、未發布缺工或接案實測，收費方式未公開。官方企業派工控制台示意圖已存站內。"
     },
     {
       "number": 60,
@@ -1926,12 +1964,14 @@
       "stage": "測試中",
       "developer": "昶睿系統",
       "summary": "在瀏覽器輸入或口述施工資訊，整理成欄位化的日誌。",
-      "description": "",
+      "description": "昶睿科技「工地日誌」：在工地以口述寫施工日誌的 AI 整理工具，系統依公共工程施工日誌範本欄位整理工項、人數、機具、職安、取樣試驗、通知協力廠商與重要事項，漏填的必填欄位會主動提醒，最後由工地主任確認簽名。照片批次上傳依工地與日期歸檔，缺失可在照片上畫線標記並擬改善通知；無網路時錄音與照片先存手機，連線後自動上傳，簽名後日誌鎖定。免下載 App，手機瀏覽器使用；需線上申請並經審核通過（官網稱通常 3 個工作天內通知）。",
       "features": [
-        "將口述內容拆進施工日誌欄位。",
-        "對必填缺漏提示補填，並提供簽署流程。"
+        "口述整理成施工日誌欄位，漏填提醒；目前以國語為主，台語測試中未開放。",
+        "照片批次歸檔、整天照片一鍵下載附清單；缺失標記與改善通知擬稿。",
+        "離線先存手機、連線自動上傳；簽名後鎖定，可列印官方格式，修改留紀錄。",
+        "錄音、照片與日誌在昶睿台灣機房處理，可洽談部署於客戶機房。"
       ],
-      "price": "",
+      "price": "試用期間在額度內免費（額度僅一次、用完不重新計算，申請頁標示可用量）；正式價格未公開（待確認）。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/crsc-site-log.html",
       "official_url": "https://crsc.com.tw/services/ai-agent/",
       "sources": [
@@ -1941,7 +1981,7 @@
         }
       ],
       "screenshots": [],
-      "verification": "2026-12-08 查核。官方頁面公開試用申請。實際支援的表單版本待確認。"
+      "verification": "2026-12-25 查核官網產品頁（功能、申請審核與試用條件）；未送出申請、未登入實測，正式價格未公開。"
     },
     {
       "number": 61,
@@ -1951,12 +1991,16 @@
       "stage": "正式產品",
       "developer": "ArkiTeki 產品團隊",
       "summary": "由建築業工作流程出發，整理專案、任務與協作資訊。",
-      "description": "",
+      "description": "ArkiTeki PM：營建專案資訊整合平台，串聯 LINE 群組、圖說、文件、甘特圖、會議紀錄與施工日誌，AI 彙整後以每日日報與問答方式回報專案狀況。現場照常傳 LINE，訊息、照片與檔案自動歸檔進對應專案與日期；圖說版本比對以顏色標示新增與刪改，圖面圈選可建立追蹤卡並匯出管制表。導入採預約 Demo 與專人陪跑，官網稱約 4–6 週；瀏覽器與手機、平板皆可使用，不需安裝。",
       "features": [
-        "集中檢視專案任務及進度。",
-        "同一品牌另外提供建築法規查詢。"
+        "AI 問答與每日日報：讀施工日誌、會議紀錄與圖說回答專案狀況，風險與到期事項自動標記。",
+        "LINE 同步整合：群組訊息、照片、檔案自動分類歸檔為專案記事。",
+        "圖說版本對照：新增綠、刪改紅顯色；圖上圈選建立追蹤卡，管制表一鍵匯出。",
+        "甘特圖整合重要節點與檔案上傳時間，交付日與估驗節點倒數。",
+        "雲端施工日誌與週報線上填寫；AI 法規問答、數位會議紀錄、圖說權限管理內建。",
+        "資料權限分級，官網稱 AES-256 加密儲存、TLS 傳輸與異地備份。"
       ],
-      "price": "",
+      "price": "價格未公開，官網採預約 30 分鐘 Demo 方式洽談（待確認）。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/arkiteki-pm.html",
       "official_url": "",
       "sources": [
@@ -1969,8 +2013,13 @@
           "url": "https://arkiteki.com/faq"
         }
       ],
-      "screenshots": [],
-      "verification": "2026-12-08 查核。官網有公開產品頁。與法規資料庫同品牌、功能入口不同。"
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/arkiteki-pm.webp",
+          "caption": "專案首頁示意圖（來源：ArkiTeki 官網）"
+        }
+      ],
+      "verification": "2026-12-25 查核官網 /pm 產品頁（功能、導入方式與 Demo 預約）；未預約 Demo、未登入實測，價格未公開。官方專案首頁示意圖已存站內。"
     },
     {
       "number": 62,
@@ -1980,12 +2029,13 @@
       "stage": "正式產品",
       "developer": "ArkiTeki 產品團隊",
       "summary": "依台灣建築法規的實務問題查找解答與相關條文。",
-      "description": "",
+      "description": "ArkiTeki 建築法規資料庫：針對建築及相關產業的法規查詢平台，可在個人帳號下建立彙整清單、為資料加入筆記與書籤，並與 AI 對話探索資料庫內容；完整功能需免費註冊後使用，未註冊時公開頁僅顯示平台介紹與登入入口。",
       "features": [
-        "以常見建築問題作為入口。",
-        "供查詢規範及建築工作常見疑問。"
+        "法規資料查詢：以常見建築問題作為入口，查詢規範及建築工作常見疑問。",
+        "個人彙整清單：登入後建立清單、筆記與書籤。",
+        "AI 對話探索資料庫內容，並可將知識分享給團隊。"
       ],
-      "price": "",
+      "price": "可免費註冊體驗完整功能（官網標示）；付費方案價格未公開（待確認）。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/arkiteki-regulations.html",
       "official_url": "",
       "sources": [
@@ -1995,7 +2045,7 @@
         }
       ],
       "screenshots": [],
-      "verification": "2026-12-08 查核。與 ArkiTeki PM 同品牌，這裡記的是獨立的法規查詢入口。"
+      "verification": "2026-12-25 查核官網 /faq 公開頁：現為平台介紹加免費註冊／登入入口，未註冊未登入，資料庫內查詢功能未實測。付費方案價格待確認。"
     },
     {
       "number": 63,
@@ -2005,12 +2055,15 @@
       "stage": "正式產品",
       "developer": "營造學院",
       "summary": "用 Excel VBA 協助填寫台灣公共工程施工日誌。",
-      "description": "",
+      "description": "半自動化公共工程施工日誌（Excel VBA 巨集版）：匯入機關標單（ODS／XLS／XLSX）自動整合明細、建立分項工作表與統計表，之後每天選日期、填完成數量、出工與材料、重要記事、勾職安檢查，日誌與監造報表（附表五）自動連動產出。僅適用公共工程格式，民間工程不適用；需桌面版 Excel 並允許巨集，不支援 Excel 線上版與 Google 試算表。",
       "features": [
-        "在 Excel 依公共工程日誌格式填寫。",
-        "可讀取工程進度相關資料，供日誌整理使用。"
+        "匯入標單自動建表，支援三／四／五層與天干工項編號、間接費用三種處理模式。",
+        "開工、完工、工期三者連動；展延、不計工期、停工與工作天計期自動處理。",
+        "實際進度由每日數量自動加總，預定進度依分類權重計算，可鎖定已提報進度。",
+        "監造報表（附表五）與日誌連動，逐日翻頁與匯出 PDF；區間列印／轉 PDF。",
+        "舊版資料匯入新版、職安勾選同步、技術士簽章表；可被同站「半自動化總體進度網圖」讀取產出甘特圖與 S 曲線（另售）。"
       ],
-      "price": "",
+      "price": "單機授權 NT$599（買斷、個人永久授權，一組序號一台電腦）；第二台加購 NT$399；企業授權 5 台以上每台 NT$399–499。首次啟用需連網，後續版本更新免費下載。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/engineering-academy-log.html",
       "official_url": "https://school.engineeringlifetw.com/courses/construction-log",
       "sources": [
@@ -2019,8 +2072,13 @@
           "url": "https://school.engineeringlifetw.com/courses/construction-log"
         }
       ],
-      "screenshots": [],
-      "verification": "2026-12-08 查核。公開頁面列出工具和使用方式，操作環境為 Excel。"
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/engineering-academy-log.webp",
+          "caption": "施工日誌範例畫面（來源：營造學院官方商品頁）"
+        }
+      ],
+      "verification": "2026-12-25 查核營造學院官方商品頁：目前版本 Windows V1.9.7、Mac V1.9.8（2026 年 12 月），價格與授權如上；未購買、未下載巨集實測。官方範例畫面已存站內。"
     },
     {
       "number": 64,
@@ -2030,12 +2088,15 @@
       "stage": "正式產品",
       "developer": "營造學院",
       "summary": "在 Word 內批次貼入工程照片，協助整理施工照片表。",
-      "description": "",
+      "description": "半自動化貼施工照片（Word VBA 巨集版）：裝在桌面版 Word 裡的巨集增益集，把整批工地照片一次貼進使用者自己的 Word 照片表（不含照片表範本），依拍攝時間排序、自動加頁並壓日期章。適用 Windows 版 Word 2016／2019／2021／Microsoft 365 與 Microsoft 365 或 Office 2024 以上的 Mac 版 Word；網頁版、手機平板與 WPS 不能用。",
       "features": [
-        "以 Word 巨集批次處理照片。",
-        "可用於工程照片表格的排版。"
+        "整批照片一次貼入自己的 Word 照片表，大小與位置與照片表一致，依拍攝時間自動排序、頁數不足自動加頁。",
+        "日期章自動壓上：可選拍攝日期、指定日期或不加，格式、字級、顏色可調，貼完可單獨修改。",
+        "以照片資料夾名稱或檔名一次填入說明格；匯出 PDF 檔名自動帶日期。",
+        "貼錯可 Ctrl+Z 整批復原；互換、插入、刪除照片後自動遞補，日期章與說明跟著走。",
+        "使用限制：照片表每格大小須一致、表格不能放在文字方塊、範本只留一頁、首次至少貼滿第一頁。"
       ],
-      "price": "",
+      "price": "單機授權 NT$699（買斷、個人永久授權，一組序號一台電腦）；同一使用者第二台電腦加購授權 NT$499。首次啟用需連網，之後不需；後續版本更新免費下載。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/engineering-academy-photo.html",
       "official_url": "https://school.engineeringlifetw.com/courses/photo-paste",
       "sources": [
@@ -2044,8 +2105,13 @@
           "url": "https://school.engineeringlifetw.com/courses/photo-paste"
         }
       ],
-      "screenshots": [],
-      "verification": "2026-12-08 查核。公開頁面有使用說明，工具在桌面版 Word 執行。"
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/engineering-academy-photo.webp",
+          "caption": "產品封面圖（來源：營造學院官方商品頁）"
+        }
+      ],
+      "verification": "2026-12-25 查核營造學院官方商品頁：價格、授權、適用 Word 版本與使用限制如上；未購買、未下載巨集實測。官方封面圖已存站內。"
     },
     {
       "number": 65,
@@ -2301,13 +2367,15 @@
       "stage": "正式產品",
       "developer": "潮宇智能科技有限公司／Tideverse",
       "summary": "按空間和檢查項目記錄驗屋缺失，產出報告並追蹤複驗。",
-      "description": "",
+      "description": "屋檢Plus（Inspection+，潮宇智能科技）：現場檢驗與報告 App，適用房屋檢驗、工程驗收、裝修完工驗收、租屋與公設點交、屋主自驗。註冊選身分即帶入對應檢驗方案（如新成屋、裝修完工驗收、租屋點交項目表），現場拍照標註缺失、離線記錄連線後同步，自動排成 PDF 報告，簽名後當場交付；委託人可在 App 查看結果與報告。專業報告可換公司 Logo、品牌色、封面與版型。",
       "features": [
-        "現場可離線拍照、畫記和記錄缺失，連線後同步。",
-        "可用自家品牌版型出報告，並依案件權限提供屋主查看。",
-        "可帶出前次缺失進行複驗。相容機型可用 LiDAR 量測現場。"
+        "依身分帶入檢驗方案，也可勾選標準表或上傳自己的檢驗表由 AI 建項目後核對。",
+        "現場拍照標註缺失、離線記錄自動同步、平面圖與 LiDAR 掃描。",
+        "標準報告免費輸出；專業報告含品牌版型、印章與雙方簽名、AI 總評與報告檢查。",
+        "線上預約、案件管理、多人共用公司帳戶同時編輯、線上版報告分享。",
+        "AI 建議缺失描述；影片與附件空間依方案。"
       ],
-      "price": "標準報告免費且不限份數；報告點數 5 點 NT$490、20 點 NT$1,690（App 內購買）",
+      "price": "免費版：標準報告免費且不限份數（每案最多 10 個空間）。專業報告依檢驗紀錄筆數計費：按次付每 100 筆 NT$100（每份不足 100 筆以 100 筆計）；基礎 NT$990／月含 1,200 筆、超出每 100 筆 NT$95；進階 NT$2,490／月含 3,500 筆、超出每 100 筆 NT$85。月付自動續期可隨時取消。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/inspection-plus.html",
       "official_url": "https://inspectionplus.tideverse.com.tw/",
       "sources": [
@@ -2320,12 +2388,21 @@
           "url": "https://inspectionplus.tideverse.com.tw/"
         },
         {
+          "label": "收費方式",
+          "url": "https://inspectionplus.tideverse.com.tw/pricing/"
+        },
+        {
           "label": "官方隱私權政策",
           "url": "https://inspectionplus.tideverse.com.tw/privacy/"
         }
       ],
-      "screenshots": [],
-      "verification": "2026-12-15 查核台灣 App Store 版本 1.0.25。商店明列標準報告免費且不限份數，專業報告、AI 報告檢查等付費功能依檢驗紀錄筆數計費；內購標示 5 點 NT$490、20 點 NT$1,690。功能依官方說明，尚未實測。官方隱私權政策列出潮宇智能科技有限公司的台灣統編與新北市營業地址。"
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/inspection-plus.webp",
+          "caption": "專業報告封面示意圖（來源：屋檢Plus 官網）"
+        }
+      ],
+      "verification": "2026-12-25 查核官網與收費頁：計費已改為依檢驗紀錄筆數（原條目的報告點數價格已移除並更新如上）；未下載 App、未註冊實測。官方報告封面示意圖已存站內。"
     },
     {
       "number": 75,
