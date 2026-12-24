@@ -2763,12 +2763,20 @@
       "施工日誌（依貼文附圖文字）。"
     ],
     "price": "待確認；公開貼文未提及價格。",
-    "verification": "2026-12-24 依作者 2026-12-24 Threads 貼文附圖核實，並以公開搜尋查官網與商店頁，未查得對應頁面，未實際安裝操作。平台、登入／離線方式、價格、開發者所在地與產品圖片待確認（貼文附圖未取得可存站內之圖檔）。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。",
+    "verification": "2026-12-24 依作者 2026-12-24 Threads 貼文附圖核實，並以公開搜尋查官網與商店頁，未查得對應頁面，未實際安裝操作。平台、登入／離線方式、價格與開發者所在地待確認；產品宣傳圖取自作者 Threads 原貼文附圖。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。",
     "sources": [
       [
         "Threads 作者貼文",
         "https://www.threads.com/@zhuwu.app/post/DhTJw1wGNip"
       ]
+    ],
+    "screenshots": [
+      {
+        "file": "zhuwu-app.webp",
+        "caption": "產品宣傳圖（來源：作者 Threads 原貼文附圖）",
+        "width": 480,
+        "height": 480
+      }
     ]
   },
   {
