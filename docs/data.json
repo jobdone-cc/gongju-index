@@ -4,7 +4,7 @@
   "base_url": "https://jobdone-cc.github.io/gongju-index/",
   "llms_txt": "https://jobdone-cc.github.io/gongju-index/llms.txt",
   "sitemap": "https://jobdone-cc.github.io/gongju-index/sitemap.xml",
-  "count": 115,
+  "count": 122,
   "tools": [
     {
       "number": 1,
@@ -3730,6 +3730,202 @@
     },
     {
       "number": 115,
+      "id": "vincent-chen-site-office-app",
+      "name": "營建辦公整合軟體（Vincent Chen）",
+      "category": "案場管理",
+      "stage": "社群線索",
+      "developer": "Vincent Chen（Threads @jkicvip.chen）；自述為營建業內勤人員，公司主體與所在地待確認",
+      "summary": "文章稱：營建業內勤自製軟體：3D 展示廳介面，含標案搜尋、工程計算、會議紀錄、專案計畫與題庫模組，跨手機／平板／電腦。",
+      "description": "依作者 2026-12-25 Threads 貼文，作者自述為營建業內勤人員，自行開發處理常見工地事務的軟體，開啟為 3D 展示廳介面，模組含標案搜尋、工程計算、會議紀錄、專案計畫、舒壓遊戲與學習題庫，支援手機、平板與電腦及 iOS／Android。作者邀請留言並提供 email 索取軟體，未附產品名稱、官網或商店連結；2026-12-26 公開搜尋未查得對應產品頁。",
+      "features": [
+        "3D 展示廳式主介面（依貼文）。",
+        "標案搜尋、工程計算、會議紀錄、專案計畫模組。",
+        "學習題庫與舒壓遊戲模組。",
+        "跨裝置：手機、平板、電腦，iOS／Android（依貼文）。"
+      ],
+      "price": "待確認；公開貼文未提及價格，取得方式為留言提供 email 索取。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/vincent-chen-site-office-app.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@jkicvip.chen/post/DhXECb2o_Kb"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-26 依作者 2026-12-25 Threads 貼文核實，公開搜尋未查得官網或商店頁，未實際操作。產品名稱、登入／資料儲存與開放範圍待確認，條目未附產品圖片（貼文為純文字）。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
+    },
+    {
+      "number": 116,
+      "id": "taiwan-engineering-camera-parislai",
+      "name": "台灣工程相機－施工照片・前後對照PDF報告",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "ParisLai（Google Play 開發者名稱，依使用者貼文截圖）；所在地待確認",
+      "summary": "Android 工程相機 App：施工照片整理、前後對照與 PDF 報告，2026-12-21 更新照片比例設定。",
+      "description": "依 2026-12-25 Threads 使用者貼文所附 Google Play 頁面截圖，App 名稱為「台灣工程相機－施工照片・前後對照PDF報告」，開發者 ParisLai，商店頁「最新消息」顯示 2026-12-21 更新新增照片比例設定；貼文者自述下載後於工地查驗時使用，整理施工照片不需在手機相簿中翻找。2026-12-26 公開搜尋未查得對應商店頁連結與完整功能說明，價格、版本與登入／離線方式待確認。",
+      "features": [
+        "施工照片整理（依貼文與商店頁標題）。",
+        "前後對照與 PDF 報告（依商店頁標題）。",
+        "照片比例設定（2026-12-21 更新，依商店頁截圖）。"
+      ],
+      "price": "待確認；公開來源未查得價格。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/taiwan-engineering-camera-parislai.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 使用者貼文（含商店頁截圖）",
+          "url": "https://www.threads.com/@g.d.c6223/post/DhXwD76HT_D"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-26 依 2026-12-25 Threads 使用者貼文與其 Google Play 頁面截圖核實，公開搜尋未查得對應商店頁，未實際安裝操作。開發者所在地、版本、價格、登入／離線與產品圖片待確認。"
+    },
+    {
+      "number": 117,
+      "id": "gongdiphoto",
+      "name": "工地照片助理",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "工地照片助理（Threads @gongdiphoto，官方站 gongdiphoto.com，LINE 官方帳號 @369tsgba）；公司主體待確認",
+      "summary": "免裝 App 的 LINE 工地照片整理服務：傳照片到 LINE 後選案場／工種／日期歸檔，可 ZIP 匯出或 Windows 自動同步，NT$299 起。",
+      "description": "依官方站（2026-12-26 查核）與作者 2026-12-25 Threads 教學影片，使用者不需安裝新 App，加 LINE 官方帳號 @369tsgba 後傳送工地照片，在手機上選擇案場、工種與日期確認，未確認照片留在「待確認」不自動猜日期；整理不修改原始照片。可一鍵下載 ZIP 交付，付費會員可安裝 Windows 10／11 同步工具，開機自動把已確認照片副本依「案場／工種／日期」歸檔到指定資料夾（本機、iCloud 或 Google 雲端硬碟資料夾）。免費試用 14 天共 200 張，試用期滿後照片保留 30 天僅供查看與下載，之後刪除雲端照片；付費以信用卡一次付清、每次開通 30 天、無自動扣款，到期後 3 天寬限期仍可上傳。",
+      "features": [
+        "LINE 傳照片收件，免安裝 App。",
+        "手機核對案場／工種／日期，未確認照片待確認、不猜日期。",
+        "ZIP 一鍵匯出交付。",
+        "Windows 10／11 同步工具自動歸檔副本（案場／工種／日期），不移動、不修改原照。",
+        "免費試用 14 天／200 張；付費每次開通 30 天、無自動扣款。"
+      ],
+      "price": "免費試用 14 天（共 200 張）；付費 NT$299 起／30 天（依作者影片），無自動扣款，完整方案待確認。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/gongdiphoto.html",
+      "official_url": "https://gongdiphoto.com",
+      "sources": [
+        {
+          "label": "官方網站",
+          "url": "https://gongdiphoto.com"
+        },
+        {
+          "label": "Threads 作者教學影片",
+          "url": "https://www.threads.com/@gongdiphoto/post/DhXzwu4CHbw"
+        },
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@gongdiphoto/post/DhX1bQKiSl1"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-26 依作者 2026-12-25 Threads 兩篇貼文（教學影片與整理方法）與官方站 gongdiphoto.com 首頁核實，未加 LINE 實測。公司主體、完整價格方案與產品圖片待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
+    },
+    {
+      "number": 118,
+      "id": "renonod",
+      "name": "追加簿 RenoNod",
+      "category": "案場管理",
+      "stage": "測試中",
+      "developer": "阿黃（Threads @renonod.tw）；公司主體與所在地待確認",
+      "summary": "裝修追加管理小工具：現場記錄追加項目、費用與工期，產生 LINE 確認連結，屋主免註冊點選同意並留存 PDF 紀錄。",
+      "description": "依作者 2026-12-24 Threads 貼文，RenoNod（追加簿）為室內設計師與統包管理屋主追加需求的工具：現場記錄追加項目、費用與工期，產生 LINE 訊息與確認連結傳給屋主；屋主不需註冊或安裝 App，開啟連結查看明細並點選同意追加，系統留存身分與時間戳確認紀錄，可存為 PDF。網站示範由現場開單、屋主確認到結算對帳的流程，另含訂料前材料確認、完工確認與交屋後保固通知，皆可經 LINE 分享。作者提供免費試用（5 筆追加、14 天）並邀請設計與營建從業者測試回饋；2026-12-26 公開搜尋未查得對應官網連結。",
+      "features": [
+        "現場記錄追加項目、費用與工期。",
+        "產生 LINE 確認訊息與連結，屋主免註冊、免安裝 App。",
+        "屋主線上同意確認，留存身分與時間戳，可存 PDF。",
+        "結算對帳流程示範。",
+        "材料確認、完工確認、保固通知經 LINE 分享。",
+        "免費試用：5 筆追加／14 天（依貼文）。"
+      ],
+      "price": "免費試用 5 筆追加／14 天；正式價格待確認。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/renonod.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@renonod.tw/post/DhUK79FklVi"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-26 依作者 2026-12-24 Threads 貼文核實，公開搜尋未查得對應官網，未實際操作。官網連結、正式價格、登入方式與產品圖片待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
+    },
+    {
+      "number": 119,
+      "id": "tuoyu-starring-ai-admin",
+      "name": "星環智務中心（拓域科技）",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "拓域科技（Threads @tuoyufrontier）；自述位於高雄，公司登記資訊待確認",
+      "summary": "面向小型工程承包商的 AI 行政團隊服務：經 LINE 委派報價、請款、派工與薪資計算，官網示範辦公室免登入可看。",
+      "description": "依作者 2026-12-26 Threads 貼文，拓域科技宣布星環智務中心官方網站上線，自述為高雄的 AI 行政團隊服務提供者，目標客群為 10 人以下工程承包商與中小企業主；報價、請款、派工、薪資計算等行政工作委派 AI 員工團隊，經 LINE 操作。服務分三組：工地後勤團隊（秘書長 Kelly 帶領）、電商營運團隊與中小企業行銷部門。作者表示官網示範辦公室免登入可查看，連結在個人檔案，價格與示範需私訊詢問；2026-12-26 公開搜尋未查得對應官網。",
+      "features": [
+        "AI 行政團隊經 LINE 委派：報價、請款、派工、薪資計算（依貼文）。",
+        "工地後勤、電商營運、行銷三組服務。",
+        "官網示範辦公室免登入查看（依貼文，連結未取得）。"
+      ],
+      "price": "待確認；作者表示需私訊詢問示範與價格。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/tuoyu-starring-ai-admin.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@tuoyufrontier/post/DhYMGURGHAq"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-26 依作者 2026-12-26 Threads 貼文核實，公開搜尋未查得對應官網，未實際操作示範。官網連結、價格、服務交付方式與產品圖片待確認。"
+    },
+    {
+      "number": 120,
+      "id": "zhuang-dispatch-line-ai",
+      "name": "LINE 一行字派工系統（莊永勝）",
+      "category": "工班派工",
+      "stage": "社群線索",
+      "developer": "莊永勝（依視界學院 Threads 貼文）；公司主體與所在地待確認",
+      "summary": "文章稱：工班派工系統：手機打一行字，AI 入系統並通知工人，依工人設定自動翻譯越南文／印尼文，LINE 綁定即時派工。",
+      "description": "依視界學院 2026-12-25 Threads 貼文，莊永勝於 2026-12-20 成果發表展示其派工／出勤系統：他帶領工班，先前付費買的完整系統因夜間照顧孩子無法開電腦而未使用，改為手機打一行字，AI 將派工內容入系統、通知工人，並依每位工人設定自動翻譯為越南文或印尼文；現場示範讓聽眾綁定 LINE 後即時派工。2026-12-26 公開搜尋未查得對應產品官網，產品正式名稱、價格與開放範圍待確認。",
+      "features": [
+        "手機輸入一行字完成派工，AI 入系統（依貼文）。",
+        "自動通知工人，LINE 綁定接收。",
+        "依工人設定自動翻譯越南文／印尼文。"
+      ],
+      "price": "待確認；公開貼文未提及價格或公開提供方式。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/zhuang-dispatch-line-ai.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 視界學院貼文",
+          "url": "https://www.threads.com/@visioneco.aiedu/post/DhWmkH3iPrx"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-26 依視界學院 2026-12-25 Threads 貼文核實，公開搜尋未查得對應官網，未實際操作。產品正式名稱、開發者主體、價格與產品圖片待確認。貼文未述明以何種工具開發，不標記 Vibe Coding。"
+    },
+    {
+      "number": 121,
+      "id": "hunterchien-labor-split",
+      "name": "點工分攤計算小程式（HunterChien）",
+      "category": "工班派工",
+      "stage": "社群線索",
+      "developer": "投稿者自述：HunterChien；個人工具，公司主體與所在地待確認（投稿身分未確認）",
+      "summary": "文章稱：點工分攤計算工具：讀取各類型 Excel 日報的工班出工數，依廠商比重與特別扣工計算各廠商應分擔點工。",
+      "description": "投稿者自述：計算點工要分擔給各廠商多少的工具，可讀取各類型 Excel 日報、讀取各工班出工數；可調整分攤比重（例如汙工未清理的廠商比重 1.2，原本分 10 工變 12 工，其餘廠商分比減少）；另有特別扣工（例如廠商借點工）直接扣該廠商，分攤時先排除該工。投稿附 YouTube 影片連結；2026-12-26 查核未實際操作，平台、取得方式與價格待確認。",
+      "features": [
+        "讀取各類型 Excel 日報與工班出工數（投稿者自述）。",
+        "廠商分攤比重調整，連動其餘廠商分比。",
+        "特別扣工：借點工等直接扣該廠商，分攤先排除。"
+      ],
+      "price": "待確認；投稿未提及價格或取得方式。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/hunterchien-labor-split.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "投稿者提供的 YouTube 影片",
+          "url": "https://youtu.be/JxdoJzcLbVw?si=Qcl9n9mGpVknyDUz"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-26 依網站投稿（2026-12-25 收到）核實，投稿內容標為投稿者自述，未實際操作，YouTube 影片未讀。平台、取得方式、價格與產品圖片待確認。"
+    },
+    {
+      "number": 122,
       "id": "miao-construction",
       "name": "喵總工 - 工程相機・施工日誌與監工",
       "category": "施工日誌",
