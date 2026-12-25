@@ -135,7 +135,7 @@
    "工程帳本分收款、付款，管理預付款和沖銷，提供財務報表。",
    "合約、設計圖和估價單集中存放；工程行事曆、節點提醒、QR 進專案及 LINE 登入。"
   ],
-  "verification": "GPS／QR 是出勤紀錄方法，不自動構成無法造假的證明；薪資、會計與權限的實際深度仍需驗證。",
+  "verification": "GPS／QR 是出勤紀錄方法，不自動構成無法造假的證明；薪資、會計與權限的實際深度仍需驗證。 2026-12-26 查核官網：僅標示免費註冊，未公開訂閱方案金額，價格待確認；官網未見免登入 demo。",
   "screenshots": [
    {
     "file": "01-store.webp",
@@ -563,7 +563,7 @@
    "工班後台材料管理記錄單價、價格走勢與調價歷程；報價系統分步驟建立，可由服務庫帶入並記錄內部成本。",
    "工班後台資料可匯出 CSV 與備份，手機 App 與網頁後台即時同步。"
   ],
-  "verification": "AI 寫入需確認，正式報價不自動發布。Facebook 未具名工班 App 貼文與此品牌功能相似，未確認前不重複計數。2026-12-24 依開發者陳健偉 2026-12-22 Facebook 社團貼文補入網頁版「工班後台」改版功能，未實測；該貼文附圖因 Facebook 頁面未提供可存站內之圖檔，未取得圖片。",
+  "verification": "AI 寫入需確認，正式報價不自動發布。Facebook 未具名工班 App 貼文與此品牌功能相似，未確認前不重複計數。2026-12-24 依開發者陳健偉 2026-12-22 Facebook 社團貼文補入網頁版「工班後台」改版功能，未實測；該貼文附圖因 Facebook 頁面未提供可存站內之圖檔，未取得圖片。 2026-12-26 查核台灣 App Store 與官網補入價格：版本 2.0.0，12 月 14 日更新（離線施工模式、Google Drive 自動備份、每日施工紀錄、品管查驗簽名 PDF、照片標註、營建快查工具、單人方案、Apple Watch 等）；網頁版工班後台入口為 app.zhanshenpneumatic.com/boss，登入碼由手機 App 取得，未登入操作。",
   "screenshots": [
    {
     "file": "02-store.webp",
@@ -604,8 +604,13 @@
    [
     "開發者 Facebook 社團貼文（工班後台改版）",
     "https://facebook.com/groups/1487063801618194/permalink/4826513451006529/"
+   ],
+   [
+    "官方網站",
+    "https://app.zhanshenpneumatic.com/en"
    ]
-  ]
+  ],
+  "price": "App 免費下載、計算工具免費、被邀請師傅免費；工班 PRO 訂閱（3 天免費試用）：單人版 NT$120／月（年 NT$1,200）、新手版 NT$200／月（年 NT$2,000，2 人）、基礎版 NT$290／月（年 NT$2,900，3 人）、標準版 NT$450／月（年 NT$4,500，5 人）、進階版 NT$640／月（年 NT$6,400，8 人）、專業版 NT$1,500／月（年 NT$15,000，至 35 人）；移除廣告 NT$90"
  },
  {
   "id": "p18",
@@ -622,7 +627,7 @@
    "客戶和師傅通訊簿，施工地址、電話與 LINE；可直接聯絡。",
    "施工前中後照片、合約或單據附件、留言與日誌；付費團隊帳號有編輯及檢視權限。"
   ],
-  "verification": "版本記錄提單機使用，但資料哪些在本機、哪些需雲端，應逐項核對。未見完整工程排程前置網路或公共工程表單承諾。",
+  "verification": "版本記錄提單機使用，但資料哪些在本機、哪些需雲端，應逐項核對。未見完整工程排程前置網路或公共工程表單承諾。 2026-12-26 查核商店頁補入價格：iOS 版 4.2（9 月 12 日）、Google Play 版 4.2.1（2026-09-11）。",
   "screenshots": [
    {
     "file": "03-search.webp",
@@ -652,7 +657,8 @@
     "Google Play",
     "https://play.google.com/store/apps/details?id=com.cenho.workcrew"
    ]
-  ]
+  ],
+  "price": "App 免費下載，未訂閱可單機使用；訂閱解鎖員工帳號（編輯／檢視權限，同一公司帳號協同），App Store 內購為自動每月訂閱（搜尋僅取得 USD 11.99 標示，台灣 NT$ 金額待確認）"
  },
  {
   "id": "p19",
@@ -669,7 +675,7 @@
    "團隊與案件授權可邀請或移除成員，個人及團隊資料與網頁版同步。",
    "產品家族另含業主版與快速報價系統；快速報價頁介紹客戶回簽後可查簽名與時間的 PDF。"
   ],
-  "verification": "ERP 名稱不等於已包含完整總帳、稅務或採購模組；每個 App 可操作的功能需分別核對。",
+  "verification": "ERP 名稱不等於已包含完整總帳、稅務或採購模組；每個 App 可操作的功能需分別核對。 2026-12-26 查核官網定價頁補入價格與官網連結：Google Play 版 2026-12-17 更新。",
   "screenshots": [
    {
     "file": "04-store.webp",
@@ -698,8 +704,13 @@
    [
     "快速報價",
     "https://apps.apple.com/tw/app/%E6%98%93%E8%A3%9D%E4%BF%AE-%E5%BF%AB%E9%80%9F%E5%A0%B1%E5%83%B9%E7%B3%BB%E7%B5%B1/id6739277694"
+   ],
+   [
+    "官方網站（定價）",
+    "https://www.ezid.com.tw/pricing"
    ]
-  ]
+  ],
+  "price": "App 免費下載；官網定價（未稅）：推廣版 NT$660／月（1 人）、標準版 NT$3,000／月（含 3 位使用者）、專業版 NT$9,000／月（含 7 位）、旗艦版 NT$18,000／月（含 17 位）；超額加購使用者 NT$520／位"
  },
  {
   "id": "p20",
@@ -1861,12 +1872,15 @@
   "stage": "正式產品",
   "developer": "三商電腦",
   "summary": "派發維修與外勤服務工單，讓到場人員回填工作紀錄。",
-  "description": "",
+  "description": "Android App 加 Web 後台的外勤與維修派工系統（三商電腦）。現場人員以 App 打卡、接單與回報，管理者以 Web 看行程與任務儀表板；需註冊帳號使用，未查到免登入 demo。",
   "features": [
-   "現場人員接單並回填處理結果。",
-   "支援照片等工單紀錄。"
+   "考勤打卡（WiFi／NFC／GPS）、線上排班、請假加班簽核與薪資計算。",
+   "任務派工與工作回報、電子表單與行動簽核。",
+   "維修管理：定期保養排程、報修指派、工單與設備／合約管理。",
+   "巡檢管理：自訂巡檢點與路線，QR Code／NFC 檢核。",
+   "客戶管理、里程油資計算與 BI 報表。"
   ],
-  "verification": "2026-12-08 查核。Google Play 有產品頁，官網列出台灣外勤應用案例。",
+  "verification": "2026-12-26 查核官網與 Google Play：Play 更新日期 2026-12-10（優化使用體驗、修正已知問題），版本號未顯示。未註冊帳號、未實際操作；付費金額與 iOS 版是否存在待確認。圖片為官網產品圖。",
   "sources": [
    [
     "Google Play",
@@ -1875,7 +1889,20 @@
    [
     "官網應用案例",
     "https://www.servicejdc.com/successcase-zhi-bang.html"
+   ],
+   [
+    "官方網站",
+    "https://www.servicejdc.com/"
    ]
+  ],
+  "price": "五人以下入門版免費使用（官網與 Google Play 說明）；付費方案金額未公開，需諮詢",
+  "screenshots": [
+   {
+    "file": "servicejdc.webp",
+    "caption": "產品功能示意圖（來源：外勤筋斗雲官網）",
+    "width": 1200,
+    "height": 464
+   }
   ]
  },
  {
@@ -1885,21 +1912,36 @@
   "stage": "正式產品",
   "developer": "國霖機電",
   "summary": "用於社區與建物機電設備維護服務，供客戶查詢維護資訊。",
-  "description": "",
+  "description": "國霖機電合約客戶用的線上報修 App（國霖報修）：點選方式報修、查叫修進度與保養日；使用資格限合約客戶，需帳號登入，一帳號可管理多個社區。另有電腦版報修系統。",
   "features": [
-   "服務涵蓋建物設備維保。",
-   "客戶可透過服務入口或 App 連結維護作業。"
+   "點選方式報修，免輸入設備資料。",
+   "叫修進度主動通知，完修後可評分回饋。",
+   "查詢當月及次月保養日。",
+   "同一帳號管理多個社區。"
   ],
-  "verification": "2026-12-08 查核。有台灣公司官網及商店資料，使用資格依維保服務安排。",
+  "verification": "2026-12-26 查核官網與商店頁：官網連結的 App 為「國霖報修」（Android tw.com.wistrend.goingrepair，2026-04-14 更新；iOS 版 0.0.20，2024-10-30），原條目所記 Play id tw.com.goingnet.goingapp 查無公開資料，已改以官網連結為準。未登入實際操作。圖片為官網 App 示意圖。",
   "sources": [
    [
     "公司官網",
     "https://www.goingnet.com.tw/home/index?lang=zh"
    ],
    [
-    "Google Play",
-    "https://play.google.com/store/apps/details?id=tw.com.goingnet.goingapp"
+    "Google Play（國霖報修）",
+    "https://play.google.com/store/apps/details?id=tw.com.wistrend.goingrepair"
+   ],
+   [
+    "App Store（國霖報修）",
+    "https://apps.apple.com/us/app/%E5%9C%8B%E9%9C%96%E5%A0%B1%E4%BF%AE/id1502051274?l=zh-Hant-TW"
    ]
+  ],
+  "price": "免費下載；限國霖機電合約客戶使用（需帳號）",
+  "screenshots": [
+   {
+    "file": "goingnet-facility.webp",
+    "caption": "國霖報修 App 畫面（來源：國霖機電官網）",
+    "width": 960,
+    "height": 368
+   }
   ]
  },
  {
@@ -1999,18 +2041,25 @@
   "market": "台灣關聯待確認",
   "developer": "YANGLI CHEN",
   "summary": "將工地照片分成施工前、中、後等區段，標註後輸出 A4 PDF。",
-  "description": "",
+  "description": "iPhone／iPad／Mac／Apple Vision 與 Android（9.0 以上）工地照片轉 PDF 工具，完全離線、免註冊免登入，資料只存裝置。照片依範本分段整理後輸出 A4 PDF，可經 Email／LINE／AirDrop 分享。",
   "features": [
-   "可記錄拍攝時間與 GPS，並加上文字、箭頭或圈選。",
-   "照片可依範本分類。報表可在離線環境生成，再透過 LINE 或其他方式分享。"
+   "照片依範本分段（施工前／中／後、OK／注意／修繕），自動記錄 GPS 與時間戳。",
+   "照片標註（箭頭／圈選／手寫，支援 Apple Pencil）與語音轉文字說明。",
+   "產生 A4 PDF（每頁 4 張，可加封面頁）；v1.7 新增 Shot List 拍攝清單與一次匯入最多 100 張照片依拍攝時間排序。",
+   "完全離線、免註冊免登入，資料只存裝置。"
   ],
-  "verification": "2026-12-08 查核。台灣 App Store 已上架。台灣商店提供繁中說明。開發者所在地與對台灣工程業的專門支援待確認。",
+  "verification": "2026-12-26 查核 App Store 與官方支援頁：iOS 版 1.7.0，12 月 18 日更新（Shot List、批次匯入、封面主圖）。未實機安裝；台灣區 Pro 價格與商店截圖未取得。",
   "sources": [
    [
     "台灣 App Store",
     "https://apps.apple.com/tw/app/genbalog-%E5%B7%A5%E5%9C%B0%E7%85%A7%E7%89%87%E8%BD%89pdf%E5%B7%A5%E7%A8%8B%E5%A0%B1%E5%91%8A%E6%9B%B8/id6770864162"
+   ],
+   [
+    "官方支援頁",
+    "https://freetokyolabs.com/genbalog/en/support.html"
    ]
-  ]
+  ],
+  "price": "免費下載＋App 內購買；免費版每月 5 份 PDF（歷史保留最近 5 份，PDF 含 Genbalog 字樣）；Pro 月／年訂閱（3 天免費試用）解鎖無限 PDF、公司表頭、自訂範本與 ZIP 匯出，台灣區 NT$ 價格待確認"
  },
  {
   "id": "engineering-assistant",
@@ -2041,13 +2090,14 @@
   "market": "台灣關聯待確認",
   "developer": "YU-CHUAN CHEN",
   "summary": "按地址與樓層整理工程現勘照片，附量測結果和平面圖。",
-  "description": "",
+  "description": "iPhone／iPad（iOS／iPadOS 17.0 以上）、Mac（macOS 14.0 以上、Apple M1 以上）與 Apple Vision 的工程現況調查紀錄相機；無伺服器、無帳號，資料存裝置專案資料夾。量測與平面圖掃描需 ARKit，自動描牆需 LiDAR。",
   "features": [
-   "照片可帶案號、地址、樓層及經緯度，另存無浮水印原圖。",
-   "支援機型可用 AR 量測，具光達的機型可輔助描牆。",
-   "可輸出 PDF、Word 照片報告和 CSV 量測資料。"
+   "拍照浮水印：專案名稱、地址、樓層、日期時間、經緯度、照片說明、量測結果、公司抬頭與 Logo、案號，可開關並保留無浮水印原圖。",
+   "AR 量測長度、距離、面積、傾角（數值標示「≈」）。",
+   "LiDAR 機型自動描牆掃描平面圖，其餘手動描牆；照片編號與拍攝方向標於平面圖。",
+   "單一專案多地址多樓層；輸出 PDF／Word 照片報告、CSV 資料表，專案可 zip 匯出匯入。"
   ],
-  "verification": "2026-12-08 查核。台灣 App Store 已上架。公開資料列有繁中介面及新台幣方案。開發者所在地及台灣場域案例待確認。",
+  "verification": "2026-12-26 查核 App Store 與開發者支援頁：版本 1.3.1，10 月 28 日更新（商店頁未標年份）。未實機安裝；商店截圖未取得。",
   "sources": [
    [
     "台灣 App Store",
@@ -2057,7 +2107,8 @@
     "開發者支援頁",
     "https://hengyuegit.github.io/hyec-app-site/"
    ]
-  ]
+  ],
+  "price": "免費下載；安裝後 30 天免費使用全部功能（不需付款資訊），之後自動續訂：月 NT$100／季 NT$250／年 NT$790；到期後停止拍攝新照片與產生新報告，既有照片、平面圖與匯出不受影響"
  },
  {
   "id": "inspection-plus",
@@ -2112,18 +2163,21 @@
   "market": "台灣關聯待確認",
   "developer": "Chien Hsun Hung",
   "summary": "填寫人力、工項、材料與機具，整理現場照片並輸出施工日報。",
-  "description": "",
+  "description": "iPhone／iPad（iOS／iPadOS 17.0 以上）、Mac（macOS 14.0 以上、Apple M1 以上）與 Apple Vision 施工日報工具；人員、工項、材料、機具一次填寫並自動累計，輸出滿版 A4 PDF。",
   "features": [
-   "自動累計數量，可對照片及附件調整順序並輸出 A4 PDF。",
-   "Pro 方案列出群組草稿共享、依派任單號統計及 CSV 匯出。"
+   "人員、工項、材料、機具一次填寫，自動計算累計數量。",
+   "現場照片與附件拖曳排序，輸出滿版 A4 PDF。",
+   "依案件記住常用工程種類、項目與廠商。",
+   "Pro：建立群組、雲端儲存並與同事共享草稿；依派任單號管理工程、統計各案件資料並匯出 CSV。"
   ],
-  "verification": "2026-12-08 查核。台灣 App Store 已上架。台灣商店有上架。特定公共工程機關表單適用性與開發者所在地待確認。",
+  "verification": "2026-12-26 查核台灣 App Store：版本 2.4，10 月 25 日更新（商店頁未標年份；修改工號或工程名稱可一併更新舊日報等）。未實機安裝；商店截圖未取得。",
   "sources": [
    [
     "台灣 App Store",
     "https://apps.apple.com/tw/app/daily-report-%E6%96%BD%E5%B7%A5%E6%97%A5%E5%A0%B1%E8%A1%A8/id6793359158"
    ]
-  ]
+  ],
+  "price": "免費下載，含 App 內購買：施工日報表 Pro NT$150、Pro 年訂 NT$1,490（Pro 為自動續訂訂閱，NT$150 對應期間商店擷取文字未明寫）"
  },
  {
   "id": "qw-site-safety",
@@ -2137,7 +2191,7 @@
    "查看人員清單、進出刷卡紀錄，以及現場各工種人數。",
    "拍攝待改善、已改善或違規佐證照片，回傳後端伺服器。"
   ],
-  "verification": "2026-12-16 查核 Google Play 上架頁；功能依商店開發者說明，尚未實測。商店未公開標示整套服務費用。",
+  "verification": "2026-12-16 查核 Google Play 上架頁；功能依商店開發者說明，尚未實測。商店未公開標示整套服務費用。 2026-12-26 以套件名與名稱多組關鍵字搜尋，未找到商店頁或官方說明，是否仍上架待確認。",
   "sources": [
    [
     "Google Play",
