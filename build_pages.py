@@ -69,6 +69,7 @@ def banner(p, number, total, attrs):
     features = "".join(f"<li>{e(f)}</li>" for f in highlights)
     return f"""<section class="card miao-banner" {attrs} aria-labelledby="miao-banner-title">
 <div class="miao-banner-head"><div>
+<p class="miao-banner-total">已收錄 {total} 項工程工具（含本站自家工具喵總工）</p>
 <p class="miao-banner-eyebrow">本站自家工具 · 編號 {number:03d}／{total} · {e(p['category'])} · {e(p['stage'])}</p>
 <h2 id="miao-banner-title">{e(p['name'])}</h2>
 <p class="miao-banner-slogan">動口不動手，一支手機搞定全場。</p>
