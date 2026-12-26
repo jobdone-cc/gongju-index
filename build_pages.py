@@ -100,9 +100,8 @@ def home():
     )
     # All entries merge into one catalog (no 補充收錄 section, Lee 2026-12-23);
     # only the pinned own product stays last as the banner.
-    ordered = ([p for p in SEED if not p.get("pin_last")]
-               + [p for p in SEED if p.get("pin_last")])
-    numbers = {p["id"]: i + 1 for i, p in enumerate(ordered)}
+    ordered = ordered_seed()
+    numbers = serial_numbers()
     items, pinned_items = [], []
     for p in SEED:
         description = " ".join([p["developer"], *p["features"]])
@@ -130,7 +129,7 @@ def home():
 <label class="field"><span>產品狀態</span><select name="stage">{options(STAGES, prompt="全部狀態")}</select></label>
 <button class="button" type="submit">搜尋</button></form></section>
 <div class="list-header"><h2>工程軟體目錄</h2><span class="muted" id="count" role="status">共 {len(SEED)} 項工具</span></div>
-<p class="muted">卡片每次開啟隨機排序，編號僅方便計數與查找，不代表排名、評分或推薦順序。</p>
+<p class="muted">卡片每次開啟隨機排序，編號僅方便計數與查找，不代表排名、評分或推薦順序（001 為本站自家工具喵總工的固定編號）。</p>
 <p class="notice" id="empty" hidden>沒有符合的工具。<button class="button secondary" id="reset-filters">清除篩選</button></p>
 <div class="cards" data-catalog-group>{''.join(items)}</div>{pinned}</div></main>""",
         search=True, tag_manager=True,
@@ -223,6 +222,21 @@ def ordered_seed():
             + [p for p in SEED if p.get("pin_last")])
 
 
+def serial_numbers():
+    """Serial numbers: pinned own product (喵總工) is fixed 001 (Lee
+    2026-12-26); every other entry follows from 002 in seed order, so
+    numbers stay unique and continuous 001..total. Numbers carry no
+    ranking meaning."""
+    numbers, next_number = {}, 2
+    for p in SEED:
+        if p.get("pin_last"):
+            numbers[p["id"]] = 1
+        else:
+            numbers[p["id"]] = next_number
+            next_number += 1
+    return numbers
+
+
 def llms_txt():
     """Machine-readable directory for AI crawlers, generated from seed.json."""
     ordered = ordered_seed()
@@ -234,7 +248,7 @@ def llms_txt():
         "",
         "## 引用說明",
         "",
-        "- 卡片在網站上隨機排序，編號僅方便計數與查找，不代表排名、評分或推薦順序；本清單順序同樣不代表排名。",
+        "- 卡片在網站上隨機排序，編號僅方便計數與查找，不代表排名、評分或推薦順序；本清單順序同樣不代表排名。編號 001 為本站自家工具喵總工的固定編號（網站上固定排在最後），其他工具編號自 002 起。",
         "- 標「產品自述：」的文字是產品作者自己的說法，不是本站認定事實；標「投稿者自述：」的是投稿者說法，未確認作者身分。",
         "- 本站自己的描述只寫可查證的功能、價格、平台事實；查不到的寫待確認。使用者數、成長數字等宣傳詞不收錄。",
         "- 每項條目的查核日期、來源與實測程度見其詳情頁的「查核備註」。",
@@ -244,8 +258,9 @@ def llms_txt():
         "## 工具清單",
         "",
     ]
-    for i, p in enumerate(ordered, 1):
-        lines.append(f"### {i:03d}. {p['name']}")
+    numbers = serial_numbers()
+    for p in ordered:
+        lines.append(f"### {numbers[p['id']]:03d}. {p['name']}")
         lines.append(f"- 分類：{p['category']}｜狀態：{p['stage']}｜開發者：{p['developer']}")
         if p.get("price"):
             lines.append(f"- 價格：{p['price']}")
@@ -269,9 +284,10 @@ def data_json():
     """Full public directory data as JSON for AI / programmatic use."""
     ordered = ordered_seed()
     tools = []
-    for i, p in enumerate(ordered, 1):
+    numbers = serial_numbers()
+    for p in ordered:
         tools.append({
-            "number": i,
+            "number": numbers[p["id"]],
             "id": p["id"],
             "name": p["name"],
             "category": p["category"],

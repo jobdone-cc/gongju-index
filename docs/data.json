@@ -7,7 +7,7 @@
   "count": 122,
   "tools": [
     {
-      "number": 1,
+      "number": 2,
       "id": "pocket-osh-law",
       "name": "口袋職安｜重點由我",
       "category": "工程法規",
@@ -33,7 +33,7 @@
       "verification": "2026-12-20 查核台灣 App Store 版本 1.1.1。功能依開發者商店說明，尚未實測；商店標示免費下載，未確認整套服務是否免費，因此不列費用。此為獨立開發工具，並非政府官方 App；法規現況應以主管機關公告為準。"
     },
     {
-      "number": 2,
+      "number": 3,
       "id": "site-project-ledger",
       "name": "工地專案記帳本－裝修記工丈量",
       "category": "案場管理",
@@ -59,7 +59,7 @@
       "verification": "2026-12-19 查核台灣 App Store 版本 1.4。功能依開發者商店說明，尚未實測。商店內購清單的年費與介紹文字不同，此處採內購清單金額；首次訂閱的 7 天免費試用限符合資格者。"
     },
     {
-      "number": 3,
+      "number": 4,
       "id": "time-gps-camera",
       "name": "時間GPS相機：精準定位與雲端歸檔",
       "category": "工地影像",
@@ -85,7 +85,7 @@
       "verification": "2026-12-18 查核台灣 App Store 版本 1.1.0。功能依開發者商店說明，尚未實測。商店敘述的年費與 App 內購買清單金額不同，此處採清單所列 NT$590；實際結帳金額以商店為準。免費下載不代表所有功能免費。"
     },
     {
-      "number": 4,
+      "number": 5,
       "id": "p12",
       "name": "Gonday 工地管理與施工日報",
       "category": "施工日誌",
@@ -118,7 +118,7 @@
       "verification": "2026-12-21 查核台灣 App Store 版本 1.7.7。功能與費用依商店頁，未實測；App 免費下載及方案試用不代表完整服務免費。商店另列 Plus NT$1,500、Team NT$3,990，但未明示計費週期，故不列入費用。官網明列正式 PDF 需網路；照片與備份責任範圍仍需依官方說明確認。"
     },
     {
-      "number": 5,
+      "number": 6,
       "id": "p03",
       "name": "SiteShot 工地管理相簿",
       "category": "工地影像",
@@ -150,7 +150,7 @@
       "verification": "報告格式、離線範圍、權限細度及免費容量仍需實際確認。名稱相近的 Site Shot／Project Site Photos 是不同 App，不能合併。"
     },
     {
-      "number": 6,
+      "number": 7,
       "id": "p16",
       "name": "工多多 MyJob",
       "category": "工班派工",
@@ -223,7 +223,7 @@
       "verification": "GPS／QR 是出勤紀錄方法，不自動構成無法造假的證明；薪資、會計與權限的實際深度仍需驗證。 2026-12-26 查核官網：僅標示免費註冊，未公開訂閱方案金額，價格待確認；官網未見免登入 demo。"
     },
     {
-      "number": 7,
+      "number": 8,
       "id": "jiang-suan",
       "name": "匠算",
       "category": "估價算料",
@@ -258,7 +258,7 @@
       "verification": "2026-12-24 查核官方支援網站與台灣 App Store 頁補公開資料（功能、平台、價格）；未實機安裝。"
     },
     {
-      "number": 8,
+      "number": 9,
       "id": "p06",
       "name": "造冊相機 驗收照片與報告",
       "category": "巡檢驗收",
@@ -286,7 +286,7 @@
       "verification": "商店明列沒有開發者雲端同步或多人共編；原圖依賴 Apple Photos，需安排備份。浮水印與定位不代表防偽認證。"
     },
     {
-      "number": 9,
+      "number": 10,
       "id": "p15",
       "name": "Everywhere Design 工程管理",
       "category": "案場管理",
@@ -322,7 +322,7 @@
       "verification": "官網美元方案和台灣商店內購金額不是同一計費頁，不能直接當同期間報價比較；完整離線能力與薪資計算邊界需另確認。"
     },
     {
-      "number": 10,
+      "number": 11,
       "id": "p01",
       "name": "工程萬用相機",
       "category": "工地影像",
@@ -354,7 +354,7 @@
       "verification": "Threads 最新貼文提及鏡頭切換、重複照片偵測與相簿修復，但商店較早回覆仍稱超廣角待加入；這些能力應按安裝版本確認。欄位可編輯，不能直接當成防偽認證。"
     },
     {
-      "number": 11,
+      "number": 12,
       "id": "p02",
       "name": "工程相機 CPMS",
       "category": "工地影像",
@@ -386,7 +386,7 @@
       "verification": "官網將公開版與團隊內部版分開。AI 草稿、進階正式檢測紀錄等內部功能不能全部算進對外 App；廠商所稱證據力仍需保留原圖與完整紀錄支撐。"
     },
     {
-      "number": 12,
+      "number": 13,
       "id": "p04",
       "name": "Zotolu 做頭路",
       "category": "工地影像",
@@ -422,7 +422,7 @@
       "verification": "官網明確說明無法完全離線：未登入、未載入專案或背景被系統中止時，部分離線功能不可用。不要把弱網補傳寫成任意情境完整離線。"
     },
     {
-      "number": 13,
+      "number": 14,
       "id": "p05",
       "name": "踏點 FootPoint",
       "category": "工地影像",
@@ -454,7 +454,7 @@
       "verification": "手機 GPS 紀錄不是正式測量成果。需區分坐標轉換精度與定位精度；多人共享案場權限未列為核心能力。"
     },
     {
-      "number": 14,
+      "number": 15,
       "id": "p07",
       "name": "工印 工地水印相機",
       "category": "工地影像",
@@ -482,7 +482,7 @@
       "verification": "樓層判定屬推估，應確認不同樓高、電梯和氣壓變化時的可靠程度。PDF 是掃描文件輸出，不能逕推有完整工程照片報告。"
     },
     {
-      "number": 15,
+      "number": 16,
       "id": "p08",
       "name": "BDA Pictures",
       "category": "工地影像",
@@ -510,7 +510,7 @@
       "verification": "完整離線操作、保留年限與總容量未在已讀說明中確認；上傳時間回退應在報告或資料中清楚辨識。"
     },
     {
-      "number": 16,
+      "number": 17,
       "id": "p09",
       "name": "工地現場管理",
       "category": "施工日誌",
@@ -546,7 +546,7 @@
       "verification": "2026-12-11 查核台灣 App Store：版本 5.2 已上架，列出出勤記錄及圖紙標記更新；標示 14 天免費試用及 App 內訂閱，但未清楚標示訂閱週期。操作、同步與付款尚未實測。"
     },
     {
-      "number": 17,
+      "number": 18,
       "id": "p10",
       "name": "營建工程管理日報表",
       "category": "施工日誌",
@@ -578,7 +578,7 @@
       "verification": "2026-12-17 查核台灣 App Store，版本 1.0.11，支援 iPhone、iPad；商店標示一次購買 NT$190。數量統計及 Excel 匯出依官方版本紀錄，尚未實測。搜尋功能仍只列為開發者評估事項。"
     },
     {
-      "number": 18,
+      "number": 19,
       "id": "p11",
       "name": "SiteLog Pro",
       "category": "施工日誌",
@@ -606,7 +606,7 @@
       "verification": "商店早期評論反映拍照入口與文字可讀性問題；屬特定日期使用者經驗，不能當成現版必有缺陷。AI 服務條件、用量及協作範圍需另確認。"
     },
     {
-      "number": 19,
+      "number": 20,
       "id": "p14",
       "name": "工地管家",
       "category": "案場管理",
@@ -638,7 +638,7 @@
       "verification": "需評估實際權限、稽核歷程匯出、照片保留與網路中斷處理；不因有合約請款就推定具完整會計總帳。"
     },
     {
-      "number": 20,
+      "number": 21,
       "id": "p17",
       "name": "戰神工具箱",
       "category": "工班派工",
@@ -707,7 +707,7 @@
       "verification": "AI 寫入需確認，正式報價不自動發布。Facebook 未具名工班 App 貼文與此品牌功能相似，未確認前不重複計數。2026-12-24 依開發者陳健偉 2026-12-22 Facebook 社團貼文補入網頁版「工班後台」改版功能，未實測；該貼文附圖因 Facebook 頁面未提供可存站內之圖檔，未取得圖片。 2026-12-26 查核台灣 App Store 與官網補入價格：版本 2.0.0，12 月 14 日更新（離線施工模式、Google Drive 自動備份、每日施工紀錄、品管查驗簽名 PDF、照片標註、營建快查工具、單人方案、Apple Watch 等）；網頁版工班後台入口為 app.zhanshenpneumatic.com/boss，登入碼由手機 App 取得，未登入操作。"
     },
     {
-      "number": 21,
+      "number": 22,
       "id": "p18",
       "name": "派工管家 WorkCrew",
       "category": "工班派工",
@@ -756,7 +756,7 @@
       "verification": "版本記錄提單機使用，但資料哪些在本機、哪些需雲端，應逐項核對。未見完整工程排程前置網路或公共工程表單承諾。 2026-12-26 查核商店頁補入價格：iOS 版 4.2（9 月 12 日）、Google Play 版 4.2.1（2026-09-11）。"
     },
     {
-      "number": 22,
+      "number": 23,
       "id": "p19",
       "name": "易裝修 室內設計與工程 ERP",
       "category": "案場管理",
@@ -809,7 +809,7 @@
       "verification": "ERP 名稱不等於已包含完整總帳、稅務或採購模組；每個 App 可操作的功能需分別核對。 2026-12-26 查核官網定價頁補入價格與官網連結：Google Play 版 2026-12-17 更新。"
     },
     {
-      "number": 23,
+      "number": 24,
       "id": "p20",
       "name": "UTT 工程管理",
       "category": "案場管理",
@@ -841,7 +841,7 @@
       "verification": "實際權限、各單據模組授權、主系統導入與維運成本需另評估；不把 App 免費下載當成整套系統免費。"
     },
     {
-      "number": 24,
+      "number": 25,
       "id": "p21",
       "name": "偉域工程作業系統",
       "category": "案場管理",
@@ -872,7 +872,7 @@
       "verification": "你提供的偉域工程管理 App ID 6800225340 本次未取得可核對內容，不能把官網所有能力推定為該 App 既有功能。"
     },
     {
-      "number": 25,
+      "number": 26,
       "id": "s01",
       "name": "工誌 Markflow",
       "category": "施工日誌",
@@ -898,7 +898,7 @@
       "verification": "另有產品介紹網址，服務現況及開發公司待確認。"
     },
     {
-      "number": 26,
+      "number": 27,
       "id": "s02",
       "name": "工程小精靈",
       "category": "工班派工",
@@ -942,7 +942,7 @@
       "verification": "2026-12-21 依官方網站 elf.gongxin.tw 與作者 2026-12-19、12-20 Threads 貼文核實並更新；官網公開頁面可開啟，未註冊帳號、未登入、未下載 Android／Windows 版實測。公司主體、正式上架日期與最終價格待確認。"
     },
     {
-      "number": 27,
+      "number": 28,
       "id": "s03",
       "name": "LINE 工地日報 Bot",
       "category": "施工日誌",
@@ -968,7 +968,7 @@
       "verification": ""
     },
     {
-      "number": 28,
+      "number": 29,
       "id": "s04",
       "name": "案場特工",
       "category": "工班派工",
@@ -990,7 +990,7 @@
       "verification": ""
     },
     {
-      "number": 29,
+      "number": 30,
       "id": "s05",
       "name": "AI 公共工程日誌工具",
       "category": "施工日誌",
@@ -1012,7 +1012,7 @@
       "verification": ""
     },
     {
-      "number": 30,
+      "number": 31,
       "id": "s06",
       "name": "LINE Agent 語音工作日誌",
       "category": "施工日誌",
@@ -1034,7 +1034,7 @@
       "verification": ""
     },
     {
-      "number": 31,
+      "number": 32,
       "id": "s07",
       "name": "castieo 施工日報工具",
       "category": "施工日誌",
@@ -1056,7 +1056,7 @@
       "verification": "貼文提到 iOS 與 Android 測試。"
     },
     {
-      "number": 32,
+      "number": 33,
       "id": "timemark",
       "name": "時刻印記 TimeMark",
       "category": "工地影像",
@@ -1090,7 +1090,7 @@
       "verification": "2026-12-24 查核台灣 App Store 頁與產品官網補公開資料（功能、平台、價格）；未實機安裝。"
     },
     {
-      "number": 33,
+      "number": 34,
       "id": "phototoreport",
       "name": "圖成報告 PhotoToReport",
       "category": "工地影像",
@@ -1121,7 +1121,7 @@
       "verification": "2026-12-24 查核產品官網補公開資料（功能、價格、開通方式）；未註冊帳號、未實際操作試用。"
     },
     {
-      "number": 34,
+      "number": 35,
       "id": "cityglow",
       "name": "城光工程 AI 工具",
       "category": "施工日誌",
@@ -1143,7 +1143,7 @@
       "verification": "2026-12-08 查核。貼文未逐款列出工具名稱或功能，也未附公開下載入口。"
     },
     {
-      "number": 35,
+      "number": 36,
       "id": "archpeople",
       "name": "建築人 ArchPeople",
       "category": "工程法規",
@@ -1182,7 +1182,7 @@
       "verification": "公開功能查核於 2026-12-08。 可用來找條文；適用版本請回查主管機關公布的原文。 2026-12-24 查核官方網站、台灣 App Store 與 Google Play 頁補公開資料（功能、平台、價格）；未實機安裝。"
     },
     {
-      "number": 36,
+      "number": 37,
       "id": "building-law-guide",
       "name": "建築法規全圖解",
       "category": "工程法規",
@@ -1212,7 +1212,7 @@
       "verification": "公開功能查核於 2026-12-08。 可用來找條文；適用版本請回查主管機關公布的原文。 2026-12-24 查核台灣 App Store 頁補公開資料（功能、平台、價格）；未實機安裝。"
     },
     {
-      "number": 37,
+      "number": 38,
       "id": "renovation-rules",
       "name": "裝修法規速查",
       "category": "工程法規",
@@ -1241,7 +1241,7 @@
       "verification": "公開功能查核於 2026-12-08。 可用來找條文；適用版本請回查主管機關公布的原文。 2026-12-24 查核台灣 App Store 頁補公開資料（功能、平台、價格）；未實機安裝。"
     },
     {
-      "number": 38,
+      "number": 39,
       "id": "building-toolbox",
       "name": "建築工具箱 100",
       "category": "工程計算",
@@ -1270,7 +1270,7 @@
       "verification": "公開功能查核於 2026-12-08。 2026-12-24 查核台灣 App Store 頁補公開資料（功能、平台、價格）；未實機安裝。"
     },
     {
-      "number": 39,
+      "number": 40,
       "id": "hygeoworks",
       "name": "HyGeoWorks 線上試算",
       "category": "工程計算",
@@ -1307,7 +1307,7 @@
       "verification": "2026-12-24 實際操作官網試算（免登入、未註冊、未付費）：開啟台灣工具目錄（37 項），操作「已知水深求流量（Manning 曼寧公式）」梯形斷面範例（底寬 1.2 m、邊坡 1.0、n=0.013、坡度 0.005、水深 0.6 m），即時算得通水面積 1.0800 m²、流速 2.817 m/s、流量 3.0428 m³/s、福祿數 1.341，並確認公式、符號表與匯出按鈕存在。未實際下載 CSV／範例檔，未測試正式匯出、登入授權與其餘 36 項工具；頁面稱試算於瀏覽器內執行、輸入不上傳，未獨立驗證。官網未見版本號或頁面更新日期。"
     },
     {
-      "number": 40,
+      "number": 41,
       "id": "ntust-rc-calculator",
       "name": "台科大 RC 設計試算",
       "category": "工程計算",
@@ -1334,7 +1334,7 @@
       "verification": "2026-12-25 實際操作：同意教學聲明後以預設參數（承重牆 b=100 cm、h=20 cm、ℓc=3 m、fc′=210 kgf/cm²、Pu=40 tf、Mu=0.5 tf·m、Vu=2 tf）試算，全部檢核通過（有效厚度 15.0 cm、φPn=69.10 tf、單向剪力 φVn=4.56 tf）；將 Pu 改為 41 tf 後即時重算，壓力面比值由 0.783 升為 0.797，仍全部通過。未使用專案儲存／計算書功能。工具版本紀錄至 v2.6.0（2026-11-12）。"
     },
     {
-      "number": 41,
+      "number": 42,
       "id": "proposal-showcase",
       "name": "標案參謀室｜服務建議書案例展示",
       "category": "投標與預算",
@@ -1364,7 +1364,7 @@
       "verification": "2026-12-25 實際操作：點「AI 與數位治理」篩選顯示 2/18 份；開啟「116年原住民族長者AI健康促進系統建置計畫」線上閱讀（71 頁），翻頁至第 2 頁目次、放大由 200% 至 249% 皆正常，未下載 PDF。站上標示最後更新 2026-12-14；原條目記 12 份，已更新為 18 份。"
     },
     {
-      "number": 42,
+      "number": 43,
       "id": "pcces-item-review",
       "name": "PCCES 工項校正",
       "category": "投標與預算",
@@ -1395,7 +1395,7 @@
       "verification": "2026-12-25 實際操作免登入完整示範（35 項、檔案中共 37 處）：套用項次 20「SD490W 鋼筋 D13mm」，編碼由 9999900020 改為 0321080309、名稱改為「鋼筋，SD490W，D13mm」，本次下載修正數由 12 筆變 13 筆，編碼正確率顯示原始 42.86%→目前勾選 80.00%；可見「下載 XML」按鈕，未實際下載。套用後上方已套用／待處理統計未即時更新（仍顯示 12／8）。未上傳自己的預算書，價格依站上價目表。"
     },
     {
-      "number": 43,
+      "number": 44,
       "id": "newdate",
       "name": "NewDate 預約管理",
       "category": "工班派工",
@@ -1444,7 +1444,7 @@
       "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-07-30）。廠商資料描述抽成及薪酬計算。2026-12-05 模擬器安裝曾停在 Google Play 的 Pending 狀態；2026-12-08 重新確認已安裝，Google Play 顯示「開啟」。功能尚未實測，實際付款流程待查。 2026-12-24 查核產品官網、台灣 App Store 與 Google Play 頁補公開資料（功能、平台、價格、登入方式）；未註冊帳號實測。"
     },
     {
-      "number": 44,
+      "number": 45,
       "id": "labor-ledger",
       "name": "點工本",
       "category": "工班派工",
@@ -1474,7 +1474,7 @@
       "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-07-04）。商店以台灣工班點工場景介紹工作方式。 2026-12-24 查核台灣 App Store 頁補公開資料（功能、平台、價格）；未實機安裝。"
     },
     {
-      "number": 45,
+      "number": 46,
       "id": "dispatch-esign",
       "name": "點工e指簽",
       "category": "工班派工",
@@ -1513,7 +1513,7 @@
       "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-06-25）。離線同步、電子簽認與價格依產品公開資料，尚未實測；App 免費下載不代表訂閱免費。實際優惠及收費以 App Store 結帳畫面為準。 2026-12-24 查核產品官網與台灣 App Store 頁補公開資料（功能、平台、價格）；未實機安裝。"
     },
     {
-      "number": 46,
+      "number": 47,
       "id": "worklog-ecalc",
       "name": "記工e指算",
       "category": "工班派工",
@@ -1546,7 +1546,7 @@
       "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-09-28）。與點工e指簽為同一開發者，由商店以不同 App 上架。 2026-12-24 查核台灣 App Store 與產品官網補公開資料：平台、邀請碼加入、金額分權、離線同步、五語介面與訂閱價格。未實機安裝。"
     },
     {
-      "number": 47,
+      "number": 48,
       "id": "workorder-go",
       "name": "工單GO",
       "category": "工班派工",
@@ -1575,7 +1575,7 @@
       "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-11-28）。2026 年 11 月底上架。以台灣接案用語與在地聯絡方式介紹。 2026-12-24 查核台灣 App Store 補公開資料：平台、免註冊、本機儲存與選用雲端備份、排程／回訪功能與訂閱價格。未實機安裝。"
     },
     {
-      "number": 48,
+      "number": 49,
       "id": "renovation-unit-calculator",
       "name": "裝修材料單位換算機",
       "category": "工程計算",
@@ -1603,7 +1603,7 @@
       "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-06-07）。以台灣裝修常用單位為主要使用場景。 2026-12-24 查核台灣 App Store 補公開資料：單位清單、兩種才數算法、材料分類估料、離線與價格顯示。未實機安裝。"
     },
     {
-      "number": 49,
+      "number": 50,
       "id": "home-inspection-helper",
       "name": "驗屋小幫手",
       "category": "巡檢驗收",
@@ -1631,7 +1631,7 @@
       "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-06-03）。商店明列台灣常用驗屋清單。 2026-12-24 查核台灣 App Store 補公開資料：分區清單、缺失拍照與 PDF 匯出、複驗追蹤、離線免登入與 Pro 價格。未實機安裝。"
     },
     {
-      "number": 50,
+      "number": 51,
       "id": "site-camera-whiteboard",
       "name": "工地相機｜電子小白板",
       "category": "工地影像",
@@ -1668,7 +1668,7 @@
       "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-11-19）。開發者官網與台灣商店均有公開介紹。 2026-12-24 查核台灣 App Store、開發者產品頁與其連結的 Google Play 補公開資料：雙平台、免帳號本機儲存、追蹤模式、標註與匯出、免費版限制與專業版價格，並新增 Google Play 來源。未實機安裝。"
     },
     {
-      "number": 51,
+      "number": 52,
       "id": "yineng-timestamp",
       "name": "益能／益恆時間相機",
       "category": "工地影像",
@@ -1697,7 +1697,7 @@
       "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-11-15）。過往版本資料提及全台站點。站點覆蓋及名單取得方式待實測。 2026-12-24 查核台灣 App Store 補公開資料：三種模式、站點搜尋、月曆紀錄、相機操作、照片本機儲存與免費下載。未實機安裝。"
     },
     {
-      "number": 52,
+      "number": 53,
       "id": "muse-electrical-diary",
       "name": "妙新施工日誌",
       "category": "施工日誌",
@@ -1732,7 +1732,7 @@
       "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2021-01-19）。iOS 商店列明需經授權。另附 Android 崴騰版，作同系列紀錄。 2026-12-24 查核台灣 App Store 與 Google Play（崴騰施工日誌及新增的施工日誌）補公開資料：iOS 售價、需授權、電力座標、照片上傳雲端與 Android 同系列版本。未實機安裝、未申請授權。"
     },
     {
-      "number": 53,
+      "number": 54,
       "id": "formosa-qa",
       "name": "福爾摩沙工程品管",
       "category": "巡檢驗收",
@@ -1766,7 +1766,7 @@
       "verification": "2026-12-08 查核。台灣 App Store 已上架（Apple 初次上架日期 2026-06-22）。產品官網提供使用說明。商店開發者與網站團隊名稱並列。 2026-12-24 查核台灣 App Store 與官網聯絡／試用頁補公開資料：適用對象與角色、日報／查驗／進度／簽核等功能、免費下載與服務費用未公開。未實機安裝、未註冊試用。"
     },
     {
-      "number": 54,
+      "number": 55,
       "id": "sunllo-pjm",
       "name": "Sunllo PJM",
       "category": "案場管理",
@@ -1804,7 +1804,7 @@
       "verification": "2026-12-12 查核台灣 App Store 版本 1.4.1。商店標示免費下載，但公司 PJM 服務費用未公開；未將下載免費視為整套服務免費。 2026-12-24 查核台灣 App Store（版本 1.5.0）與官網支援頁補公開資料：Android 支援與系統版本、註冊方式、任務／領料／3D 模型等功能與價格未公開。官網首頁本次文字擷取失敗，改以支援頁查核；未實機安裝、未註冊帳號。"
     },
     {
-      "number": 55,
+      "number": 56,
       "id": "heybangshou",
       "name": "嘿幫手",
       "category": "工班派工",
@@ -1839,7 +1839,7 @@
       "verification": "2026-12-08 查核。客戶聯絡用 LINE 官方帳號，派工與進度管理有自己的操作介面。 2026-12-24 查核官網水電業頁與價格頁補公開資料：免裝 App 的網頁操作、LINE 接案流程、角色權限、離線拍照補傳、試用與分級月費，並新增價格頁來源。未註冊試用。"
     },
     {
-      "number": 56,
+      "number": 57,
       "id": "litron-fieldgo",
       "name": "FieldGo",
       "category": "工班派工",
@@ -1872,7 +1872,7 @@
       "verification": "2026-12-25 查核供應商服務頁（功能與年租價格）；未以 BubbleID 登入，未操作示範資料。"
     },
     {
-      "number": 57,
+      "number": 58,
       "id": "aep-engineering",
       "name": "AEP 工程管理",
       "category": "案場管理",
@@ -1905,7 +1905,7 @@
       "verification": "2026-12-25 查核官網與方案價格頁（功能、價格、試用條件）；未註冊帳號，登入後功能未實測。"
     },
     {
-      "number": 58,
+      "number": 59,
       "id": "order-secretary",
       "name": "訂單秘書",
       "category": "工班派工",
@@ -1933,7 +1933,7 @@
       "verification": "2026-12-25 查核官網五金／建材行頁（功能、限制與價格）；未加 LINE、未實際收單測試。"
     },
     {
-      "number": 59,
+      "number": 60,
       "id": "nplus-workers",
       "name": "N+workers",
       "category": "工班派工",
@@ -1965,7 +1965,7 @@
       "verification": "2026-12-25 查核官方網站公開頁（派工流程與工種）；未註冊、未發布缺工或接案實測，收費方式未公開。官方企業派工控制台示意圖已存站內。"
     },
     {
-      "number": 60,
+      "number": 61,
       "id": "crsc-site-log",
       "name": "昶睿 Site Log",
       "category": "施工日誌",
@@ -1992,7 +1992,7 @@
       "verification": "2026-12-25 查核官網產品頁（功能、申請審核與試用條件）；未送出申請、未登入實測，正式價格未公開。"
     },
     {
-      "number": 61,
+      "number": 62,
       "id": "arkiteki-pm",
       "name": "ArkiTeki PM",
       "category": "案場管理",
@@ -2030,7 +2030,7 @@
       "verification": "2026-12-25 查核官網 /pm 產品頁（功能、導入方式與 Demo 預約）；未預約 Demo、未登入實測，價格未公開。官方專案首頁示意圖已存站內。"
     },
     {
-      "number": 62,
+      "number": 63,
       "id": "arkiteki-regulations",
       "name": "ArkiTeki 建築法規資料庫",
       "category": "工程法規",
@@ -2056,7 +2056,7 @@
       "verification": "2026-12-25 查核官網 /faq 公開頁：現為平台介紹加免費註冊／登入入口，未註冊未登入，資料庫內查詢功能未實測。付費方案價格待確認。"
     },
     {
-      "number": 63,
+      "number": 64,
       "id": "engineering-academy-log",
       "name": "營造學院｜施工日誌",
       "category": "施工日誌",
@@ -2089,7 +2089,7 @@
       "verification": "2026-12-25 查核營造學院官方商品頁：目前版本 Windows V1.9.7、Mac V1.9.8（2026 年 12 月），價格與授權如上；未購買、未下載巨集實測。官方範例畫面已存站內。"
     },
     {
-      "number": 64,
+      "number": 65,
       "id": "engineering-academy-photo",
       "name": "營造學院｜照片黏貼工具",
       "category": "工地影像",
@@ -2122,7 +2122,7 @@
       "verification": "2026-12-25 查核營造學院官方商品頁：價格、授權、適用 Word 版本與使用限制如上；未購買、未下載巨集實測。官方封面圖已存站內。"
     },
     {
-      "number": 65,
+      "number": 66,
       "id": "servicejdc",
       "name": "外勤筋斗雲",
       "category": "工班派工",
@@ -2163,7 +2163,7 @@
       "verification": "2026-12-26 查核官網與 Google Play：Play 更新日期 2026-12-10（優化使用體驗、修正已知問題），版本號未顯示。未註冊帳號、未實際操作；付費金額與 iOS 版是否存在待確認。圖片為官網產品圖。"
     },
     {
-      "number": 66,
+      "number": 67,
       "id": "goingnet-facility",
       "name": "國霖機電｜維保服務",
       "category": "巡檢驗收",
@@ -2203,7 +2203,7 @@
       "verification": "2026-12-26 查核官網與商店頁：官網連結的 App 為「國霖報修」（Android tw.com.wistrend.goingrepair，2026-04-14 更新；iOS 版 0.0.20，2024-10-30），原條目所記 Play id tw.com.goingnet.goingapp 查無公開資料，已改以官網連結為準。未登入實際操作。圖片為官網 App 示意圖。"
     },
     {
-      "number": 67,
+      "number": 68,
       "id": "hank-ai-construction-log",
       "name": "Hank Lin｜AI 代理人施工日誌彙整",
       "category": "施工日誌",
@@ -2228,7 +2228,7 @@
       "verification": "2026-12-08 查核。作者文章為流程示範。公開下載或上架狀態待查。"
     },
     {
-      "number": 68,
+      "number": 69,
       "id": "site-one-hand-log",
       "name": "工地一手記",
       "category": "巡檢驗收",
@@ -2258,7 +2258,7 @@
       "verification": "2026-12-13 查核台灣 App Store。App 免費下載不代表完整功能免費；3 天試用及使用權價格以 App Store 為準。Android 另有台灣 LINE 社群的封閉測試入口。開發者所在地待確認。"
     },
     {
-      "number": 69,
+      "number": 70,
       "id": "muse-cam",
       "name": "Muse Cam",
       "category": "工地影像",
@@ -2289,7 +2289,7 @@
       "verification": "2026-12-08 查核。功能與使用範圍依作者原文，貼文稱暫不開放下載。"
     },
     {
-      "number": 70,
+      "number": 71,
       "id": "cityglow-bid-fit",
       "name": "城光｜政府標案履約能力檢測",
       "category": "投標與預算",
@@ -2311,7 +2311,7 @@
       "verification": "2026-12-08 查核。貼文招募首批使用者。評估項目、檢測方法及公開入口待查。"
     },
     {
-      "number": 71,
+      "number": 72,
       "id": "genbalog",
       "name": "Genbalog",
       "category": "工地影像",
@@ -2342,7 +2342,7 @@
       "verification": "2026-12-26 查核 App Store 與官方支援頁：iOS 版 1.7.0，12 月 18 日更新（Shot List、批次匯入、封面主圖）。未實機安裝；台灣區 Pro 價格與商店截圖未取得。"
     },
     {
-      "number": 72,
+      "number": 73,
       "id": "engineering-assistant",
       "name": "工程助手",
       "category": "案場管理",
@@ -2367,7 +2367,7 @@
       "verification": "2026-12-08 查核。作者的 2026-10-05 貼文稱當時在 Google Play 封閉測試。公開上架和台灣關聯待確認。"
     },
     {
-      "number": 73,
+      "number": 74,
       "id": "site-survey-assistant",
       "name": "現勘特助",
       "category": "工地影像",
@@ -2398,7 +2398,7 @@
       "verification": "2026-12-26 查核 App Store 與開發者支援頁：版本 1.3.1，10 月 28 日更新（商店頁未標年份）。未實機安裝；商店截圖未取得。"
     },
     {
-      "number": 74,
+      "number": 75,
       "id": "inspection-plus",
       "name": "屋檢Plus",
       "category": "巡檢驗收",
@@ -2443,7 +2443,7 @@
       "verification": "2026-12-25 查核官網與收費頁：計費已改為依檢驗紀錄筆數（原條目的報告點數價格已移除並更新如上）；未下載 App、未註冊實測。官方報告封面示意圖已存站內。"
     },
     {
-      "number": 75,
+      "number": 76,
       "id": "daily-report",
       "name": "Daily Report 施工日報表",
       "category": "施工日誌",
@@ -2470,7 +2470,7 @@
       "verification": "2026-12-26 查核台灣 App Store：版本 2.4，10 月 25 日更新（商店頁未標年份；修改工號或工程名稱可一併更新舊日報等）。未實機安裝；商店截圖未取得。"
     },
     {
-      "number": 76,
+      "number": 77,
       "id": "qw-site-safety",
       "name": "工地安全管理",
       "category": "巡檢驗收",
@@ -2495,7 +2495,7 @@
       "verification": "2026-12-16 查核 Google Play 上架頁；功能依商店開發者說明，尚未實測。商店未公開標示整套服務費用。 2026-12-26 以套件名與名稱多組關鍵字搜尋，未找到商店頁或官方說明，是否仍上架待確認。"
     },
     {
-      "number": 77,
+      "number": 78,
       "id": "tycg-site-inspection",
       "name": "工地巡檢雲",
       "category": "巡檢驗收",
@@ -2523,7 +2523,7 @@
       "verification": "2026-12-10 查核 Google Play 與台灣 App Store 上架頁。App Store 標示免費下載；下載是否需特定帳號、整套服務費用與適用工地範圍待確認。"
     },
     {
-      "number": 78,
+      "number": 79,
       "id": "hosega",
       "name": "HoSeGa 好勢加",
       "category": "巡檢驗收",
@@ -2561,7 +2561,7 @@
       "verification": "2026-12-19 查核台灣 App Store 官方頁（版本 1.0.1、2026-06-24 更新，iOS 15.0+，語言僅繁體中文）與 MWM 彙整頁；僅商店頁核實，未實機安裝、未註冊。開發者國別、Android 版、網頁版入口、免費版是否需登入待確認。"
     },
     {
-      "number": 79,
+      "number": 80,
       "id": "chuan-works",
       "name": "Chuan Works",
       "category": "巡檢驗收",
@@ -2594,7 +2594,7 @@
       "verification": "2026-12-19 抓取官網首頁與 /digest/ 公開頁全文核實；未註冊、未上傳照片測試原型。Digest 公開頁最後更新顯示 2026-10-08（21 則已發布），與「每日更新」宣稱有落差，現況待確認；工具價格、登入與資料儲存方式、免費 PDF 工具入口待確認。"
     },
     {
-      "number": 80,
+      "number": 81,
       "id": "justsmart-rcm",
       "name": "智剛 RCM 雲端工程管理系統",
       "category": "案場管理",
@@ -2639,7 +2639,7 @@
       "verification": "2026-12-19 抓取 RCM 公開頁（首頁、/purpose/、/terms/、/privacy/）與廠商 Facebook 2026-12-03 公告；系統需登入，未註冊未登入實測。公開價格、現行行動 App、離線支援、系統版本待確認。"
     },
     {
-      "number": 81,
+      "number": 82,
       "id": "menghua-epm",
       "name": "孟華 ePM／PMIS 專案管理系統",
       "category": "案場管理",
@@ -2686,7 +2686,7 @@
       "verification": "2026-12-19 核實官方產品頁（ePM、工程管理解決方案、ezteamwork 平台頁）與 App Store 頁（ezteamwork App v1.0.8、2026-12-07 更新，需搭配後台 9.20）；未註冊登入、未實機操作。離線功能、Android 最新版本待確認。"
     },
     {
-      "number": 82,
+      "number": 83,
       "id": "archi-link",
       "name": "Archi Link",
       "category": "案場管理",
@@ -2729,7 +2729,7 @@
       "verification": "2026-12-19 核實官方 LP、公司英文頁、日本政府補助金登錄頁與官方徵才頁（台灣進出證據：2026-11-30 徵才稱已取得台灣企業導入申込、招募台灣 CS）；未註冊登入、未實機操作。台灣法人狀態、繁中介面上線程度、原生 App 有無、台灣價格待確認。"
     },
     {
-      "number": 83,
+      "number": 84,
       "id": "spiderplus",
       "name": "SPIDERPLUS（SPIDER+）",
       "category": "案場管理",
@@ -2771,7 +2771,7 @@
       "verification": "2026-12-19 核實官方全球站、官方新聞稿（新版 SPIDER+）與 App Store 條目（iPhone 版 v243401.84.1、2026-11-17 更新，語言英／日／越，無繁體中文）；未註冊登入、未實機操作。官方展開國家不含台灣，台灣代理未查到（僅 2022 年商標註冊）。"
     },
     {
-      "number": 84,
+      "number": 85,
       "id": "photokip",
       "name": "PhotoKip 工作現場相機",
       "category": "工地影像",
@@ -2814,7 +2814,7 @@
       "verification": "2026-12-19 核實官方繁中站、繁中隱私政策、Google Play 與台灣 App Store 頁（版本 2.2.1、2026-11-30 更新，含廣告，隱私標籤含識別碼追蹤）；未實際安裝測試。台灣專屬表單與客服待確認。"
     },
     {
-      "number": 85,
+      "number": 86,
       "id": "vino-twu",
       "name": "VINO TWU 施工日誌暨監造報表系統",
       "category": "施工日誌",
@@ -2852,7 +2852,7 @@
       "verification": "2026-12-19 實測瀏覽公開產品站（不需登入、未註冊送資料）並核對作者 Threads 產品影片；未取得帳號、未登入實際系統。售價、開發者公司主體、部署平台、離線與資料儲存方式待確認。"
     },
     {
-      "number": 86,
+      "number": 87,
       "id": "liwen-call-work",
       "name": "客製化叫工工具（Liwen）",
       "category": "工班派工",
@@ -2879,7 +2879,7 @@
       "verification": "2026-12-19 僅核實作者 Threads 貼文（2026-12-15 發布）；未取得示範連結實際操作，未找到官網、商店頁或其他公開貼文。正式產品名稱、開放購買狀態、平台形式、登入與資料儲存方式、正式價格待確認。"
     },
     {
-      "number": 87,
+      "number": 88,
       "id": "civilcost",
       "name": "築帳通 CivilCost",
       "category": "案場管理",
@@ -2917,7 +2917,7 @@
       "verification": "2026-12-19 抓取官網首頁核實功能與方案；未註冊登入，登入後介面與付費流程未實測。App 商店查無同名 App；付費方式與離線功能待確認。"
     },
     {
-      "number": 88,
+      "number": 89,
       "id": "taskgo",
       "name": "TaskGo 匠管",
       "category": "工班派工",
@@ -2960,7 +2960,7 @@
       "verification": "2026-12-19 抓取官網與價格頁核實模組定價及公司登記資料；未註冊試用，登入後功能未實測，官網「模擬操作」僅抓到範例文字。App 商店查無匠管 TaskGo（同名 App 為哥倫比亞公司，無關）；離線可用性待確認。"
     },
     {
-      "number": 89,
+      "number": 90,
       "id": "guagua-crew",
       "name": "呱呱工班系統",
       "category": "工班派工",
@@ -2998,7 +2998,7 @@
       "verification": "2026-12-19 抓取官網與更新日誌核實功能、價格與會員額度；未加 LINE 領試用，系統內介面僅依官方宣傳影片描述，未實測。開發公司登記資訊、登入方式、離線可用性待確認。"
     },
     {
-      "number": 90,
+      "number": 91,
       "id": "avocado-toolbox",
       "name": "酪梨營造工具箱",
       "category": "案場管理",
@@ -3030,7 +3030,7 @@
       "verification": "2026-12-19 僅依作者 Threads 與 Facebook 2026-12-12 更新公告核實；未找到官網、App 商店頁、公開下載方式或完整功能清單，未安裝實測。平台、登入方式、離線範圍與核心工具內容待確認。"
     },
     {
-      "number": 91,
+      "number": 92,
       "id": "roomdreaming-paipai",
       "name": "案場拍拍",
       "category": "工地影像",
@@ -3079,7 +3079,7 @@
       "verification": "2026-12-19 依官網產品頁、LINE 群組與施工照片功能頁、Google 雲端備份官方文章核實；未註冊、未登入、未實際加入 LINE 群組或連結 Google 雲端測試。多人計費公式待確認；App 商店未查得相符頁面，與官網「不用下載 App」定位一致。"
     },
     {
-      "number": 92,
+      "number": 93,
       "id": "site-measure-app",
       "name": "現場丈量 App（世杰）",
       "category": "工程計算",
@@ -3105,7 +3105,7 @@
       "verification": "2026-12-19 僅依作者 2026-12-16 Threads 示範貼文核實；未找到官網、App 商店頁、公開下載／試用連結或其他更新紀錄，未安裝實測。平台、價格、登入、離線、匯出與量測精度待確認。"
     },
     {
-      "number": 93,
+      "number": 94,
       "id": "ken-site-ai-safety-bot",
       "name": "Ken's Site AI 職安危害辨識 Bot",
       "category": "巡檢驗收",
@@ -3132,7 +3132,7 @@
       "verification": "2026-12-21 僅依作者 2026-12-19 Threads 貼文核實；未查得官網、App 商店頁或公開 LINE Bot 加入連結，未實際加入或上傳照片測試。開發工具、價格、開放範圍與辨識準確度待確認；未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 94,
+      "number": 95,
       "id": "micam-miworks",
       "name": "MiCam 邊拍邊整理",
       "category": "工地影像",
@@ -3166,7 +3166,7 @@
       "verification": "2026-12-22 依作者 2026-12-20 Threads 貼文與台灣 App Store 頁核實：供應商 CHIEH CHI HUANG、版權標示 MiWorks、繁體中文、需要 iOS／iPadOS 18.0 以上（Mac 需 macOS 15.0 以上與 Apple M1 以上晶片）。未實機安裝測試；Android 版、開發者所在地與版本號待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 95,
+      "number": 96,
       "id": "line-photo-inbox-helper",
       "name": "LINE Photo Inbox Helper",
       "category": "工地影像",
@@ -3192,7 +3192,7 @@
       "verification": "2026-12-22 僅依 2026-12-21 Threads 介紹貼文核實；公開搜尋未查得對應 GitHub repo 或官方下載頁，貼文以留言索取下載連結，未下載、未安裝測試。LINE 官方帳號設定方式、支援的檔案類型、授權條款與開發者所在地待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 96,
+      "number": 97,
       "id": "speedopt-change-approval",
       "name": "速必優系統 SPEEDOPT｜裝修變更簽核",
       "category": "案場管理",
@@ -3218,7 +3218,7 @@
       "verification": "2026-12-22 僅依作者 2026-12-21 Threads 示範影片核實；公開搜尋未查得官網、App 商店頁或價格頁，未註冊、未登入、未實測簽核流程。平台（App／網頁／LINE）、電子簽名效力、開放範圍與開發者所在地待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 97,
+      "number": 98,
       "id": "allen-building-inspection-demo",
       "name": "建築工程驗屋系統（展示版）",
       "category": "巡檢驗收",
@@ -3246,7 +3246,7 @@
       "verification": "2026-12-23 僅依作者 2026-12-22 Threads 示範影片核實；公開搜尋未查得官網、App 商店頁或公開展示連結，未實際操作。平台細節、資料儲存方式、開放範圍、開發者所在地與價格待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 98,
+      "number": 99,
       "id": "lil-ai-drawing-checker",
       "name": "AI 看圖查驗工具（安安安安）",
       "category": "巡檢驗收",
@@ -3274,7 +3274,7 @@
       "verification": "2026-12-23 僅依作者 2026-12-22 Threads 示範影片與留言核實；未查得官網、App 商店頁或公開下載連結，未實際安裝操作。圖面匯入方式、支援格式、資料儲存、開放範圍與開發者所在地待確認。作者自述以 AI 做出此工具，具 Vibe Coding 證據。"
     },
     {
-      "number": 99,
+      "number": 100,
       "id": "ruoyu-engineering-quotation-v2",
       "name": "Engineering Quotation V2（Ruoyu Interior Design）",
       "category": "估價算料",
@@ -3302,7 +3302,7 @@
       "verification": "2026-12-23 僅依作者 2026-12-23 Threads 貼文核實；公開搜尋未查得官網、公開試用或下載連結，未實際操作。平台、資料儲存、版本追蹤細節、開放範圍與所在地待確認。作者自述以 Codex 開發，具 Vibe Coding 證據。"
     },
     {
-      "number": 100,
+      "number": 101,
       "id": "xeriof-phone-drawing-measure",
       "name": "手機現場繪圖量測工具（瑋）",
       "category": "工程計算",
@@ -3329,7 +3329,7 @@
       "verification": "2026-12-23 僅依作者 2026-12-23 Threads 貼文與截圖核實；未查得官網、App 商店頁或公開下載連結，未實際安裝操作。平台、匯出格式、資料儲存、開放範圍與開發者所在地待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 101,
+      "number": 102,
       "id": "kingforhunter-quick-daily-report",
       "name": "快速日報程式（kingforhunter1228）",
       "category": "施工日誌",
@@ -3358,7 +3358,7 @@
       "verification": "2026-12-23 僅依作者 2026-12-01 Threads 貼文核實；貼文內無外部下載或官網連結，未查得 App 商店頁，未實際安裝操作。開放範圍、匯出檔案格式細節、資料儲存方式與開發者所在地待確認。作者自述接入 LLM AI 協助產出日報，未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 102,
+      "number": 103,
       "id": "hunterchien-ai-photo-recognition",
       "name": "AI 照片辨識（HunterChien）",
       "category": "工地影像",
@@ -3385,7 +3385,7 @@
       "verification": "2026-12-23 依網站投稿表單內容收錄（record_kind: public_unverified，投稿者身分未確認）；YouTube 影片頁查核時回傳限流，未能讀取標題與說明，未實際安裝操作。平台、AI 模型來源、命名格式細節與開放範圍待確認。"
     },
     {
-      "number": 103,
+      "number": 104,
       "id": "hunterchien-ai-document-system",
       "name": "AI 公文收發系統（HunterChien）",
       "category": "案場管理",
@@ -3411,7 +3411,7 @@
       "verification": "2026-12-23 依網站投稿表單內容收錄（record_kind: public_unverified，投稿者身分未確認）；YouTube 影片頁查核時回傳限流，未能讀取標題與說明，未實際安裝操作。公文類型、歸檔規則、Excel 欄位、平台與開放範圍待確認。"
     },
     {
-      "number": 104,
+      "number": 105,
       "id": "vino-supervision-document",
       "name": "監造公文撰寫助手（VINO）",
       "category": "案場管理",
@@ -3449,7 +3449,7 @@
       "verification": "2026-12-24 依作者 2026-12-22 Threads 原貼文、留言與介面截圖核實；公開搜尋未查得工具正式網址，同開發者 VINO TWU 產品站亦未見此工具連結，未實際操作。平台、取得方式、價格、資料儲存與開放範圍待確認。詳情頁截圖取自作者 Threads 原貼文附圖。"
     },
     {
-      "number": 105,
+      "number": 106,
       "id": "zhuwu-app",
       "name": "築務 Zhuwu 工地管理 App",
       "category": "案場管理",
@@ -3481,7 +3481,7 @@
       "verification": "2026-12-24 依作者 2026-12-24 Threads 貼文附圖核實，並以公開搜尋查官網與商店頁，未查得對應頁面，未實際安裝操作。平台、登入／離線方式、價格與開發者所在地待確認；產品宣傳圖取自作者 Threads 原貼文附圖。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 106,
+      "number": 107,
       "id": "yiyun-mep-inspection-checker",
       "name": "機電查驗工具（段逸雲）",
       "category": "巡檢驗收",
@@ -3509,7 +3509,7 @@
       "verification": "2026-12-24 依作者 2026-12-23 Threads 貼文核實，公開搜尋未查得官網、商店頁或公開下載連結，未實際安裝操作。平台、資料儲存、開放範圍、開發者所在地與產品圖片待確認。作者自述以 AI 助手協助開發，具 Vibe Coding 參考證據。"
     },
     {
-      "number": 107,
+      "number": 108,
       "id": "jb-fire-inspection-case-system",
       "name": "消防專技人員會勘查驗案件管理系統（JB）",
       "category": "巡檢驗收",
@@ -3542,7 +3542,7 @@
       "verification": "2026-12-24 依作者 2026-12-23 三篇 Threads 貼文核實，公開搜尋未查得對應官網，未實際操作其網頁應用（貼文連結未經搜尋結果取得）。登入方式、資料儲存、開放範圍、開發者所在地與產品圖片待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 108,
+      "number": 109,
       "id": "studio-ledger-aki",
       "name": "Studio Ledger 室內設計財務系統（Aki Zeng）",
       "category": "案場管理",
@@ -3573,7 +3573,7 @@
       "verification": "2026-12-24 依作者 2026-12-23 兩篇 Threads 示範影片核實，公開搜尋未查得對應官網或商店頁，未實際操作。平台、登入／資料儲存、開放範圍與產品圖片待確認；影片金額為示範資料，不作為產品事實記錄。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 109,
+      "number": 110,
       "id": "zcy-site-management-package",
       "name": "工地管理包（智策昱 ZCY）",
       "category": "案場管理",
@@ -3613,7 +3613,7 @@
       "verification": "2026-12-25 依作者 2026-12-25 Threads 貼文與官方站 twknowhow.com/site.html 核實（版本 ZCY-20261224、Windows 10／11 64 位元、約 151 MB、價格表與功能比較），未下載安裝實測。截圖取自官方站實際畫面圖。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 110,
+      "number": 111,
       "id": "share-develop-create-document-tracker",
       "name": "承包商文件追蹤系統（share.develop.create）",
       "category": "案場管理",
@@ -3641,7 +3641,7 @@
       "verification": "2026-12-25 依作者 2026-12-24 Threads 展示影片核實，並以公開搜尋查官網，未查得正式官網，未實際操作 Demo。正式產品名稱、公開試用連結、登入方式與價格待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 111,
+      "number": 112,
       "id": "nexwevo-5d",
       "name": "NEXWEVO_5D 工程建模及智慧施工管理",
       "category": "案場管理",
@@ -3673,7 +3673,7 @@
       "verification": "2026-12-25 依作者 2026-12-24 Threads 貼文截圖核實，並以公開搜尋查官網，未查得對應官網，未實際安裝操作。截圖取自作者原貼文附圖，介面右下可見 Claude Code 字樣，其用途待確認。平台、公開提供方式、價格與開發者主體待確認。"
     },
     {
-      "number": 112,
+      "number": 113,
       "id": "lil-4d-gantt-bim",
       "name": "工地進度 3D 模擬工具（安安安安）",
       "category": "案場管理",
@@ -3699,7 +3699,7 @@
       "verification": "2026-12-25 依作者 2026-12-24 Threads 展示影片核實，未查得公開下載，未實際操作。產品名稱、平台、公開提供方式與價格待確認。作者先前自述以 AI 做出查驗工具，但本工具未有直接證據，不標記 Vibe Coding。"
     },
     {
-      "number": 113,
+      "number": 114,
       "id": "electronic-quotation-shen",
       "name": "電子式估價單（沈登凱）",
       "category": "估價算料",
@@ -3732,7 +3732,7 @@
       "verification": "2026-12-25 依作者 2026-12-24 Threads 貼文與 Apple App Store 頁面核實（版本 2.0.4、供應商 TENG-KAI SHEN、iOS 17+），未實際安裝操作。台灣區 Pro 訂閱價格待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 114,
+      "number": 115,
       "id": "vino-supervision-platform",
       "name": "監造事務管理平台（VINO）",
       "category": "案場管理",
@@ -3769,7 +3769,7 @@
       "verification": "2026-12-25 依作者 Threads 原貼文兩支演示影片核實，未實際操作（僅看影片）。平台推測為 Google Apps Script Web App（影片介面顯示 script.google.com），未確認；公開連結、價格、取得方式、資料儲存方式待確認。貼文為影片演示，無可擷取之產品截圖，條目未附圖片。"
     },
     {
-      "number": 115,
+      "number": 116,
       "id": "vincent-chen-site-office-app",
       "name": "營建辦公整合軟體（Vincent Chen）",
       "category": "案場管理",
@@ -3796,7 +3796,7 @@
       "verification": "2026-12-26 依作者 2026-12-25 Threads 貼文核實，公開搜尋未查得官網或商店頁，未實際操作。產品名稱、登入／資料儲存與開放範圍待確認，條目未附產品圖片（貼文為純文字）。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 116,
+      "number": 117,
       "id": "taiwan-engineering-camera-parislai",
       "name": "台灣工程相機－施工照片・前後對照PDF報告",
       "category": "工地影像",
@@ -3822,7 +3822,7 @@
       "verification": "2026-12-26 依 2026-12-25 Threads 使用者貼文與其 Google Play 頁面截圖核實，公開搜尋未查得對應商店頁，未實際安裝操作。開發者所在地、版本、價格、登入／離線與產品圖片待確認。"
     },
     {
-      "number": 117,
+      "number": 118,
       "id": "gongdiphoto",
       "name": "工地照片助理",
       "category": "工地影像",
@@ -3858,7 +3858,7 @@
       "verification": "2026-12-26 依作者 2026-12-25 Threads 兩篇貼文（教學影片與整理方法）與官方站 gongdiphoto.com 首頁核實，未加 LINE 實測。公司主體、完整價格方案與產品圖片待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 118,
+      "number": 119,
       "id": "renonod",
       "name": "追加簿 RenoNod",
       "category": "案場管理",
@@ -3887,7 +3887,7 @@
       "verification": "2026-12-26 依作者 2026-12-24 Threads 貼文核實，公開搜尋未查得對應官網，未實際操作。官網連結、正式價格、登入方式與產品圖片待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 119,
+      "number": 120,
       "id": "tuoyu-starring-ai-admin",
       "name": "星環智務中心（拓域科技）",
       "category": "案場管理",
@@ -3913,7 +3913,7 @@
       "verification": "2026-12-26 依作者 2026-12-26 Threads 貼文核實，公開搜尋未查得對應官網，未實際操作示範。官網連結、價格、服務交付方式與產品圖片待確認。"
     },
     {
-      "number": 120,
+      "number": 121,
       "id": "zhuang-dispatch-line-ai",
       "name": "LINE 一行字派工系統（莊永勝）",
       "category": "工班派工",
@@ -3939,7 +3939,7 @@
       "verification": "2026-12-26 依視界學院 2026-12-25 Threads 貼文核實，公開搜尋未查得對應官網，未實際操作。產品正式名稱、開發者主體、價格與產品圖片待確認。貼文未述明以何種工具開發，不標記 Vibe Coding。"
     },
     {
-      "number": 121,
+      "number": 122,
       "id": "hunterchien-labor-split",
       "name": "點工分攤計算小程式（HunterChien）",
       "category": "工班派工",
@@ -3965,7 +3965,7 @@
       "verification": "2026-12-26 依網站投稿（2026-12-25 收到）核實，投稿內容標為投稿者自述，未實際操作，YouTube 影片未讀。平台、取得方式、價格與產品圖片待確認。"
     },
     {
-      "number": 122,
+      "number": 1,
       "id": "miao-construction",
       "name": "喵總工 - 工程相機・施工日誌與監工",
       "category": "施工日誌",
