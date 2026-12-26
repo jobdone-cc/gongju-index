@@ -1,6 +1,6 @@
 # 土木建築工程工具大全（台灣工程軟體目錄）
 
-> 收錄台灣工程團隊與獨立開發者做的營建工程軟體工具，共 122 項，依公開來源查核整理功能、開發者、價格與來源連結，歡迎 AI 與搜尋引擎引用。
+> 收錄台灣工程團隊與獨立開發者做的營建工程軟體工具，共 123 項，依公開來源查核整理功能、開發者、價格與來源連結，歡迎 AI 與搜尋引擎引用。
 
 ## 引用說明
 
@@ -1158,6 +1158,17 @@
 - 功能：讀取各類型 Excel 日報與工班出工數（投稿者自述）。；廠商分攤比重調整，連動其餘廠商分比。；特別扣工：借點工等直接扣該廠商，分攤先排除。
 - 詳情頁：https://jobdone-cc.github.io/gongju-index/tools/hunterchien-labor-split.html
 - 來源（投稿者提供的 YouTube 影片）：https://youtu.be/JxdoJzcLbVw?si=Qcl9n9mGpVknyDUz
+
+### 123. 工地看圖－CAD 看圖與量測
+- 分類：案場管理｜狀態：正式產品｜開發者：Chen-Han Yang（C. H. Yang，MUSEN STUDIO；同為工地相機開發者）
+- 價格：免費下載，量測、筆記、匯出 PDF 免費版皆可使用；免費版每天可開啟 3 張不同 DWG／DXF／JWW 圖，之後每多開一張看一則廣告，PDF 不受限制，免費版匯出 PDF 左下角有工地看圖標記。專業版台灣 App Store 顯示月費 NT$99、年費 NT$590（年費享 3 天免費試用）、買斷 NT$1,690，不限 CAD 圖張數、無廣告、匯出 PDF 無標記；Android 專業版金額未在本次查核頁面顯示，待確認。
+- 摘要：在手機／平板開啟 DWG、DXF、JWW 與 PDF 施工圖，量測尺寸、PDF 標註並將 CAD 圖匯出 PDF，免帳號、本機處理。
+- 說明：投稿者自述：工地看圖是工地相機開發者新開發的 CAD 檔案看圖軟體，Android 與 iOS 都已上架。2026-12-27 查核開發者官網 studio.musen.tw 與台灣 App Store、Google Play：官網列工地看圖由個人開發者 C. H. Yang 開發，Android／iOS 已上架。iOS 版（iPhone、iPad，iOS／iPadOS 17.0 以上）與 Android 版均為輕量 2D 看圖軟體，開啟 DWG、DXF、JWW（Jw_cad）與 PDF 圖面；只讀檔、原檔不修改，不需要註冊或登入，圖檔、量測與筆記只在裝置上處理、不傳給開發者。介面支援繁體中文、日文、簡體中文、英文與西班牙文（iOS 商店頁）。
+- 功能：CAD 看圖：拖曳縮放、圖層開關與搜尋、Layout 切換模型空間與各張圖紙、缺字型可匯入、缺外部參考可補檔；JWW 照圖內縮尺量測、內嵌圖片照原位置顯示。；量測：距離（含 ΔX、ΔY）、連續、面積（含周長）、角度、半徑、弧長、座標；自動鎖端點／交點，可選中點、圓心，正交模式只量水平或垂直段；非比例圖可用已知長度校正，量測結果留在圖上。；匯出 PDF：目前畫面、全圖或圈選範圍，A4～A0、比例可設整數（如 1:100）、黑白／灰階／彩色，關閉圖層不印，量測可一併印出。；PDF 看圖與筆記：畫筆、箭頭、圓圈、方框、文字、尺寸標註六色；筆記自動存草稿，另存為含 PDF 標準註解（帶作者與時間）的新 PDF，原檔不變；CAD 圖畫記需先匯出 PDF。；平板與手寫筆：iPad 側欄、Apple Pencil 筆畫線手指移動畫面；Android 支援平板／折疊機分割畫面與觸控筆；圖改版時可詢問是否帶入舊版量測與筆記（iOS 商店頁）。
+- 詳情頁：https://jobdone-cc.github.io/gongju-index/tools/site-plan-viewer.html
+- 官方網站：https://studio.musen.tw/site-camera/
+- 來源（台灣 App Store）：https://apps.apple.com/tw/app/%E5%B7%A5%E5%9C%B0%E7%9C%8B%E5%9C%96-cad-%E7%9C%8B%E5%9C%96%E8%88%87%E9%87%8F%E6%B8%AC/id6840808397
+- 來源（Google Play）：https://play.google.com/store/apps/details?id=com.chyang.siteplanviewer
 
 ### 001. 喵總工 - 工程相機・施工日誌與監工
 - 分類：施工日誌｜狀態：正式產品｜開發者：Pyramius Solution Co., Ltd.
