@@ -2880,9 +2880,14 @@
         "預定與實際進度比較，接續前期估驗，核對物價調整與計價結果。",
         "檢查報表缺漏後輸出 PDF、Excel 與業主查看版（不含契約單價）。",
         "查驗照片分施工抽查、自主檢查、取樣、缺失改善，拖拉整理並輸出 Word／PDF（作者影片示範）。",
-        "天氣雨量串接、不同政府機關報表範本（作者影片示範）。"
+        "天氣雨量串接、不同政府機關報表範本（作者影片示範）。",
+        "材料送審管理：依施工日與審查天數回推送審日期（作者 2026-12-28 年末盤點影片示範）。",
+        "甘特圖與 CPM 工作台：工項對照要徑與進度 S 曲線，輸出 CPM 網圖與甘特圖（作者影片示範）。",
+        "估驗計價與物價調整比對：分期數量、本期／累計完成數量、計價與物調比對（作者影片示範）。",
+        "工地施工抽查：電腦開查驗頁、手機掃碼進入現地填抽查紀錄（工區位置／施工項目／現場抽查／查驗紀錄）（作者影片示範）。",
+        "施工查驗照片助手：照片依施工前／中／後分組對應工項製作查驗紀錄（作者影片示範）。"
       ],
-      "price": "售價待確認；產品站未公開價格，僅照片系統段落說明授權為綁定手機號碼、每組最多 10 台設備，是否適用本系統待確認。",
+      "price": "售價待確認；產品站未公開價格。作者 2026-12-28 年末盤點貼文表示可洽談按件計費合作，未標金額。照片系統段落說明授權為綁定手機號碼、每組最多 10 台設備，是否適用本系統待確認。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/vino-twu.html",
       "official_url": "https://vino-twu-software.apt-root-9998.chatgpt.site/",
       "sources": [
@@ -2897,10 +2902,18 @@
         {
           "label": "Threads 作者甘特圖貼文",
           "url": "https://www.threads.com/@vinoisme/post/DhBCUDimBE0"
+        },
+        {
+          "label": "Threads 作者年末盤點貼文（2026-12-28）",
+          "url": "https://www.threads.com/@vinoisme/post/Dhdz4oOjjz9"
+        },
+        {
+          "label": "作者公開作品縮圖牆（免登入瀏覽）",
+          "url": "https://vino-tools.vinotwu.chatgpt.site/"
         }
       ],
       "screenshots": [],
-      "verification": "2026-12-19 實測瀏覽公開產品站（不需登入、未註冊送資料）並核對作者 Threads 產品影片；未取得帳號、未登入實際系統。售價、開發者公司主體、部署平台、離線與資料儲存方式待確認。"
+      "verification": "2026-12-19 實測瀏覽公開產品站（不需登入、未註冊送資料）並核對作者 Threads 產品影片；未取得帳號、未登入實際系統。售價、開發者公司主體、部署平台、離線與資料儲存方式待確認。 2026-12-28 依作者年末盤點影片（約 2:57，逐項展示其工具）補入材料送審、CPM 工作台、估驗物調比對、掃碼抽查與查驗照片助手等模組事實；影片未上站、未實際操作新增模組。作者公開作品縮圖牆可免登入瀏覽，合作方式為洽談按件計費（未標金額）。"
     },
     {
       "number": 87,
@@ -3477,9 +3490,10 @@
         "即時函稿預覽，待填欄位以黃色標記。",
         "草稿儲存。",
         "匯出 Word。",
-        "複製全文。"
+        "複製全文。",
+        "年末盤點影片示範：選範本、整理補正事項、匯出 Word，函稿含受文者／主旨／說明／辦法（2026-12-28）。"
       ],
-      "price": "待確認；公開貼文未提及價格，作者僅留言表示已開放。",
+      "price": "待確認；公開貼文未提及價格。作者 2026-12-28 表示可洽談按件計費合作，未標金額。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/vino-supervision-document.html",
       "official_url": "https://vino-twu-software.apt-root-9998.chatgpt.site/",
       "sources": [
@@ -3490,6 +3504,14 @@
         {
           "label": "同開發者 VINO TWU 產品站",
           "url": "https://vino-twu-software.apt-root-9998.chatgpt.site/"
+        },
+        {
+          "label": "Threads 作者年末盤點貼文（2026-12-28）",
+          "url": "https://www.threads.com/@vinoisme/post/Dhdz4oOjjz9"
+        },
+        {
+          "label": "作者公開作品縮圖牆（免登入瀏覽）",
+          "url": "https://vino-tools.vinotwu.chatgpt.site/"
         }
       ],
       "screenshots": [
@@ -3498,7 +3520,7 @@
           "caption": "工具介面截圖（來源：作者 Threads 原貼文附圖）"
         }
       ],
-      "verification": "2026-12-24 依作者 2026-12-22 Threads 原貼文、留言與介面截圖核實；公開搜尋未查得工具正式網址，同開發者 VINO TWU 產品站亦未見此工具連結，未實際操作。平台、取得方式、價格、資料儲存與開放範圍待確認。詳情頁截圖取自作者 Threads 原貼文附圖。"
+      "verification": "2026-12-24 依作者 2026-12-22 Threads 原貼文、留言與介面截圖核實；公開搜尋未查得工具正式網址，同開發者 VINO TWU 產品站亦未見此工具連結，未實際操作。平台、取得方式、價格、資料儲存與開放範圍待確認。詳情頁截圖取自作者 Threads 原貼文附圖。 2026-12-28 作者年末盤點影片再次示範本工具（選範本、整理補正事項、匯出 Word）；作者公開作品縮圖牆可免登入瀏覽，合作方式為洽談按件計費（未標金額），本工具價格與取得方式仍待確認。"
     },
     {
       "number": 106,
@@ -3804,7 +3826,7 @@
         "試驗總表：抽驗次數與頻率，Excel 匯入。",
         "工務節點管制一覽表，可列印、匯出 Excel 與篩選。"
       ],
-      "price": "待確認；公開貼文未提及價格或取得方式。",
+      "price": "待確認；公開貼文未提及價格。作者 2026-12-28 表示可洽談按件計費合作，未標金額。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/vino-supervision-platform.html",
       "official_url": "https://vino-twu-software.apt-root-9998.chatgpt.site/",
       "sources": [
@@ -3815,10 +3837,18 @@
         {
           "label": "同開發者 VINO TWU 產品站",
           "url": "https://vino-twu-software.apt-root-9998.chatgpt.site/"
+        },
+        {
+          "label": "Threads 作者年末盤點貼文（2026-12-28）",
+          "url": "https://www.threads.com/@vinoisme/post/Dhdz4oOjjz9"
+        },
+        {
+          "label": "作者公開作品縮圖牆（免登入瀏覽）",
+          "url": "https://vino-tools.vinotwu.chatgpt.site/"
         }
       ],
       "screenshots": [],
-      "verification": "2026-12-25 依作者 Threads 原貼文兩支演示影片核實，未實際操作（僅看影片）。平台推測為 Google Apps Script Web App（影片介面顯示 script.google.com），未確認；公開連結、價格、取得方式、資料儲存方式待確認。貼文為影片演示，無可擷取之產品截圖，條目未附圖片。"
+      "verification": "2026-12-25 依作者 Threads 原貼文兩支演示影片核實，未實際操作（僅看影片）。平台推測為 Google Apps Script Web App（影片介面顯示 script.google.com），未確認；公開連結、價格、取得方式、資料儲存方式待確認。貼文為影片演示，無可擷取之產品截圖，條目未附圖片。 2026-12-28 作者年末盤點影片展示其監造相關模組（材料送審回推、CPM 工作台、估驗物調、掃碼抽查、查驗照片助手、監造公文助手等，詳見同開發者其他條目）；作者公開作品縮圖牆可免登入瀏覽，合作方式為洽談按件計費（未標金額）。本平台公開連結與價格仍待確認。"
     },
     {
       "number": 116,
