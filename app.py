@@ -94,8 +94,7 @@ def card(p, number=None, total=None):
     href = p["card_url"] if external(p.get("card_url", "")) else f"/tools/{quote(p['id'])}"
     serial = f'<span class="serial">編號 {number:03d}／{total}</span>' if number else ""
     return f"""<a class="card" href="{e(href)}">
-<div class="card-top"><span class="tile" data-cat="{e(p['category'])}" aria-hidden="true">{e(p['name'][0])}</span>
-<h3>{e(p['name'])}</h3></div><p>{e(summary_text(p))}</p>
+<div class="card-top"><h3>{e(p['name'])}</h3></div><p>{e(summary_text(p))}</p>
 <div class="card-footer">{serial}<span>{e(p['category'])}</span>{flag(p['stage'])}{market_badge(p)}{price_badge(p)}
 {"<span>作者補充</span>" if p.get("author") else ""}</div></a>"""
 
