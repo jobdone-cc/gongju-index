@@ -4,7 +4,7 @@
   "base_url": "https://jobdone-cc.github.io/gongju-index/",
   "llms_txt": "https://jobdone-cc.github.io/gongju-index/llms.txt",
   "sitemap": "https://jobdone-cc.github.io/gongju-index/sitemap.xml",
-  "count": 124,
+  "count": 128,
   "tools": [
     {
       "number": 2,
@@ -4144,6 +4144,131 @@
         }
       ],
       "verification": "2026-12-28 依 Threads 公開頁唯讀查核（未登入，僅見 2026-12-03～12-19 共 7 篇，全部與本系統相關）新增。無正式產品名稱（唯一品牌字樣為標籤 #ENRICSTUDIO）、無官網／下載／價格／取得方式，未實測；介面圖取自 #06 貼文圖片存站內。功能描述依作者貼文自述，未經實際操作驗證；是否對外提供使用待確認。"
+    },
+    {
+      "number": 125,
+      "id": "poke-sitecam",
+      "name": "POKE SiteCam",
+      "category": "工地影像",
+      "stage": "正式產品",
+      "developer": "ChoPiBird Studio｜小工具工作室（Threads @chopibird.studio）；公司主體與所在地待確認",
+      "summary": "iPhone 工地拍照 App：單手操作、拍照直接帶寫字板，照片依案場與施工項目分類，勾選匯出 PDF 報表；免註冊、照片只存手機。",
+      "description": "依作者 2026-12-28 Threads 貼文與官方網站 chopibird.com/site-cam（2026-12-29 查核）：POKE SiteCam 為 iPhone App（iOS 17 以上，官網稱 App Store 已上架），拍照時寫字板直接放進照片，快門與變焦在拇指旁，左右手可一鍵切換整個畫面；拍完照片自動依案場分類。官網列明免註冊、免登入、無廣告，照片、寫字板內容與 GPS 座標只存在手機 App 內、不上傳。本次未實機安裝，App Store 頁面連結未在官網與貼文中取得，待確認。",
+      "features": [
+        "單手操作：快門、旋鈕、變焦尺都在拇指旁，左右手一鍵切換整個畫面（官網）。",
+        "拍照帶寫字板：內建樣板，可自訂欄位、拖動縮放、左右滑切換，填過的內容會記住，可放公司 Logo。",
+        "時間與 GPS 座標浮水印，位置、字級與明顯程度可調，也可加圖片浮水印。",
+        "照片標記：拍完直接在照片上畫箭頭、圓圈，可同時另存一份到「照片」App。",
+        "自動整理：依案場、施工項目分類，長按多選、拖曳排序或換分類，案場可分類、封存、搜尋。",
+        "匯出 PDF 報表：施工照片、缺失改善、材料檢驗、自主檢查四種樣板，可選每頁張數，存到「檔案」或以 LINE、email 傳送。",
+        "備份與還原：全部備份成一個檔案，換手機時還原；介面 10 種語言（含繁體中文），淺色與深色主題。"
+      ],
+      "price": "官網顯示 NT$30 在 App Store 付費下載，一次買斷、沒有訂閱、沒有廣告，價格以 App Store 顯示為準；另有自由贊助（解鎖俏皮主題）。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/poke-sitecam.html",
+      "official_url": "http://chopibird.com/site-cam",
+      "sources": [
+        {
+          "label": "官方網站（ChoPiBird Studio）",
+          "url": "http://chopibird.com/site-cam"
+        },
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@chopibird.studio/post/DhenKBqpX1A"
+        }
+      ],
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/poke-sitecam.webp",
+          "caption": "產品圖（作者 Threads 貼文圖片）"
+        }
+      ],
+      "verification": "2026-12-29 依作者 2026-12-28 Threads 貼文與官方網站 chopibird.com/site-cam 核實功能、平台與價格，產品圖取自作者貼文圖片存站內。未實機安裝測試；App Store 頁面連結與開發者公司主體待確認。"
+    },
+    {
+      "number": 126,
+      "id": "elijah-photo-sheet",
+      "name": "工程照片表（謝以城）",
+      "category": "工地影像",
+      "stage": "測試中",
+      "developer": "謝以城（Threads @elijah_0124）；個人開發，公司主體與所在地待確認",
+      "summary": "網頁工具：選好施工照片後依拍攝時間排序，整批填進公司自己的 Word 照片表範本；照片只在瀏覽器處理、不上傳，內建版面免費不限張數。",
+      "description": "依作者 2026-12-28 Threads 貼文與產品網頁 photo-sheet-3mo.pages.dev（2026-12-29 查核）：作者自述與 AI 一起做此網頁（具 Vibe Coding 證據），選好照片後依拍攝時間排好，整批填進使用者公司自己的 Word 表格，說明文字仍需自行填寫；作者稱在電腦上測 30 張、選檔到產生 Word 約 6 秒。產品網頁列明：最多 200 張，自動讀拍攝時間排序；內建版面（每頁 2、3、4、6 張）免費不限張數，自己的 Word 範本每份 6 張內免費；全部在瀏覽器處理、不上傳。範本須為 .docx，照片格須為表格空格或空方框，欄位名稱須含日期、位置、說明等字；不會判斷照片內容或自動寫說明，iPhone HEIC 照片部分電腦瀏覽器打不開、需先轉 JPG。本次未實際上傳照片測試。",
+      "features": [
+        "選照片或整批拖入，自動讀拍攝時間排序，最多 200 張（產品網頁）。",
+        "找出 Word 範本裡的照片格與日期、位置、說明欄，逐張填入；表上印有施工前、中、後者，每張照片選階段後放入對應格子。",
+        "表頭可填工程名稱、承攬廠商，日期寫法可選，照片可壓日期；空白欄位在 Word 留白、不自動編內容。",
+        "時間排序、批次填寫、壓日期與草稿功能免費與付費皆有。",
+        "全部在瀏覽器處理、沒有上傳步驟，免安裝。"
+      ],
+      "price": "免費：內建版面不限張數，自己的 Word 範本每份 6 張內免費。永久版 NT$499：自己的範本每份上限 200 張（產品網頁 2026-12-29 查核）。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/elijah-photo-sheet.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "產品網頁",
+          "url": "https://photo-sheet-3mo.pages.dev"
+        },
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@elijah_0124/post/DhfgZnhgNd_"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-29 依作者 2026-12-28 Threads 貼文（自述與 AI 一起開發）與產品網頁核實功能與價格。未實際上傳照片或範本測試，產生 Word 的正確性未實測；無產品圖片存站內（貼文為影片）。"
+    },
+    {
+      "number": 127,
+      "id": "liumi-construction-log",
+      "name": "工程施工（工程文書）",
+      "category": "施工日誌",
+      "stage": "社群線索",
+      "developer": "工程文書（Threads @_liumi_0819）；開發者主體與所在地待確認",
+      "summary": "文章稱：公共工程文書軟體：契約工項與單價由 Excel 匯入，每日選工項填一次數量，自動帶入施工日誌、監造日誌與估驗結算明細。",
+      "description": "依作者 2026-12-28 Threads 貼文與影片（2026-12-29 查核）：作者自述做了一套軟體，工地日誌、監造日誌與結算共用同一數量、填一次即可；影片示範由 Excel 匯入契約工項與單價，每日選工項、填數量後，自動填入公共工程施工日誌、監造日誌與估驗結算明細並計算累計數量與金額，畫面另有新增空白工程、從備份檔還原功能，影片稱相容 Windows 與 Apple Mac。取得方式為留言或加 LINE @673ougxr，免費試用 10 天；公開搜尋未查得對應官方網站，試用後價格待確認。",
+      "features": [
+        "由 Excel 匯入契約工項與單價（依影片示範）。",
+        "每日選工項、填一次數量，自動帶入施工日誌、監造日誌與估驗結算明細，計算累計數量與金額。",
+        "新增空白工程、從備份檔還原（影片畫面）。",
+        "相容 Windows 與 Apple Mac（依影片）；免費試用 10 天，經 LINE 聯絡取得。"
+      ],
+      "price": "免費試用 10 天（依貼文）；試用後價格待確認，公開貼文未顯示。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/liumi-construction-log.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@_liumi_0819/post/Dhfq233k3-5"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-29 依作者 2026-12-28 Threads 貼文與影片核實，公開搜尋未查得對應官網，未下載或試用測試。開發者主體、正式價格與產品圖片待確認（貼文為影片）。"
+    },
+    {
+      "number": 128,
+      "id": "decoflow-shiwutong",
+      "name": "DecoFlow 飾務通",
+      "category": "估價算料",
+      "stage": "正式產品",
+      "developer": "Naomi Wang（Threads @naomi_wang_0228）貼文發布；開發公司主體待確認",
+      "summary": "窗簾、地板、壁紙業者的手機 App：現場量測、AI 效果渲染、依自訂規則自動報價與案件管理，報價可匯出 PDF／LINE 並手機簽名。",
+      "description": "依發布者 2026-12-28 Threads 影片（2026-12-29 查核）：DecoFlow 飾務通為窗簾、地板、壁紙行業設計的手機 App，整合量測、AI 渲染、報價與案件管理。影片示範 AI 渲染：以現場照片產生窗簾效果預覽，可即時切換多種布料；依使用者自訂規則自動報價，匯出 PDF 或經 LINE 傳送，支援手機簽名；拍攝布料樣本冊自動建立產品目錄；案件管理追蹤進度、提醒與業績報表。影片稱年費 NT$3,500，經 App Store 下載，相容 iPhone／iPad；公開搜尋未查得對應官方網站或商店頁，開發公司主體待確認。",
+      "features": [
+        "現場量測與案件管理：進度追蹤、提醒、業績報表（依影片）。",
+        "AI 渲染：以現場照片產生窗簾效果預覽，可切換多種布料即時呈現。",
+        "依自訂規則自動報價，匯出 PDF／LINE，支援手機簽名。",
+        "拍攝布料樣本冊自動建立產品目錄。"
+      ],
+      "price": "年費 NT$3,500（依影片）；其他方案待確認。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/decoflow-shiwutong.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 發布者貼文",
+          "url": "https://www.threads.com/@naomi_wang_0228/post/DhfJ063Afdj"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-29 依發布者 2026-12-28 Threads 影片核實，公開搜尋未查得對應官網或台灣 App Store 頁面，未下載測試。開發公司主體、商店連結與產品圖片待確認（貼文為影片，貼文文字僅「終於搞出來了」）。"
     },
     {
       "number": 1,
