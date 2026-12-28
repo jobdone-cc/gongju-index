@@ -41,7 +41,7 @@ def layout(title, content, prefix="", search=False, tag_manager=False,
     return f"""<!doctype html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 {gtm}<title>{e(title)}｜{e(SITE_NAME)}</title>{meta}{canon}{ld}<link rel="alternate" type="text/plain" href="{prefix}llms.txt" title="llms.txt"><link rel="alternate" type="application/json" href="{prefix}data.json" title="data.json"><link rel="stylesheet" href="{prefix}static/style.css?v={STYLE_VERSION}">{script}</head>
-<body><header class="nav"><div class="wrap">
+<body><div class="ailog-parent"><div class="wrap"><a href="https://ailog.jobdoing.cc/">← AiLog｜唉落格</a><span> / 工程軟體大全</span></div></div><header class="nav"><div class="wrap">
 <a class="brand" href="{prefix}index.html"><span class="mark" aria-hidden="true">工</span>{e(SITE_NAME)}</a>
 <nav class="navlinks" aria-label="主選單"><a href="{prefix}index.html#catalog">探索工具</a>
 <a class="button secondary" href="{prefix}contribute.html">作者投稿</a></nav>

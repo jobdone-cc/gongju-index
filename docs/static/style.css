@@ -127,3 +127,6 @@ body{font-size:1rem}
 /* Directory total at banner top (Lee 2026-12-27): auto-generated count, prominent */
 .card.miao-banner p.miao-banner-total{display:inline-block;margin:0 0 8px;padding:5px 14px;border-radius:999px;background:#facc15;color:#172554;font-size:1rem;font-weight:900;letter-spacing:.02em;line-height:1.4}
 @media(max-width:760px){.card.miao-banner p.miao-banner-total{font-size:.92rem;padding:4px 12px}}
+
+/* Return to the AiLog parent while retaining this directory URL. */
+.ailog-parent{background:#eef2ed;border-bottom:1px solid #d8e1d4;font-size:12px;padding:7px 0}.ailog-parent a{color:#426354;text-decoration:none}.ailog-parent span{color:#7a8777;margin-left:8px}

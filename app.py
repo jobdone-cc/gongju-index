@@ -57,7 +57,7 @@ def page(title, content):
     return f"""<!doctype html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}｜{e(SITE_NAME)}</title><link rel="stylesheet" href="/static/style.css"></head>
-<body><header class="nav"><div class="wrap">
+<body><div class="ailog-parent"><div class="wrap"><a href="https://ailog.jobdoing.cc/">← AiLog｜唉落格</a><span> / 工程軟體大全</span></div></div><header class="nav"><div class="wrap">
 <a class="brand" href="/"><span class="mark" aria-hidden="true">工</span>{e(SITE_NAME)}</a>
 <nav class="navlinks" aria-label="主選單"><a href="/#catalog">探索工具</a><a class="button" href="/submit">匿名投稿</a></nav>
 </div></header>{content}
