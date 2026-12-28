@@ -4,7 +4,7 @@
   "base_url": "https://jobdone-cc.github.io/gongju-index/",
   "llms_txt": "https://jobdone-cc.github.io/gongju-index/llms.txt",
   "sitemap": "https://jobdone-cc.github.io/gongju-index/sitemap.xml",
-  "count": 123,
+  "count": 124,
   "tools": [
     {
       "number": 2,
@@ -4056,6 +4056,64 @@
         }
       ],
       "verification": "2026-12-27 依網站投稿（2026-12-26 收到，投稿者自述為工地相機開發者）核實：開發者官網 studio.musen.tw 列工地看圖與工地相機同為 C. H. Yang 開發、雙平台已上架；台灣 App Store 供應商 Chen-Han Yang、版本 1.3（約 6 天前）、iOS 17.0 以上；Google Play 頁核實功能與免費／專業版規則。官方圖示存站內。未實機安裝測試，Android 專業版價格待確認。"
+    },
+    {
+      "number": 124,
+      "id": "enric-building-lifecycle",
+      "name": "建築全週期系統／驗屋系統（張仲 ENRICSTUDIO）",
+      "category": "巡檢驗收",
+      "stage": "社群線索",
+      "developer": "張仲（Threads @enric19810316）",
+      "summary": "文章稱：開發筆記系列：從工務動線出發、貫穿建築全週期的系統，涵蓋 iPad 平面圖落釘查驗、缺失依 WBS 自動拆工種待修單、一戶一碼數位交屋手冊與驗屋 PDF 報告；未公布正式產品名稱與取得方式。",
+      "description": "產品自述：作者張仲自述為建築產業實務工作者、近 20 年經驗，領域涵蓋建築設計、營建管理與數位轉型，非程式背景的 AI 實踐者。2026-12-03 至 12-19 在 Threads 以編號 #01～#06 及「一戶一碼」共 7 篇開發筆記，記錄其打造貫穿建築全週期系統的過程，設計目標為現場平板 10 秒內完成操作；貼文標籤為 #ENRICSTUDIO。截至 2026-12-28 查核，貼文未公布正式產品名稱、官方網站、下載連結、價格或取得方式，屬開發筆記系列，是否對外提供使用待確認。",
+      "features": [
+        "平面圖落釘查驗（#02）：iPad 平面圖上落釘（Pin）標示瑕疵位置並當場拍照綁定，照片、空間、座標三合一；包商以手機查看紅點位置與特寫照片。",
+        "缺失自動拆單（#03）：現場以 iPad 錄入送出後，後台依 WBS 自動拆分為水電、泥作、門窗等各工種待修單，作者稱零人工二次統計。",
+        "標準化查驗資料（#04）：預建各戶平面圖與標準查驗點位、空間、工項、常見缺失，現場三步驟完成查驗並即時顯示進度；標準化資料回饋下一建案做品質分析。",
+        "一戶一碼數位交屋手冊：戶內電箱 QR Code 掃描驗證身分後開啟該戶數位交屋手冊，查自家設備實際型號、操作影片、手冊與保固；建商端同型號教學與共用保固各維護一份。",
+        "雙軌輸出（#05）：同一批缺失資料，對內依工種跨戶彙總為工班修繕清單（附位置圖與照片），對外依戶別、空間動線套企業版型產出客戶報告。",
+        "驗屋報告整合（#06）：查驗、缺失紀錄、iPad 電子簽名與 PDF 報告整合於同一流程，送出後自動寄送客戶郵件並存入公司雲端。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/enric-building-lifecycle.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads #01 全週期系統（2026-12-03）",
+          "url": "https://www.threads.com/@enric19810316/post/DgfLeklksjw"
+        },
+        {
+          "label": "Threads #02 平面圖落釘（2026-12-04）",
+          "url": "https://www.threads.com/@enric19810316/post/DghxwJfElPE"
+        },
+        {
+          "label": "Threads #03 WBS 自動拆單（2026-12-06）",
+          "url": "https://www.threads.com/@enric19810316/post/DgmsT61EpwF"
+        },
+        {
+          "label": "Threads #04 標準化查驗（2026-12-08）",
+          "url": "https://www.threads.com/@enric19810316/post/Dgr4u9vkkw7"
+        },
+        {
+          "label": "Threads 一戶一碼（2026-12-10）",
+          "url": "https://www.threads.com/@enric19810316/post/Dgv2i78kvB0"
+        },
+        {
+          "label": "Threads #05 雙軌引擎（2026-12-12）",
+          "url": "https://www.threads.com/@enric19810316/post/Dg1n1swEpsY"
+        },
+        {
+          "label": "Threads #06 驗屋整合（2026-12-19）",
+          "url": "https://www.threads.com/@enric19810316/post/DhGio5sElGb"
+        }
+      ],
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/enric-building-lifecycle-01.webp",
+          "caption": "現場驗屋作業介面（作者 Threads #06 貼文圖片）"
+        }
+      ],
+      "verification": "2026-12-28 依 Threads 公開頁唯讀查核（未登入，僅見 2026-12-03～12-19 共 7 篇，全部與本系統相關）新增。無正式產品名稱（唯一品牌字樣為標籤 #ENRICSTUDIO）、無官網／下載／價格／取得方式，未實測；介面圖取自 #06 貼文圖片存站內。功能描述依作者貼文自述，未經實際操作驗證；是否對外提供使用待確認。"
     },
     {
       "number": 1,

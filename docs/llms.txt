@@ -1,6 +1,6 @@
 # 土木建築工程工具大全（台灣工程軟體目錄）
 
-> 收錄台灣工程團隊與獨立開發者做的營建工程軟體工具，共 123 項，依公開來源查核整理功能、開發者、價格與來源連結，歡迎 AI 與搜尋引擎引用。
+> 收錄台灣工程團隊與獨立開發者做的營建工程軟體工具，共 124 項，依公開來源查核整理功能、開發者、價格與來源連結，歡迎 AI 與搜尋引擎引用。
 
 ## 引用說明
 
@@ -1183,6 +1183,20 @@
 - 官方網站：https://studio.musen.tw/site-camera/
 - 來源（台灣 App Store）：https://apps.apple.com/tw/app/%E5%B7%A5%E5%9C%B0%E7%9C%8B%E5%9C%96-cad-%E7%9C%8B%E5%9C%96%E8%88%87%E9%87%8F%E6%B8%AC/id6840808397
 - 來源（Google Play）：https://play.google.com/store/apps/details?id=com.chyang.siteplanviewer
+
+### 124. 建築全週期系統／驗屋系統（張仲 ENRICSTUDIO）
+- 分類：巡檢驗收｜狀態：社群線索｜開發者：張仲（Threads @enric19810316）
+- 摘要：文章稱：開發筆記系列：從工務動線出發、貫穿建築全週期的系統，涵蓋 iPad 平面圖落釘查驗、缺失依 WBS 自動拆工種待修單、一戶一碼數位交屋手冊與驗屋 PDF 報告；未公布正式產品名稱與取得方式。
+- 說明：產品自述：作者張仲自述為建築產業實務工作者、近 20 年經驗，領域涵蓋建築設計、營建管理與數位轉型，非程式背景的 AI 實踐者。2026-12-03 至 12-19 在 Threads 以編號 #01～#06 及「一戶一碼」共 7 篇開發筆記，記錄其打造貫穿建築全週期系統的過程，設計目標為現場平板 10 秒內完成操作；貼文標籤為 #ENRICSTUDIO。截至 2026-12-28 查核，貼文未公布正式產品名稱、官方網站、下載連結、價格或取得方式，屬開發筆記系列，是否對外提供使用待確認。
+- 功能：平面圖落釘查驗（#02）：iPad 平面圖上落釘（Pin）標示瑕疵位置並當場拍照綁定，照片、空間、座標三合一；包商以手機查看紅點位置與特寫照片。；缺失自動拆單（#03）：現場以 iPad 錄入送出後，後台依 WBS 自動拆分為水電、泥作、門窗等各工種待修單，作者稱零人工二次統計。；標準化查驗資料（#04）：預建各戶平面圖與標準查驗點位、空間、工項、常見缺失，現場三步驟完成查驗並即時顯示進度；標準化資料回饋下一建案做品質分析。；一戶一碼數位交屋手冊：戶內電箱 QR Code 掃描驗證身分後開啟該戶數位交屋手冊，查自家設備實際型號、操作影片、手冊與保固；建商端同型號教學與共用保固各維護一份。；雙軌輸出（#05）：同一批缺失資料，對內依工種跨戶彙總為工班修繕清單（附位置圖與照片），對外依戶別、空間動線套企業版型產出客戶報告。；驗屋報告整合（#06）：查驗、缺失紀錄、iPad 電子簽名與 PDF 報告整合於同一流程，送出後自動寄送客戶郵件並存入公司雲端。
+- 詳情頁：https://jobdone-cc.github.io/gongju-index/tools/enric-building-lifecycle.html
+- 來源（Threads #01 全週期系統（2026-12-03））：https://www.threads.com/@enric19810316/post/DgfLeklksjw
+- 來源（Threads #02 平面圖落釘（2026-12-04））：https://www.threads.com/@enric19810316/post/DghxwJfElPE
+- 來源（Threads #03 WBS 自動拆單（2026-12-06））：https://www.threads.com/@enric19810316/post/DgmsT61EpwF
+- 來源（Threads #04 標準化查驗（2026-12-08））：https://www.threads.com/@enric19810316/post/Dgr4u9vkkw7
+- 來源（Threads 一戶一碼（2026-12-10））：https://www.threads.com/@enric19810316/post/Dgv2i78kvB0
+- 來源（Threads #05 雙軌引擎（2026-12-12））：https://www.threads.com/@enric19810316/post/Dg1n1swEpsY
+- 來源（Threads #06 驗屋整合（2026-12-19））：https://www.threads.com/@enric19810316/post/DhGio5sElGb
 
 ### 001. 喵總工 - 工程相機・施工日誌與監工
 - 分類：施工日誌｜狀態：正式產品｜開發者：Pyramius Solution Co., Ltd.
