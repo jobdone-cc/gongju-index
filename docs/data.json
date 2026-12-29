@@ -4,7 +4,7 @@
   "base_url": "https://jobdone-cc.github.io/gongju-index/",
   "llms_txt": "https://jobdone-cc.github.io/gongju-index/llms.txt",
   "sitemap": "https://jobdone-cc.github.io/gongju-index/sitemap.xml",
-  "count": 128,
+  "count": 132,
   "tools": [
     {
       "number": 2,
@@ -4310,6 +4310,115 @@
       ],
       "screenshots": [],
       "verification": "2026-12-29 依發布者 2026-12-28 Threads 影片核實，公開搜尋未查得對應官網或台灣 App Store 頁面，未下載測試。開發公司主體、商店連結與產品圖片待確認（貼文為影片，貼文文字僅「終於搞出來了」）。"
+    },
+    {
+      "number": 129,
+      "id": "hongl-site-report-app",
+      "name": "現場填報與一鍵申報 App（Chien-Hung Liao）",
+      "category": "施工日誌",
+      "stage": "社群線索",
+      "developer": "Chien-Hung Liao（Threads @mr.hongl）；個人自製，開發者主體待確認",
+      "summary": "文章稱：自製手機 App：現場填天氣、人數、進度與工項後自動同步，再一鍵填入官方建築工程施工查核系統的日誌表單，人工確認儲存。",
+      "description": "依作者 2026-12-29 Threads 貼文與操作步驟圖（2026-12-30 查核）：作者自述因官方建築工程施工查核系統操作繁瑣、不適合手機，以 AI 輔助自製手機 App（具 Vibe Coding 證據）。步驟圖顯示三步：先在 App「現場填報」記錄當日天氣、人數、進度與工項，資料自動同步；切到官方系統分頁登入並新增日誌；按「一鍵填入表單」選日期、核對後，在官方系統手動按儲存完成申報。貼文未公布正式產品名稱、官方網站、下載連結、價格或取得方式，系統名稱在圖中部分遮蔽，是否對外提供使用待確認。",
+      "features": [
+        "現場填報：記錄當日天氣、人數、進度與工項，資料自動同步（依步驟圖）。",
+        "一鍵填入官方系統表單：選日期後自動填入，核對後手動儲存（依步驟圖）。",
+        "作者自述以 AI 輔助開發，目的是讓現場用手機完成原本需在官方系統操作的申報。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/hongl-site-report-app.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@mr.hongl/post/DhiWJXEn5yN"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-30 依作者 2026-12-29 Threads 貼文與步驟圖核實，未查得官網／商店／下載連結，未實測。正式產品名稱、價格、平台與是否對外提供待確認；無產品圖片存站內。"
+    },
+    {
+      "number": 130,
+      "id": "weipuppy-water-repair-labor-report",
+      "name": "漂流水利人系列－搶修工資報表申請系統 V1.8",
+      "category": "案場管理",
+      "stage": "社群線索",
+      "developer": "JianYuan Lai（Threads @weipuppy）；個人自製，開發者主體待確認",
+      "summary": "文章稱：水利搶修行政工具：工資與機具費用自動計算含稅金額、照片排版，匯入範本後一鍵匯出 Excel／PDF 報表。",
+      "description": "依作者 2026-12-29 Threads 貼文與系統截圖（2026-12-30 查核）：「漂流水利人系列－搶修工資報表申請系統 V1.8」，作者自述為農田水利行政作業開發，把原本手動複製貼上格式化的搶修工資報表改為自動計算、照片排版與一鍵匯出。截圖顯示工作站、工作名稱、一般工／技術工／小型挖土機等工項天數與含營業稅金額明細，並有匯入範本、存入資料庫、匯出 Excel／PDF、清除表單等按鈕。公開搜尋未查得對應官方網站或下載連結，價格與取得方式待確認，是否對外提供使用待確認。",
+      "features": [
+        "搶修工資與機具費用明細：依工項天數自動計算並含營業稅（依截圖）。",
+        "匯入範本、存入資料庫、匯出 Excel／PDF、清除表單（依截圖按鈕）。",
+        "照片排版與一鍵匯出，取代手動複製貼上格式化（作者自述）。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/weipuppy-water-repair-labor-report.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@weipuppy/post/DhhA_8yo8OV"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-30 依作者 2026-12-29 Threads 貼文與截圖核實，公開搜尋未查得官網／下載連結，未實測。價格、平台、取得方式與是否對外提供待確認；無產品圖片存站內。"
+    },
+    {
+      "number": 131,
+      "id": "not-just-deco-home-planner",
+      "name": "NOT JUST DECO 裝修預算／My Home Planner",
+      "category": "投標與預算",
+      "stage": "社群線索",
+      "developer": "小潔｜空間規劃顧問（Threads @notjust_deco，林昀潔）；開發主體待確認",
+      "summary": "文章稱：裝修預算分配工具：設定總預算後以滑桿分配工程、家具、家電、軟裝等類別比例，並以 My Home Planner 追蹤實際支出。",
+      "description": "依發布者 2026-12-29 Threads 影片（2026-12-30 查核）：NOT JUST DECO 為裝修預算分配工具，示範設定總預算後選擇「輕裝修＋重軟裝」模式，以滑桿調整工程／水電／木作、家具、軟裝、家電、冷氣、窗簾與預備金等類別金額與比例，圓餅圖呈現分配；影片另介紹 My Home Planner 追蹤裝修期間與完工後實際支出，含付款紀錄、願望清單與預算對實際支出比較。影片稱完整版一次付費 NT$299。公開搜尋未查得對應官方網站或商店頁，平台與取得方式待確認。",
+      "features": [
+        "總預算設定與模式選擇（示範為輕裝修＋重軟裝）。",
+        "滑桿分配各類別金額與比例，圓餅圖即時呈現（依影片）。",
+        "My Home Planner：付款紀錄、願望清單、預算與實際支出比較（依影片）。"
+      ],
+      "price": "完整版一次付費 NT$299（依影片）；免費範圍與其他方案待確認。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/not-just-deco-home-planner.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "Threads 發布者貼文",
+          "url": "https://www.threads.com/@notjust_deco/post/Dhg7hCTk0zw"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-30 依發布者 2026-12-29 Threads 影片核實，公開搜尋未查得官網或台灣商店頁，未下載測試。平台、取得方式、開發主體與產品圖片待確認（貼文為影片）。"
+    },
+    {
+      "number": 132,
+      "id": "kuoshifu-home-services",
+      "name": "找師傅前，先看這支",
+      "category": "工班派工",
+      "stage": "網頁預覽",
+      "developer": "Threads @kuoshifu.tw 發布；頁面未載明公司或開發者主體，營運主體待確認",
+      "summary": "居家修繕店家搜尋網頁：依縣市／區與服務分類找店家，看詳情與價格行情，收藏比較，並以檢查清單與一鍵複製詢價訊息聯絡前先做功課。",
+      "description": "依發布者 2026-12-29 Threads 影片與連結頁面（2026-12-30 唯讀查核，未登入）：「找師傅前，先看這支」為託管在 muse.ai 的分享頁（頁面標示使用者生成、未經查證），非獨立網域網站。頁面有關鍵字搜尋、熱門搜尋、24 個服務分類（防水抓漏、冷氣空調、水電維修、室內裝潢等）、縣市與區兩層篩選、附近店家、急修專區、新上架與排序；店家詳情含服務項目、地區、營業時間、部分電話與外部聯絡連結，並有「找師傅前檢查清單」、「打電話前先問這三句」、「價格行情」區塊與一鍵複製詢價訊息按鈕。主要功能免登入，收藏與最近看過在本機運作。頁面未寫工具本身收費，免責聲明稱商家資訊來自商家公開頁面整理、不保證即時正確。",
+      "features": [
+        "關鍵字、服務分類、縣市／區篩選與排序，含附近店家、急修專區、新上架（頁面實測篩選）。",
+        "店家詳情：服務項目、地區、營業時間、部分電話、外部聯絡連結與評價區（未送出評價）。",
+        "收藏與最近看過（本機運作）、每日精選店家。",
+        "找師傅前檢查清單、價格行情參考與一鍵複製詢價訊息（僅確認按鈕存在，未實際複製）。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/kuoshifu-home-services.html",
+      "official_url": "",
+      "sources": [
+        {
+          "label": "工具頁面（muse.ai 分享頁）",
+          "url": "https://muse.ai/s/zhao-dian-jia-xpj7axtsxpxsxwxd7/KWFS-tGaBkU00gjoBQSxvS7q0fh39Nuug874hbYgRG4"
+        },
+        {
+          "label": "Threads 發布者貼文",
+          "url": "https://www.threads.com/@kuoshifu.tw/post/DhhuXgrsRTE"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2026-12-30 依發布者 2026-12-29 Threads 影片，並以瀏覽器唯讀開啟影片連結 https://reurl.cc/8zWAEj 查核最終頁面（muse.ai 分享頁）：搜尋篩選與詳情彈窗實際操作確認，免登入，未註冊、未送出表單、未付費。營運主體、商家資訊正確性與產品圖片待確認；頁面標示使用者生成、未經查證。"
     },
     {
       "number": 1,
