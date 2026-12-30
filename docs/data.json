@@ -596,7 +596,7 @@
         "提供資料備份與匯入，支援長期保存與回查。",
         "補登、修改或刪除較早日期日報後，後續日報的累計數量依日期順序重新計算（版本 1.0.12 更新內容）。"
       ],
-      "price": "一次購買 NT$190（台灣 App Store）",
+      "price": "免費下載，App 內購買「永久免除一般廣告」NT$190（台灣 App Store，2026-12-31 查核）",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/p10.html",
       "official_url": "",
       "sources": [
@@ -610,7 +610,7 @@
         }
       ],
       "screenshots": [],
-      "verification": "2026-12-28 查核台灣 App Store，版本 1.0.12（商店頁版本日期顯示 12月8日），更新內容為改善日報累計數量計算（補登、修改或刪除較早日期日報後，後續日報依日期順序重新計算累計數量）與 PDF 預覽／匯出一致性；售價仍為一次購買 NT$190，支援 iPhone、iPad。功能依官方版本紀錄，尚未實測。"
+      "verification": "2026-12-31 查核台灣 App Store：版本 1.0.13（前次 1.0.12），售價型態已改為免費下載＋內購「永久免除一般廣告」NT$190（原載一次購買 NT$190 已修正），支援 iPhone、iPad（iOS 15.0 以上），供應商 SHENG-CHIH YU。功能依商店說明，尚未實測。與社群線索 castieo 施工日報工具可能為同一產品，待證實。"
     },
     {
       "number": 19,
@@ -918,25 +918,32 @@
       "name": "工誌 Markflow",
       "category": "施工日誌",
       "stage": "社群線索",
-      "developer": "",
+      "developer": "開發公司未公開（官網僅留聯絡信箱、電話與 LINE 官方帳號 @609zandg）",
       "summary": "文章稱：支援手機現場填報、會議紀錄簽名及產出 PDF。",
-      "description": "",
-      "features": [],
-      "price": "",
+      "description": "依官方介紹頁（2026-12-31 查核）：工誌 Markflow 為室內裝修與營建產業現場管理工具，含施工日報（手機輸入工作項目、人力、機具與狀況，自動生成標準化日報表）、現場照片紀錄（上傳並標註日期與位置）、缺失追蹤（指派負責人、追蹤改善進度，含時間戳與處理紀錄）、多方協作（業主、設計師、監工、師父各角色權限）與 PDF／Excel 歷史匯出。作者 Threads 貼文另提會議紀錄簽名、自動甘特圖與多裝置同步，介紹頁未列。退費頁提及行動版 App 內購訂閱（Google Play／Apple App Store），介紹頁未給商店連結。",
+      "features": [
+        "施工日報：手機輸入工作項目、人力、機具與狀況，生成標準化日報表。",
+        "現場照片紀錄：上傳並自動標註日期與位置。",
+        "缺失追蹤：指派負責人、追蹤改善進度與處理紀錄。",
+        "多方協作：業主、設計師、監工、師父各角色獨立權限。",
+        "歷史匯出 PDF／Excel。",
+        "會議紀錄簽名、自動甘特圖（依作者貼文，介紹頁未列）。"
+      ],
+      "price": "個人版 NT$299／月（1 位使用者、無限專案、日報＋照片、PDF／Excel 匯出，7 天免費試用不需綁卡）；團隊版 NT$899／月（最多 5 位使用者、完整日報＋缺失追蹤、多方協作）；企業版 NT$1,990／月（不限人數、公司管理後台、跨專案儀表板）。團隊／企業版需聯絡業務（官網 2026-12-31 查核）。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/s01.html",
-      "official_url": "",
+      "official_url": "https://im-markflow.app/intro",
       "sources": [
         {
-          "label": "公開貼文",
-          "url": "https://www.threads.com/@im.markflow/post/DbxGaKpkbZv"
+          "label": "官方介紹頁",
+          "url": "https://im-markflow.app/intro"
         },
         {
-          "label": "貼文所附產品網址",
-          "url": "https://im-markflow.app/intro"
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@im.markflow/post/DbxGaKpkbZv"
         }
       ],
       "screenshots": [],
-      "verification": "另有產品介紹網址，服務現況及開發公司待確認。"
+      "verification": "2026-12-31 查核官方介紹頁與退費頁，補 description、features 與價格。開發公司名稱未公開；介紹頁圖片為圖庫情境照、非產品畫面，未存站內。未註冊或登入實測。"
     },
     {
       "number": 27,
@@ -1002,11 +1009,15 @@
       "name": "LINE 工地日報 Bot",
       "category": "施工日誌",
       "stage": "社群線索",
-      "developer": "",
-      "summary": "文章稱：LINE 群組照片可依日期歸檔到雲端硬碟，填寫施工內容後生成日誌。",
-      "description": "",
-      "features": [],
-      "price": "",
+      "developer": "Ken Wang（Threads @ken_wang54，圖卡品牌 Ken's Site AI）；公司主體待確認",
+      "summary": "文章稱：LINE 群組照片依日期自動歸檔，當日確認施工內容後自動生成施工日誌。",
+      "description": "依作者兩篇 Threads 貼文（2026-10-03、2026-11-21，2026-12-31 查核）：LINE 群組聊天機器人，現場人員免裝新 App、以 LINE 傳照片，群組照片依日期自動歸檔；當日結束時確認施工內容，自動生成當日施工日誌／日報，免回辦公室彙整。圖卡標示「工地現場實測中」，未提價格、未附 LINE 加入連結；歸檔目的地（雲端硬碟或其他儲存）貼文未說明，待確認。查無官網或商店頁。",
+      "features": [
+        "LINE 群組傳照片，免裝新 App。",
+        "群組照片依日期自動歸檔。",
+        "當日確認施工內容後自動生成施工日誌／日報。"
+      ],
+      "price": "未公開；貼文標示工地現場實測中，無加入連結或定價（2026-12-31 查核）。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/s03.html",
       "official_url": "",
       "sources": [
@@ -1020,7 +1031,7 @@
         }
       ],
       "screenshots": [],
-      "verification": ""
+      "verification": "2026-12-31 查核作者兩篇貼文，補 description、features 與取得方式，並修正原摘要未經貼文證實的雲端硬碟說法。未加入 LINE 實測。"
     },
     {
       "number": 29,
@@ -1028,11 +1039,15 @@
       "name": "案場特工",
       "category": "工班派工",
       "stage": "社群線索",
-      "developer": "",
-      "summary": "文章稱：可透過 LINE 讓工班簽到、回報照片，並提供業主查看案場的頁面。",
-      "description": "",
-      "features": [],
-      "price": "",
+      "developer": "陳彥傑（Threads @v7756488）；公司主體待確認",
+      "summary": "文章稱：工班透過 LINE 簽到、回報進度照片，老闆在一頁查看案場狀態。",
+      "description": "依作者 Threads 貼文（2026-06-10，2026-12-31 查核）：給工程承包商／工班老闆的現場管理系統，工班透過 LINE 簽到（打卡）與回報進度照片，免裝 App；老闆在一頁查看案場狀態（人員、進度、照片、工時），解決資料散在 LINE 對話的問題。貼文為早期測試招募，尋找少數承包商老闆試用，未公開定價或加入連結；查無官網或商店頁。貼文未提業主查看頁面。",
+      "features": [
+        "工班 LINE 簽到打卡，免裝 App。",
+        "LINE 回報進度照片。",
+        "老闆一頁查看案場人員、進度、照片與工時。"
+      ],
+      "price": "未公開定價；貼文為測試招募、免費聊聊試用（2026-12-31 查核）。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/s04.html",
       "official_url": "",
       "sources": [
@@ -1042,7 +1057,7 @@
         }
       ],
       "screenshots": [],
-      "verification": ""
+      "verification": "2026-12-31 查核作者貼文，補 description、features 與取得方式，並修正原摘要未經貼文證實的業主查看頁說法。未加入 LINE 實測。"
     },
     {
       "number": 30,
@@ -1050,11 +1065,16 @@
       "name": "AI 公共工程日誌工具",
       "category": "施工日誌",
       "stage": "社群線索",
-      "developer": "",
+      "developer": "曾伃聰（Threads @yutsung_tseng）",
       "summary": "文章稱：可上傳預算或日誌範本，由 AI 擷取工項和材料，回報後匯出 PDF 或 Word，照片依日期保存。",
-      "description": "",
-      "features": [],
-      "price": "",
+      "description": "依作者 Threads 貼文（2026-11-07，2026-12-31 查核）：自製網頁工具，處理台灣公共工程施工日誌。上傳預算 PDF 後由 AI 擷取工項與材料並匯入；設定工程基本資料（開工日期、工期）與工種清單後，產生可分享的 LINE 表單連結供現場監工填寫（日期、天氣、當日完成工項與數量、對應材料、出工人員、安全訓練勾選、現場照片上傳與標記）；管理端後台審核，點「確認定稿」鎖定版本，匯出正式公共工程施工日誌 PDF／Word（行政院範本格式）。作者留言稱初期僅提供少數人免費試用，有興趣者私訊，之後再擴大開放；無公開定價或產品連結。",
+      "features": [
+        "上傳預算 PDF，AI 擷取工項與材料匯入。",
+        "產生 LINE 表單連結，現場監工填寫日期、天氣、工項數量、材料、出工與照片。",
+        "管理端審核與確認定稿鎖定版本。",
+        "匯出公共工程施工日誌 PDF／Word（行政院範本格式）。"
+      ],
+      "price": "初期少數人免費試用（私訊申請）；公開定價未公布（依作者貼文，2026-12-31 查核）。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/s05.html",
       "official_url": "",
       "sources": [
@@ -1064,7 +1084,7 @@
         }
       ],
       "screenshots": [],
-      "verification": ""
+      "verification": "2026-12-31 查核作者貼文，補 description、features 與取得方式。無官網、產品連結與可用圖片直連，未實測。"
     },
     {
       "number": 31,
@@ -1094,11 +1114,15 @@
       "name": "castieo 施工日報工具",
       "category": "施工日誌",
       "stage": "社群線索",
-      "developer": "",
+      "developer": "「甩不完的雨滴」（Threads @castieo）；與站內「營建工程管理日報表」可能為同一產品，待證實",
       "summary": "文章稱：可輸入人員、機具、材料、工項、數量與照片，再產出 PDF，支援離線。",
-      "description": "",
-      "features": [],
-      "price": "",
+      "description": "依作者 Threads 貼文（2026-08-16，2026-12-31 查核）：自製手機 App，記錄人員（依工種）、機具、材料、工項、數量與現場照片，產出 PDF 施工日報；貼文稱不需訂閱、可離線使用，含期間數量統計表（人員工種、材料用量）。貼文當時稱 iOS 已上架、Android 測試中。貼文截圖 PDF 標題「Construction Engineering Management Daily Report」與站內既有條目「營建工程管理日報表」高度吻合，兩者很可能為同一產品，但作者身分對應尚無法百分之百證明，故暫分列並互相註記。",
+      "features": [
+        "記錄人員（依工種）、機具、材料、工項、數量與現場照片。",
+        "產出 PDF 施工日報，支援離線（依貼文）。",
+        "期間數量統計表（人員工種、材料用量）。"
+      ],
+      "price": "貼文稱不需訂閱，未標價格；若與「營建工程管理日報表」為同一產品，該 App 現為免費下載、內購去廣告 NT$190（2026-12-31 查核，待證實對應）。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/s07.html",
       "official_url": "",
       "sources": [
@@ -1108,7 +1132,7 @@
         }
       ],
       "screenshots": [],
-      "verification": "貼文提到 iOS 與 Android 測試。"
+      "verification": "2026-12-31 查核作者貼文，補 description、features 與價格線索；與 p10 可能重疊已註記，未合併。無官網與可用圖片直連，未實機。"
     },
     {
       "number": 33,
@@ -2281,14 +2305,14 @@
       "name": "Hank Lin｜AI 代理人施工日誌彙整",
       "category": "施工日誌",
       "stage": "社群線索",
-      "developer": "Hank Lin",
+      "developer": "Hank（Hank's Blog 作者；全名待確認）",
       "summary": "文章稱：用 AI 代理人從多張施工日誌工作表取出欄位，先集中到中繼表，供人工核對後帶入標準日誌。",
-      "description": "",
+      "description": "作者部落格流程示範文章（2026-12-31 查核），非可下載產品：AI 代理人讀取監造日報表 Excel（每天一張工作表），判斷各工作表日期，擷取日期、天氣、施工項目、當日／累計完成數量、施工概要與停工／雨天備註，整理成「監造日報彙整總表」，保留來源工作表欄位並標記空白日、雨天、停工日、格式異常與是否需人工確認，輸出可檢查的 XLSX；人工確認後，施工日誌模板以 Excel VLOOKUP／HLOOKUP 依日期帶入資料，再以 VBA 批次列印或輸出 PDF。文章建議分原始資料／來源說明、彙整總表、施工日誌模板三張工作表。未提供下載檔、範本或購買連結。",
       "features": [
         "中繼表保留來源工作表，並可標出需人工確認的資料。",
         "核對後以試算表公式將資料帶入日誌。"
       ],
-      "price": "",
+      "price": "免費閱讀的方法分享文章；無下載檔、範本或產品販售（2026-12-31 查核）。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/hank-ai-construction-log.html",
       "official_url": "",
       "sources": [
@@ -2297,8 +2321,13 @@
           "url": "https://www.hanksvba.com/posts/148859960/"
         }
       ],
-      "screenshots": [],
-      "verification": "2026-12-08 查核。作者文章為流程示範。公開下載或上架狀態待查。"
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/hank-ai-construction-log.webp",
+          "caption": "監造日報表彙整流程示意圖（來源：作者原文）"
+        }
+      ],
+      "verification": "2026-12-31 查核作者原文，補 description 與價格（方法分享、無產品），補原文流程示意圖存站內。作者全名與是否有範本下載待確認。"
     },
     {
       "number": 69,
@@ -2338,14 +2367,14 @@
       "stage": "社群線索",
       "developer": "林敬謙／繆思雅集",
       "summary": "文章稱：作者用 AI 開發工程相機，透過 GPS 對應案場，把施工照片整理成工作日誌。工具目前供公司內部使用。",
-      "description": "",
+      "description": "依作者 Threads 貼文（2026-12-04）與公司官網作者頁（2026-12-31 查核）：Muse Cam 為繆思雅集室內裝修設計有限公司內部自研工程相機 App，作者林敬謙為該公司營運總監兼室內設計師。拍照自動以 GPS 對應案場並加入時間戳，可選施工階段（如天花板、隱蔽工程、油漆）；照片依案場分類，保留浮水印與原圖兩份並雲端備份；業主可經網頁相簿查看自家工程照片；AI 產生工作日誌，經人員核對後以 LINE 發送業主；可產出 PDF 日誌，結案後彙整成冊。屬公司內部使用，貼文未開放下載，無公開價格或產品頁。",
       "features": [
         "照片自動加入時間、拍攝者及公司標誌，有浮水印和無浮水印各留一份。",
         "依案場分類照片並做兩份雲端備份，業主可查看自己的工程相簿。",
         "AI 先產生日誌，由人員核對後再以 LINE 發給業主。",
         "可產出 PDF，結案後彙整成冊。"
       ],
-      "price": "",
+      "price": "公司內部使用，未開放下載，無公開價格（2026-12-31 查核）。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/muse-cam.html",
       "official_url": "https://www.muse-aristo.com.tw/article.php?cid=135&lang=tw&tb=3",
       "sources": [
@@ -2359,7 +2388,7 @@
         }
       ],
       "screenshots": [],
-      "verification": "2026-12-08 查核。功能與使用範圍依作者原文，貼文稱暫不開放下載。"
+      "verification": "2026-12-31 查核作者貼文與公司官網作者頁，補 description 與取得方式。無產品頁與可用圖片直連，未實測。"
     },
     {
       "number": 71,
@@ -3986,7 +4015,7 @@
       "stage": "正式產品",
       "developer": "工地照片助理（Threads @gongdiphoto，官方站 gongdiphoto.com，LINE 官方帳號 @369tsgba）；公司主體待確認",
       "summary": "免裝 App 的 LINE 工地照片整理服務：傳照片到 LINE 後選案場／工種／日期歸檔，可 ZIP 匯出或 Windows 自動同步，NT$299 起。",
-      "description": "依官方站（2026-12-26 查核）與作者 2026-12-25 Threads 教學影片，使用者不需安裝新 App，加 LINE 官方帳號 @369tsgba 後傳送工地照片，在手機上選擇案場、工種與日期確認，未確認照片留在「待確認」不自動猜日期；整理不修改原始照片。可一鍵下載 ZIP 交付，付費會員可安裝 Windows 10／11 同步工具，開機自動把已確認照片副本依「案場／工種／日期」歸檔到指定資料夾（本機、iCloud 或 Google 雲端硬碟資料夾）。免費試用 14 天共 200 張，試用期滿後照片保留 30 天僅供查看與下載，之後刪除雲端照片；付費以信用卡一次付清、每次開通 30 天、無自動扣款，到期後 3 天寬限期仍可上傳。",
+      "description": "依官方站（2026-12-26 查核）與作者 2026-12-25 Threads 教學影片，使用者不需安裝新 App，加 LINE 官方帳號 @369tsgba 後傳送工地照片，在手機上選擇案場、工種與日期確認，未確認照片留在「待確認」不自動猜日期；整理不修改原始照片。可一鍵下載 ZIP 交付，付費會員可安裝 Windows 10／11 同步工具，開機自動把已確認照片副本依「案場／工種／日期」歸檔到指定資料夾（本機、iCloud 或 Google 雲端硬碟資料夾）。免費試用 14 天共 200 張（3 案場、1 成員），試用期滿後照片保留 30 天僅供查看與下載，之後刪除雲端照片；付費方案 NT$299／699／1,490 每 30 天（每月 500／2,000／6,000 張），信用卡一次付清、無自動扣款，到期後 3 天寬限期仍可上傳，其後 30 天僅供匯出。官網另有唯讀分享設定與施工回報（選歸檔日期、複製回報文字）畫面。",
       "features": [
         "LINE 傳照片收件，免安裝 App。",
         "手機核對案場／工種／日期，未確認照片待確認、不猜日期。",
@@ -3994,13 +4023,17 @@
         "Windows 10／11 同步工具自動歸檔副本（案場／工種／日期），不移動、不修改原照。",
         "免費試用 14 天／200 張；付費每次開通 30 天、無自動扣款。"
       ],
-      "price": "免費試用 14 天（共 200 張）；付費 NT$299 起／30 天（依作者影片），無自動扣款，完整方案待確認。",
+      "price": "免費試用 14 天（共 200 張、3 案場、1 成員）；NT$299／30 天（每月 500 張、3 案場、1 成員）；NT$699／30 天（每月 2,000 張、15 案場、1 成員）；NT$1,490／30 天（每月 6,000 張、案場不限、3 成員）。信用卡一次付清、每次開通 30 天、無自動扣款（官網服務條款，2026-12-31 查核）。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/gongdiphoto.html",
       "official_url": "https://gongdiphoto.com",
       "sources": [
         {
           "label": "官方網站",
           "url": "https://gongdiphoto.com"
+        },
+        {
+          "label": "官方網站服務條款",
+          "url": "https://gongdiphoto.com/terms.html"
         },
         {
           "label": "Threads 作者教學影片",
@@ -4011,8 +4044,17 @@
           "url": "https://www.threads.com/@gongdiphoto/post/DhX1bQKiSl1"
         }
       ],
-      "screenshots": [],
-      "verification": "2026-12-26 依作者 2026-12-25 Threads 兩篇貼文（教學影片與整理方法）與官方站 gongdiphoto.com 首頁核實，未加 LINE 實測。公司主體、完整價格方案與產品圖片待確認。未有證據顯示以 AI 程式撰寫工具開發，不標記 Vibe Coding。"
+      "screenshots": [
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/gongdiphoto-pending.webp",
+          "caption": "手機待整理照片列表畫面（範例資料，來源：工地照片助理官網）"
+        },
+        {
+          "url": "https://jobdone-cc.github.io/gongju-index/static/screenshots/gongdiphoto-shares.webp",
+          "caption": "唯讀分享設定畫面（來源：工地照片助理官網）"
+        }
+      ],
+      "verification": "2026-12-31 查核官方站首頁與服務條款（條款生效 2026-11-28）：補齊完整價格方案與額度，補官方示範介面圖 2 張存站內。官網與條款未揭露公司名稱或統一編號，條款載明暫免稅籍登記、不開立統一發票；未加 LINE 實測。"
     },
     {
       "number": 119,
@@ -4279,7 +4321,7 @@
         "時間排序、批次填寫、壓日期與草稿功能免費與付費皆有。",
         "全部在瀏覽器處理、沒有上傳步驟，免安裝。"
       ],
-      "price": "免費：內建版面不限張數，自己的 Word 範本每份 6 張內免費。永久版 NT$499：自己的範本每份上限 200 張（產品網頁 2026-12-29 查核）。",
+      "price": "免費：內建版面不限張數，自己的 Word 範本每份 6 張內免費。永久版 499 元（自己的範本每份上限 200 張），頁面明言尚未開放購買、目前可先免費試用（2026-12-31 實測查核）。",
       "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/elijah-photo-sheet.html",
       "official_url": "",
       "sources": [
@@ -4293,7 +4335,7 @@
         }
       ],
       "screenshots": [],
-      "verification": "2026-12-29 依作者 2026-12-28 Threads 貼文（自述與 AI 一起開發）與產品網頁核實功能與價格。未實際上傳照片或範本測試，產生 Word 的正確性未實測；無產品圖片存站內（貼文為影片）。"
+      "verification": "2026-12-31 實際操作產品網頁（免登入）：填入測試工程名稱／承攬廠商成功，內建版面每頁張數可切換 2／3／4／6 張（實切至6張），切至「我的Word範本」出現 .docx 上傳區，日期寫法與照片壓日期選項可見。頁面無範例照片，無照片時「產生Word」停用，未上傳檔案，故未實際產生 Word、產出正確性未驗證。頁面稱草稿存本機、7天後開頁刪除、產出 Word 去除照片 GPS。無產品圖片存站內。"
     },
     {
       "number": 127,
@@ -4525,7 +4567,7 @@
       "stage": "網頁預覽",
       "developer": "凱達智能科技有限公司 KAYDA INTELLIGENCE（高雄鳳山，依工具頁面標示）",
       "summary": "免註冊網頁報價工具：套範本填品項，自動算小計、5% 營業稅與中文大寫，列印 A4／PDF 或複製成 LINE 報價訊息，資料只存在瀏覽器。",
-      "description": "依作者 2026-12-30 Threads 貼文與工具頁面（2026-12-31 查核）：作者自述因工程師傅與小店老闆在手機上改 Excel 報價單不便而自寫免費工具。頁面提供 3 組產業範本一鍵套用，填品項後即時 A4 預覽，自動算小計、5% 營業稅（含稅／未稅／免稅重算）與中文大寫金額，含備註條款與匯款資訊；可列印或另存 PDF，或複製成 LINE 報價訊息。免註冊，頁面稱資料只儲存在使用者瀏覽器、不上傳伺服器，重整不遺失。同一頁面另介紹該公司買斷制 AI 報價、智能派工（師傅免登入點 LINE 連結接單、現場拍照標註、客戶簽名、A4 完工單）等客製系統，價格需諮詢，未實測。",
+      "description": "依作者 2026-12-30 Threads 貼文與工具頁面（2026-12-31 實際操作查核）：作者自述因工程師傅與小店老闆在手機上改 Excel 報價單不便而自寫免費工具。頁面提供 3 組產業範本一鍵套用，填品項後即時 A4 預覽，自動算小計、5% 營業稅（含稅／未稅／免稅重算）與中文大寫金額，含備註條款與匯款資訊；可列印或另存 PDF，或複製成 LINE 報價訊息。免註冊，頁面稱資料只儲存在使用者瀏覽器、不上傳伺服器，重整不遺失。同一頁面另介紹該公司買斷制 AI 報價、智能派工（師傅免登入點 LINE 連結接單、現場拍照標註、客戶簽名、A4 完工單）等客製系統，價格需諮詢，未實測。",
       "features": [
         "3 組產業範本套用，品項明細即時 A4 預覽。",
         "小計、5% 營業稅（稅別可切換）與中文大寫金額自動計算。",
@@ -4547,7 +4589,7 @@
         }
       ],
       "screenshots": [],
-      "verification": "2026-12-31 依作者 2026-12-30 Threads 貼文連結開啟工具頁面唯讀查核，未註冊、未送出資料、未實際產生 PDF。無產品圖片存站內。"
+      "verification": "2026-12-31 實際操作工具頁面（免註冊、假資料）：套用「一般商品／服務報價」範本成功；測試工項數量2、單價NT$1,000，小計NT$2,000，未稅外加5%總計NT$2,100、含稅內含稅額NT$95、免稅總計NT$2,000，中文大寫與即時A4預覽皆正確；新增品項列成功。未實際列印／產生PDF、未複製LINE摘要。數量填0的品項仍出現在預覽明細（小計0）。無產品圖片存站內。"
     },
     {
       "number": 1,
