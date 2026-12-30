@@ -1,6 +1,6 @@
 # 土木建築工程工具大全（台灣工程軟體目錄）
 
-> 收錄台灣工程團隊與獨立開發者做的營建工程軟體工具，共 132 項，依公開來源查核整理功能、開發者、價格與來源連結，歡迎 AI 與搜尋引擎引用。
+> 收錄台灣工程團隊與獨立開發者做的營建工程軟體工具，共 135 項，依公開來源查核整理功能、開發者、價格與來源連結，歡迎 AI 與搜尋引擎引用。
 
 ## 引用說明
 
@@ -1284,6 +1284,34 @@
 - 詳情頁：https://jobdone-cc.github.io/gongju-index/tools/kuoshifu-home-services.html
 - 來源（工具頁面（muse.ai 分享頁））：https://muse.ai/s/zhao-dian-jia-xpj7axtsxpxsxwxd7/KWFS-tGaBkU00gjoBQSxvS7q0fh39Nuug874hbYgRG4
 - 來源（Threads 發布者貼文）：https://www.threads.com/@kuoshifu.tw/post/DhhuXgrsRTE
+
+### 133. 春社安居 B 結構查驗手機網站（觀世-印）
+- 分類：巡檢驗收｜狀態：社群線索｜開發者：觀世-印-BIZARRE／3D列印（Threads @guanyin.bizarre）；作者自述為耐震監造人員、自建，開發者主體待確認
+- 摘要：文章稱：自建 AI 輔助手機網站：在結構平面圖上疊加 GPS 位置，點選樑、柱、版確認查驗，記錄缺失與照片，並跳至詳圖與匯出查驗報告。
+- 說明：依作者 2026-12-29 Threads 三段螢幕錄影示範（2026-12-31 查核）：畫面顯示「春社安居 B」V2.6，含 B3F、B2F、3F 結構平面圖，GPS 位置（示範約 ±4–5m）疊加在圖面上；雙擊樑、柱、版等構件可確認查驗狀態、開啟對應詳圖 PDF 頁面，並以備註與照片記錄缺失。示範另捲動一份 B2F 結構查驗報告，含樑、柱、版查驗表格。作者自述為 AI 輔助自建，具 Vibe Coding 證據。貼文未公布正式產品名稱、公開連結、價格或取得方式，是否對外提供使用待確認。
+- 功能：結構平面圖（示範 B3F／B2F／3F）疊加 GPS 位置，定位人在圖面上的相對位置。；雙擊樑、柱、版構件確認查驗狀態，並開啟對應詳圖 PDF 頁面。；缺失記錄：備註加現場照片。；結構查驗報告：樑、柱、版查驗表格（示範為 B2F 報告）。；作者自述以 AI 輔助自建手機網站。
+- 詳情頁：https://jobdone-cc.github.io/gongju-index/tools/guanyin-structural-inspection-web.html
+- 來源（Threads 作者貼文）：https://www.threads.com/@guanyin.bizarre/post/Dhh7LrYo5Nd
+
+### 134. 勞報單－開單請款・扣繳試算（AutoWise）
+- 分類：工班派工｜狀態：正式產品｜開發者：CHIA-WEI CHEN／AutoWise（台灣 App Store 供應商與版權標示）
+- 價格：免費下載，付款單與請款單各可免費開立 3 張；解鎖完整版 NT$150 一次買斷、無訂閱（台灣 App Store，2026-12-31 查核）。
+- 摘要：iOS 勞務報酬單工具：自動試算扣繳與二代健保，現場手寫簽名、拍身分證加浮水印，匯出 PDF，資料加密只存在手機。
+- 說明：依台灣 App Store 頁面（2026-12-31 查核）與 2026-12-30 Threads 貼文以師傅完工後漏簽勞報單、漏收身分證影本的情境介紹：勞報單供台灣公司、工作室與接案者開立勞務報酬單，付款方開給講師、臨時工、外包，或請款方自行開立。自動試算 9A／9B／50／92 所得稅扣繳與二代健保補充保費，支援本國／居住者與外籍非居住者稅率、實領金額反推給付總額、每月應繳與期限、年度扣（免）繳憑單彙總與 CSV 匯出。簽名可全螢幕手寫或上傳圖片；身分證拍照自動裁切、離線辨識正反面並比對字號、自動加限用浮水印，可附存摺封面。匯出 PDF、圖片、Email 或 AirPrint，金額自動轉國字大寫。商店頁稱資料以 SQLCipher 加密只存在手機、不需註冊，並有 App 密碼／Face ID 與加密 iCloud 備份。需 iOS／iPadOS 16.4 以上，另支援 Apple Silicon Mac 與 visionOS。試算僅供參考，實際以主管機關公告為準。
+- 功能：扣繳與二代健保自動試算（9A／9B／50／92），實領反推總額，月繳期限與年度彙總 CSV。；全螢幕手寫簽名或上傳簽名圖；身分證拍照裁切、離線辨識比對、自動加限用浮水印。；PDF／圖片／Email／AirPrint 匯出，金額轉國字大寫。；不需註冊，資料加密只存在手機，App 密碼／Face ID 鎖定，加密 iCloud 備份。
+- 詳情頁：https://jobdone-cc.github.io/gongju-index/tools/autowise-labor-report.html
+- 來源（台灣 App Store）：https://apps.apple.com/tw/app/%E5%8B%9E%E5%A0%B1%E5%96%AE-%E9%96%8B%E5%96%AE%E8%AB%8B%E6%AC%BE-%E6%89%A3%E7%B9%B3%E8%A9%A6%E7%AE%97/id6831286368
+- 來源（Threads 貼文）：https://www.threads.com/@dennis0373/post/DhjnCG-krnC
+
+### 135. 凱達免費報價單產生器（凱達智能科技）
+- 分類：估價算料｜狀態：網頁預覽｜開發者：凱達智能科技有限公司 KAYDA INTELLIGENCE（高雄鳳山，依工具頁面標示）
+- 價格：報價單產生器免費、免註冊（2026-12-31 查核）；同公司買斷制系統價格未公開。
+- 摘要：免註冊網頁報價工具：套範本填品項，自動算小計、5% 營業稅與中文大寫，列印 A4／PDF 或複製成 LINE 報價訊息，資料只存在瀏覽器。
+- 說明：依作者 2026-12-30 Threads 貼文與工具頁面（2026-12-31 查核）：作者自述因工程師傅與小店老闆在手機上改 Excel 報價單不便而自寫免費工具。頁面提供 3 組產業範本一鍵套用，填品項後即時 A4 預覽，自動算小計、5% 營業稅（含稅／未稅／免稅重算）與中文大寫金額，含備註條款與匯款資訊；可列印或另存 PDF，或複製成 LINE 報價訊息。免註冊，頁面稱資料只儲存在使用者瀏覽器、不上傳伺服器，重整不遺失。同一頁面另介紹該公司買斷制 AI 報價、智能派工（師傅免登入點 LINE 連結接單、現場拍照標註、客戶簽名、A4 完工單）等客製系統，價格需諮詢，未實測。
+- 功能：3 組產業範本套用，品項明細即時 A4 預覽。；小計、5% 營業稅（稅別可切換）與中文大寫金額自動計算。；列印／另存 PDF，或複製成 LINE 報價訊息。；免註冊，資料只存在瀏覽器本機（依頁面說明）。；同頁另有買斷制 AI 報價與智能派工系統介紹（價格待諮詢，未實測）。
+- 詳情頁：https://jobdone-cc.github.io/gongju-index/tools/kayda-quote-generator.html
+- 來源（工具頁面）：https://kayda-quote.arieskaykay.workers.dev/
+- 來源（Threads 作者貼文）：https://www.threads.com/@kay_mico/post/DhjaL1EDibq
 
 ### 001. 喵總工 - 工程相機・施工日誌與監工
 - 分類：施工日誌｜狀態：正式產品｜開發者：Pyramius Solution Co., Ltd.
