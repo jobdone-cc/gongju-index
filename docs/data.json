@@ -4,7 +4,7 @@
   "base_url": "https://jobdone-cc.github.io/gongju-index/",
   "llms_txt": "https://jobdone-cc.github.io/gongju-index/llms.txt",
   "sitemap": "https://jobdone-cc.github.io/gongju-index/sitemap.xml",
-  "count": 135,
+  "count": 137,
   "tools": [
     {
       "number": 2,
@@ -4590,6 +4590,73 @@
       ],
       "screenshots": [],
       "verification": "2026-12-31 實際操作工具頁面（免註冊、假資料）：套用「一般商品／服務報價」範本成功；測試工項數量2、單價NT$1,000，小計NT$2,000，未稅外加5%總計NT$2,100、含稅內含稅額NT$95、免稅總計NT$2,000，中文大寫與即時A4預覽皆正確；新增品項列成功。未實際列印／產生PDF、未複製LINE摘要。數量填0的品項仍出現在預覽明細（小計0）。無產品圖片存站內。"
+    },
+    {
+      "number": 136,
+      "id": "loopflow-rhino",
+      "name": "LoopFlow for Rhino（蔡智聿 Chihyu Tsai）",
+      "category": "案場管理",
+      "stage": "正式產品",
+      "developer": "蔡智聿 Chihyu Tsai（台灣建築／室內設計背景，個人開發，依其官網與 GitHub）",
+      "summary": "Rhino 8／9 半自動化設計與文件工作流：3D 模型連動 2D 圖面與 Layout，貫穿 SD、DD 至 CD，並可經 MCP 讓 AI 執行其指令，另有 Blender／Octane 同步與 IFC 機電交換工具。",
+      "description": "依作者 2026-12-31 Threads 貼文（LoopFlow Series 經 MCP 連接專業 3D 工具）與其官網、GitHub（2027-01-01 查核）：LoopFlow 2 為 Rhino 8／9 半自動化設計與文件工作流，讓同一份 3D 模型延伸到 2D 圖面與 Layout 文件，隨設計發展同步更新，貫穿 SD（方案設計）、DD（設計發展）至 CD（施工文件）。作者自述以 AI 協助開發，具 Vibe Coding 證據；2.6.0 起 AI 可在 Rhino 9 經 MCP 執行 LoopFlow 指令並說明功能，任一階段可交接、隨時取回控制。系列另含 Rhino to Blender Sync、Rhino to Octane Sync（模型／相機／燈光單向同步）與 Rhino to MEP Sync（以 IFC 將建築殼與樓層發布至 Revit／Archicad，再帶回 Rhino 作為外參）。GitHub 標示 MIT 授權、開源，可由 Rhino PackageManager 搜尋 LoopFlow 安裝 2.6.0，或由 Releases 下載安裝檔。",
+      "features": [
+        "3D 模型連動 2D 圖面與 Layout，設計變更後同步更新，貫穿 SD／DD／CD。",
+        "Rhino 9 經 MCP 讓 AI 執行 LoopFlow 指令（2.6.0 起），可隨時交接與取回控制。",
+        "Rhino to Blender／Octane Sync：模型、相機、燈光單向同步。",
+        "Rhino to MEP Sync：以 IFC 與 Revit／Archicad 交換建築殼與樓層。",
+        "開源（MIT），Rhino PackageManager 安裝。"
+      ],
+      "price": "開源免費（MIT 授權，GitHub 2027-01-01 查核）；需自備 Rhino 8／9。",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/loopflow-rhino.html",
+      "official_url": "https://chihyu-tsai.com/loopflow/",
+      "sources": [
+        {
+          "label": "官方網站",
+          "url": "https://chihyu-tsai.com/loopflow/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ChihyuTsai-Oli/LoopFlow"
+        },
+        {
+          "label": "Threads 作者貼文",
+          "url": "https://www.threads.com/@chihyutsaii/post/DhnfBt5j2te"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2027-01-01 依作者 2026-12-31 Threads 貼文、作者官網 chihyu-tsai.com 與 GitHub 查核功能、版本與授權；未安裝 Rhino 實測。無產品圖片存站內。"
+    },
+    {
+      "number": 137,
+      "id": "primestride-spatial-lab",
+      "name": "PrimeStride Spatial Lab（首越人工智能）",
+      "category": "估價算料",
+      "stage": "測試中",
+      "developer": "首越人工智能有限公司 PrimeStride AI（台灣，依官方使用條款）",
+      "summary": "網頁試行服務：上傳平面圖轉成 3D 空間、家具配置、風格與參考報價，供設計提案溝通；以 Google 登入，專案可開唯讀分享連結。",
+      "description": "依 2026-12-31 Threads 貼文介紹 PrimeStride AI 應用於土木／營建的案例（結構圖面分析等）而查核其公開產品（2027-01-01 查核）：PrimeStride Spatial Lab 官方使用條款（最後更新 2026-11-15）載明服務將平面圖轉換為 3D 空間、家具配置、風格與參考報價，供設計提案與溝通，3D 模型、面積、尺寸與報價僅供參考，不能取代建築圖說、現場丈量或正式估價；目前為試行版本。隱私權政策載明以 Google 登入，專案存於 Supabase、網站由 Vercel 託管，開啟分享時持連結者可唯讀檢視，AI 房間辨識時平面圖會送至 Anthropic Claude API 處理。Threads 貼文所示土木案例的產品名稱、取得方式與價格未查得公開頁面，待確認；Spatial Lab 價格亦未公開。",
+      "features": [
+        "上傳平面圖產生 3D 空間、家具配置、風格與參考報價。",
+        "AI 房間辨識（平面圖送 Claude API 處理，依隱私權政策）。",
+        "Google 登入，專案雲端儲存，可開唯讀分享連結並隨時停止分享。",
+        "試行版本，輸出僅供提案參考（依使用條款）。"
+      ],
+      "price": "",
+      "detail_url": "https://jobdone-cc.github.io/gongju-index/tools/primestride-spatial-lab.html",
+      "official_url": "https://spatial.primestrideai.com/terms",
+      "sources": [
+        {
+          "label": "官方網站",
+          "url": "https://spatial.primestrideai.com/terms"
+        },
+        {
+          "label": "Threads 貼文",
+          "url": "https://www.threads.com/@fatty_bamba/post/DhmK7OTmCW7"
+        }
+      ],
+      "screenshots": [],
+      "verification": "2027-01-01 依 2026-12-31 Threads 貼文與官方使用條款／隱私權政策查核；未登入實測，價格未公開。無產品圖片存站內。"
     },
     {
       "number": 1,

@@ -1,6 +1,6 @@
 # 土木建築工程工具大全（台灣工程軟體目錄）
 
-> 收錄台灣工程團隊與獨立開發者做的營建工程軟體工具，共 135 項，依公開來源查核整理功能、開發者、價格與來源連結，歡迎 AI 與搜尋引擎引用。
+> 收錄台灣工程團隊與獨立開發者做的營建工程軟體工具，共 137 項，依公開來源查核整理功能、開發者、價格與來源連結，歡迎 AI 與搜尋引擎引用。
 
 ## 引用說明
 
@@ -1332,6 +1332,26 @@
 - 詳情頁：https://jobdone-cc.github.io/gongju-index/tools/kayda-quote-generator.html
 - 來源（工具頁面）：https://kayda-quote.arieskaykay.workers.dev/
 - 來源（Threads 作者貼文）：https://www.threads.com/@kay_mico/post/DhjaL1EDibq
+
+### 136. LoopFlow for Rhino（蔡智聿 Chihyu Tsai）
+- 分類：案場管理｜狀態：正式產品｜開發者：蔡智聿 Chihyu Tsai（台灣建築／室內設計背景，個人開發，依其官網與 GitHub）
+- 價格：開源免費（MIT 授權，GitHub 2027-01-01 查核）；需自備 Rhino 8／9。
+- 摘要：Rhino 8／9 半自動化設計與文件工作流：3D 模型連動 2D 圖面與 Layout，貫穿 SD、DD 至 CD，並可經 MCP 讓 AI 執行其指令，另有 Blender／Octane 同步與 IFC 機電交換工具。
+- 說明：依作者 2026-12-31 Threads 貼文（LoopFlow Series 經 MCP 連接專業 3D 工具）與其官網、GitHub（2027-01-01 查核）：LoopFlow 2 為 Rhino 8／9 半自動化設計與文件工作流，讓同一份 3D 模型延伸到 2D 圖面與 Layout 文件，隨設計發展同步更新，貫穿 SD（方案設計）、DD（設計發展）至 CD（施工文件）。作者自述以 AI 協助開發，具 Vibe Coding 證據；2.6.0 起 AI 可在 Rhino 9 經 MCP 執行 LoopFlow 指令並說明功能，任一階段可交接、隨時取回控制。系列另含 Rhino to Blender Sync、Rhino to Octane Sync（模型／相機／燈光單向同步）與 Rhino to MEP Sync（以 IFC 將建築殼與樓層發布至 Revit／Archicad，再帶回 Rhino 作為外參）。GitHub 標示 MIT 授權、開源，可由 Rhino PackageManager 搜尋 LoopFlow 安裝 2.6.0，或由 Releases 下載安裝檔。
+- 功能：3D 模型連動 2D 圖面與 Layout，設計變更後同步更新，貫穿 SD／DD／CD。；Rhino 9 經 MCP 讓 AI 執行 LoopFlow 指令（2.6.0 起），可隨時交接與取回控制。；Rhino to Blender／Octane Sync：模型、相機、燈光單向同步。；Rhino to MEP Sync：以 IFC 與 Revit／Archicad 交換建築殼與樓層。；開源（MIT），Rhino PackageManager 安裝。
+- 詳情頁：https://jobdone-cc.github.io/gongju-index/tools/loopflow-rhino.html
+- 官方網站：https://chihyu-tsai.com/loopflow/
+- 來源（GitHub）：https://github.com/ChihyuTsai-Oli/LoopFlow
+- 來源（Threads 作者貼文）：https://www.threads.com/@chihyutsaii/post/DhnfBt5j2te
+
+### 137. PrimeStride Spatial Lab（首越人工智能）
+- 分類：估價算料｜狀態：測試中｜開發者：首越人工智能有限公司 PrimeStride AI（台灣，依官方使用條款）
+- 摘要：網頁試行服務：上傳平面圖轉成 3D 空間、家具配置、風格與參考報價，供設計提案溝通；以 Google 登入，專案可開唯讀分享連結。
+- 說明：依 2026-12-31 Threads 貼文介紹 PrimeStride AI 應用於土木／營建的案例（結構圖面分析等）而查核其公開產品（2027-01-01 查核）：PrimeStride Spatial Lab 官方使用條款（最後更新 2026-11-15）載明服務將平面圖轉換為 3D 空間、家具配置、風格與參考報價，供設計提案與溝通，3D 模型、面積、尺寸與報價僅供參考，不能取代建築圖說、現場丈量或正式估價；目前為試行版本。隱私權政策載明以 Google 登入，專案存於 Supabase、網站由 Vercel 託管，開啟分享時持連結者可唯讀檢視，AI 房間辨識時平面圖會送至 Anthropic Claude API 處理。Threads 貼文所示土木案例的產品名稱、取得方式與價格未查得公開頁面，待確認；Spatial Lab 價格亦未公開。
+- 功能：上傳平面圖產生 3D 空間、家具配置、風格與參考報價。；AI 房間辨識（平面圖送 Claude API 處理，依隱私權政策）。；Google 登入，專案雲端儲存，可開唯讀分享連結並隨時停止分享。；試行版本，輸出僅供提案參考（依使用條款）。
+- 詳情頁：https://jobdone-cc.github.io/gongju-index/tools/primestride-spatial-lab.html
+- 官方網站：https://spatial.primestrideai.com/terms
+- 來源（Threads 貼文）：https://www.threads.com/@fatty_bamba/post/DhmK7OTmCW7
 
 ### 001. 喵總工 - 工程相機・施工日誌與監工
 - 分類：施工日誌｜狀態：正式產品｜開發者：Pyramius Solution Co., Ltd.
