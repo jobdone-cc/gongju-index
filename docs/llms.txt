@@ -131,6 +131,7 @@
 - 來源（功能頁）：https://zotolu.com/features
 - 來源（App Store）：https://apps.apple.com/tw/app/zotolu%E5%81%9A%E9%A0%AD%E8%B7%AF/id6796595627
 - 來源（社群貼文）：https://www.threads.com/@jfjddd_/post/DdnYY_xGsQJ
+- 來源（社群貼文（2.0 預告））：https://www.threads.com/@jfjddd_/post/DhrfI25o28N
 
 ### 014. 踏點 FootPoint
 - 分類：工地影像｜狀態：正式產品｜開發者：Kairong Liou；語果工作室 Logua Studio
